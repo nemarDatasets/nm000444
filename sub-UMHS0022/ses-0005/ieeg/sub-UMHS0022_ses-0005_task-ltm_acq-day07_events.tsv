@@ -1,0 +1,75 @@
+onset	duration	sample	trial_type	event_source
+0.000000	0.000000	0	W	persyst_comment
+0.006000	0.000000	25	Analyzer info - Persyst	persyst_comment
+0.024000	0.000000	98	Start Recording	persyst_comment
+0.205000	0.000000	840	Recording Analyzer - Persyst	persyst_comment
+0.352000	0.000000	1442	Video Recording ON	persyst_comment
+980.672000	0.000000	4016833	R [staff]	persyst_comment
+3600.000000	0.000000	14745600	Auto-Sample Clip	persyst_comment
+4222.824000	0.000000	17296687	[initials] r	persyst_comment
+6109.887000	0.000000	25026097	R [staff]	persyst_comment
+6166.335000	0.000000	25257308	Clip Note	persyst_comment
+6181.403000	0.000000	25319027	LE1 /2	persyst_comment
+6329.845000	0.000000	25927045	Clip Note	persyst_comment
+6344.904000	0.000000	25988727	x	persyst_comment
+6990.588000	0.000000	28633448	Clip Note	persyst_comment
+7005.646000	0.000000	28695126	x	persyst_comment
+7578.388000	0.000000	31041077	Clip Note	persyst_comment
+7593.446000	0.000000	31102755	Lambda	persyst_comment
+8512.981000	0.000000	34869170	R [staff]	persyst_comment
+9812.389000	0.000000	40191545	Clip Note	persyst_comment
+10038.924000	0.000000	41119433	x	persyst_comment
+10270.734000	0.000000	42068926	LA 3/2 discharges start becoming  rhythmic from here	persyst_comment
+10285.443000	0.000000	42129175	not sure	persyst_comment
+10285.458000	0.000000	42129236	change in facial expression, staring	persyst_comment
+10285.634250	76.729250	42129958	@Clip: pt22_d7_1258	persyst_comment
+10302.639000	0.000000	42199609	sz	persyst_comment
+10304.000000	0.000000	42205184	W	persyst_comment
+10310.263000	0.000000	42230837	subtle L hand automatisms, brief upward eye deviation, keeps Rt arm flexed / dystonic	persyst_comment
+10312.576000	0.000000	42240311	about 1 hz here	persyst_comment
+10323.614000	0.000000	42285523	4-5 Hz sharps	persyst_comment
+10333.786000	0.000000	42327187	fast activity at LA 2/3, LB 1	persyst_comment
+10347.534000	0.000000	42383499	looksbriefly to Rt	persyst_comment
+10356.567000	0.000000	42420498	end	persyst_comment
+10359.187000	0.000000	42431230	post-ictal slwoing LA 1-5	persyst_comment
+10375.808000	0.000000	42499310	stutters	persyst_comment
+10451.271000	0.000000	42808406	e	persyst_comment
+10800.000000	0.000000	44236800	Auto-Sample Clip	persyst_comment
+13900.564000	0.000000	56936710	R [staff]	persyst_comment
+14400.000000	0.000000	58982400	Auto-Sample Clip	persyst_comment
+15686.082000	0.000000	64250192	r	persyst_comment
+17762.981000	0.000000	72757170	R [initials]	persyst_comment
+18000.000000	0.000000	73728000	Auto-Sample Clip	persyst_comment
+19832.632000	0.000000	81234461	Clip Note	persyst_comment
+19847.700000	0.000000	81296179	LA 3/2 - no susatined evolution	persyst_comment
+19977.733000	0.000000	81828794	Clip Note	persyst_comment
+19992.800000	0.000000	81890509	LA 3/2 - active , but no clear sustained evolution	persyst_comment
+20431.931000	0.000000	83689189	Clip Note	persyst_comment
+20443.981750	55.000000	83738549	@Clip: pt22_d7_1547	persyst_comment
+20446.990000	0.000000	83750871	sz	persyst_comment
+20460.711000	0.000000	83807072	looking at phone	persyst_comment
+20466.149000	0.000000	83829346	talking, points to left leg	persyst_comment
+20496.302000	0.000000	83952853	e	persyst_comment
+20885.001000	0.000000	85544964	LA2 is supH onset. LA3 is SNIC onset	persyst_comment
+20890.127000	41.000000	85565960	@Clip: pt22_d7_1555	persyst_comment
+20898.792000	0.000000	85601452	LA2 is supH onset. LA3 is SNIC onset	persyst_comment
+20904.052000	0.000000	85622997	sz	persyst_comment
+20914.467000	0.000000	85665657	looking at phone and moves legs - looks voluntary	persyst_comment
+20918.532000	0.000000	85682307	no definite correlate	persyst_comment
+20925.930000	0.000000	85712609	e	persyst_comment
+20930.573000	0.000000	85731627	does leg mvts even after the end of szx	persyst_comment
+21177.166000	0.000000	86741672	Video Recording OFF	persyst_comment
+21192.599000	0.000000	86804886	R [staff]	persyst_comment
+21198.141000	0.000000	86827586	Video Recording ON	persyst_comment
+21600.000000	0.000000	88473600	Auto-Sample Clip	persyst_comment
+22366.328000	0.000000	91612479	R [staff]	persyst_comment
+24311.394000	0.000000	99579470	R [staff]	persyst_comment
+25200.000000	0.000000	103219200	Auto-Sample Clip	persyst_comment
+25525.000000	0.000000	104550400	W	persyst_comment
+28800.000000	0.000000	117964800	Auto-Sample Clip	persyst_comment
+32400.000000	0.000000	132710400	Auto-Sample Clip	persyst_comment
+34851.000000	0.000000	142749696	W	persyst_comment
+34882.000000	0.000000	142876672	W	persyst_comment
+34895.975000	0.000000	142933914	Stop Recording	persyst_comment
+34895.975000	0.000000	142933914	Video Recording OFF	persyst_comment
+34897.623000	0.000000	142940664	[initials]	persyst_comment

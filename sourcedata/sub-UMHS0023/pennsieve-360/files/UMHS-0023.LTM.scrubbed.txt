@@ -1,0 +1,141 @@
+
+ 
+LONG-TERM EEG-VIDEO MONITORING REPORT
+	EPILEPSY LABORATORY
+CLINICAL NEUROPHYSIOLOGY LABORATORIES
+DEPARTMENT OF NEUROLOGY
+UNIVERSITY OF MICHIGAN
+ 
+Patient 23 Age: 29 y.o. 
+Dates of recording:
+ 
+Introduction: The patient is a 29 y.o. male with a history of pharmaco-resistant epilepsy with a periventricular heterotopia. His semiology involves an epigastric aura that can lead to a convulsion with amnesia and nonsensical speech or profanities. This long-term intracranial EEG monitoring study was performed as part of a pre-surgical evaluation. The patient is on neuroactive medications. 
+ 
+He has a current medication list which includes the following prescription(s): cetirizine (ZYRTEC), lacosamide (VIMPAT), lamotrigine (LAMICTAL), and levetiracetam (KEPPRA), and the following Inpatient/Clinic-Administered Medications: acetaminophen (TYLENOL), calcium citrate-vitamin d3 (CITRACAL + D), calcium gluconate in 0.9% nacl, calcium gluconate, ancef, cetirizine (ZYRTEC), dextrose, diazepam (VALIUM), docusate sodium (COLACE), hydralazine (APRESOLINE), labetalol (TRANDATE), lacosamide (VIMPAT), lamotrigine (LAMICTAL), lamoTRIgine (LaMICtal) tablet 400 mg, levETIRAcetam (KEPPRA) 1,000 mg in sodium chloride 0.9 % 120 mL IVPB, magnesium oxide, magnesium sulfate in water, magnesium sulfate in water or d5w, morphine, morphine, ondansetron (ZOFRAN) **OR** ondansetron (ZOFRAN), oxycodone (ROXICODONE), potassium and sodium phosphates (PHOS-NAK), potassium chloride (KLOR-CON), potassium chloride, potassium chloride, senna (SENOKOT), sodium chloride, sodium phosphate 15 mmol in dextrose 5% 115 mL IVPB, and trimethobenzamide (TIGAN).
+ 
+Baseline EEG Recording: No formal baseline recording was obtained.  
+ 
+Day 1 – 2013-01-01, starting at 10:35
+ 
+Interictal EEG Samples: On the intracranial recording, there were frequent sharp waves with after-going slow waves seen most frequently at LH6-10 but also seen independently frequently at LH5-7, LS1, and LT11-12/17-19 (maximal at LT12 and 19). Buzzes of fast activity were also seen at LS1 and at LT11-12, 17-19.
+ 
+On the scalp recording, in the alert state, the posterior background rhythm was a symmetric, well modulated 10 Hz rhythm which reacted symmetrically to eye opening and had a normal frequency-amplitude gradient with an age-appropriate mix of frequencies. There was frequent left temporal polymorphic delta slowing and frequent left temporal sharps with a shifting maximum (T3, T5). During drowsiness there were bursts of diffuse slowing and waxing and waning of the posterior dominant rhythm. During stage II sleep symmetric V waves, K complexes, and sleep spindles were seen. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had 9 electroclinical seizures. With all of the seizures, the patient experienced his typical aura and alerted his wife to push the button or pushed the button himself. He had difficulty speaking in several instances during the seizure and was able to communicate immediately after it ended.
+ 
+Seizure 1 ( 14:27): Electrographically, there was a diffuse delta wave followed by a spike-wave at LH6-10 with an overriding buzz of fast activity seen maximally at LT6-7 with involvement of LT12-13, 17-19, 23, and LS1-2. This was followed, within 1 second, by a sharp wave over the LH6-10 and LS1 and within 2 seconds by a spike over the entire LH electrode. There was then return to interictal activity at LH as 9-10 Hz alpha activity built at LT11/19 and LS1 followed by a buzz of fast activity at these electrodes and more broadly over the LT grid (6, 7, 23, 25, 29, 31) lasting 2 seconds. There was then build of apiculate 10 Hz alpha activity at LT17-19 and LS1 with rapid spread to LT11-12 that persisted at LT17-19 and LS1 until seizure end. This seizure lasted 22 seconds. 
+ 
+Seizure 2 (16:02): This began similarly to Seizure 1 with a diffuse delta wave with overriding fast activity maximal at LS1 but also seen maximally over the LT grid at 6-7 and also at 11-14, 17-19, 24-26. Within 1 second, this was followed by a spike at LH6-10. Apiculate 4-5 Hz theta was then seen maximal at LT6, 13, and 19 which became less prominent and was replaced by buzzes of fast activity over these electrodes and LS1. There was then development of arciform 10 Hz alpha activity at LS1 and LT17-19 with rapid spread to LT1, LT8-12, 24-26. This activity, alternating with buzzes of fast activity continued at these electrodes until seizure end. There were several spikes at LH6-10 seen intermittently over this period. Post-ictally, there was delta slowing at LT6, 12-13, 26, 33-34 and over the LS electrode.
+ 
+Seizure 3 (19:10): This began with a diffuse delta wave with overriding fast seen fairly broadly over the LT grid (LT5-6, 10-11, 15-17, 19, 23, 25-26, 29-31) as well as at LAT and LS1-3. This was followed within 2 seconds by rhythmic, arciform 10 Hz alpha activity at LT11, 12, 17-19, and LS1. This seizure had an unclear offset and lasted in the range of 9 and 18 seconds. 
+ 
+Seizure 4 (21:16): This began in a similar fashion to Seizures 1 and 2. There was a diffuse slow wave with overriding low-voltage fast at LT5-7, 12-13, 15-19, 23-25, 29-31. This was followed by 2 spikes at LH6-10 within 2 seconds of onset with rapid return to baseline interictal activity at LH. This was followed by transient apiculate theta at LT12-13, 19-20. Approximately 12 seconds from seizure onset there was the appearance of beta activity at LS1 that evolved to form rhythmic 10 Hz alpha activity. There was an intermittent field to LT11-12, 17-19. This seizure lasted approximately 26 seconds.
+ 
+Seizure 5 (21:22): This seizure was similar to Seizure 1. The buzz of fast activity overriding the delta slow wave was maximal at LT6, 11-12, 17-19 with transient involvement of 25-26. The arciform alpha activity seen at LS1 and LT11-12, 17-19 occurred 9 seconds from seizure onset. This seizure lasted 27 seconds.
+ 
+Seizure 6 (21:25): This began with a buzz of fast activity at LS1 followed, within 0.5 seconds, by a diffuse delta wave with overriding fast activity at LT6, 15, 18-19, 24-26, 29-31. There was subsequently a train of sharp waves at LS1 at 10 Hz lasting less than 1 second. Five seconds after this activity, there was build of beta at LS1 that evolved to arciform 10 Hz alpha activity. This 10 Hz activity had a field to LT11-12, 17-19, 24-26. This seizure lasted approximately 13 seconds.
+ 
+Seizure 7 (21:26): This seizure was similar to Seizure 3 but with the fast activity over the LT grid involving electrodes 4-7, LT11-12, LT17-19 maximally concurrent with the fast activity seen at LS1. The beta activity began building at LS1 approximately 3 seconds after seizure onset and evolved to form alpha activity approximately 5 seconds after seizure onset. In this instance, the alpha activity was admixed with beta and remained confined to LS1 with no field to LT.
+ 
+Seizure 8 (21:29): This seizure began in a fashion identical to Seizure 7. The alpha/beta activity was seen 4 seconds after seizure onset. Nineteen seconds after seizure onset, there were semi-periodic spikes at LH6-10 seen at 1-4 Hz. There was then development of apiculate theta over the LT grid at 11-12, 17-19, 22-24, 29-31. This seizure lasted 27 seconds.
+ 
+Seizure 9 (21:31): This seizure was essentially identical to Seizure 8 and was 32 seconds in duration. 
+ 
+Summary: During this day of recording 9 electroclinical seizures were recorded involving the patient's typical aura with a correlate beginning over the LT grid at various locations and at LS1.  The sharp waves seen at LH6-10, LH5-7, LS1, LT11-12/17-19 and buzzes of fast activity at LS1, LT11-12/17-19 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel showed an irregular rhythm. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+Day 2 – 2013-01-01
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. In this day's recording, the sharp waves seen at LH5-7 were no longer seen. Following the mapping, sharp waves at LH5 with a field to LH3 and 4 were seen.
+ 
+Language and motor mapping were performed between 13:44 and 15:21. Please see the mapping report for details of this portion of the record.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharp waves seen at LH6-10, LH3-5, LS1, LT11-12/17-19 and buzzes of fast activity at LS1, LT11-12/17-19 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel showed an irregular rhythm. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+Day 3 – 2013-01-01
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. In this day's recording, the sharp waves over the LH electrode (at LH 6-10 and LH5 independently) were the most frequent epileptiform abnormality seen. The second most frequent was sharp waves at LS1 which tended to occur in trains. There were sharp waves with a variable field over the LT grid, most frequent at LT12 and 19 but dometimes with a broad field to LT6, 13, 18, 20, 25. Rarely there was a field to LT29 and 30. At times, the sharp waves over the LT grid were synchronous with those at LS1 although both also occurred independently. There were buzzes of fast activity seen over the LT grid, the LAT electrode, and at LS1.
+ 
+Language mapping was performed between 14:54 and 16:24. Please see the mapping report for details of this portion of the record.
+ 
+Following language mapping, there were no further sharps or spikes seen over the LT or LS electrodes. There were continued frequent sharp waves over teh LH electrode. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharp waves and buzzes of fast activity conferred an increased risk of focal-onset seizures. These were most frequently seen at LH6-10, LH5, LS1, and LT12/19. At times, the sharp waves at LS1 and LT12/19 occurred synchronously. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+Day 4 – 2013-01-01
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. From the start of the recording to approximately 01:00 there were no sharps or spikes over the LT or LS electrodes. After this time, they increased in frequency until the record resembled that seen prior to mapping.
+ 
+Language mapping was performed between 10:28 and 11:32. Please see the mapping report for details of this portion of the record.
+ 
+Following the mapping, there were no sharps or spikes over the LT or LS electrodes for approximately an hour at which time they gradually began increasing in frequency. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharp waves and buzzes of fast activity conferred an increased risk of focal-onset seizures. These were most frequently seen at LH6-10, LH5, LS1, and LT12/19. At times, the sharp waves at LS1 and LT12/19 occurred synchronously. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+Day 5 – 2013-01-01
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. A new finding today was phase reversal between LS1 and LS2 during generalized spike discharges. A notable example occurred at 12:24:46. Another new finding was independent spikes from the LH leads. At times particularly large spikes would entrain the LT leads, and large independent spikes would at times entrain the LH leads. There was some phase locked activity in PV with the higher amplitude LH activity. Previously there was no PV activity
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had seven seizures.
+ 
+At 07:55:54 there was a seizure which started with a diffuse delta wave with an overriding fast buzz as with the previous seizures, followed by 1.5 seconds of diffuse suppression with a low amplitude buzz over LH7-LH10 followed by a 2Hz spike wave maximal at LT19-LT20, LT 26-LT27, LT34, and LS1. This was followed by 4-4.5Hz rhythmic activity maximal in LT22-LT25, LT29-LT32, LT36-LT41, and LS5-LS8, and simultaneous alpha activity with overriding fast buzz in LH7-LH9. The seizure ends at 07:56:05, with a total duration of 9 seconds. There were no clinical symptoms
+ 
+Event button pushes were recorded at 15:12, 16:29, 16:52, and 16:55. The patient experienced his typical aura of "butterflies in the stomach." The first three events were brief seizures lasting 4 to 6 seconds. The electrographic signature was similar to the seizure described earlier. There were 2 electrographically similar seizures at 21:50 and 23:05.
+ 
+Summary: During this day of recording 7 seizures were recorded. The sharp waves and buzzes of fast activity conferred an increased risk of focal-onset seizures. These were most frequently seen at LH6-10, LH5, LS1, and LT12/19. At times, the sharp waves at LS1 and LT12/19 occurred synchronously or independently. Larger discharges from LH entrained spikes in LS, and vice versa. This pattern was consistent with dual pathology, suggesting two independent foci for the patients seizures. Phase locked activity in PV suggests that it was a field from LT rather than independent activity. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+ 
+Day 6 – 2013-01-01
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had 5 seizures.
+ 
+At 02:43, there was a neocortical burst with phase reversal in LS 1-2 that then drops out. There is a small burst in the LT grid followed by 7 seconds of normal background then fast activity in LH 4-7 with rhythmic alpha frequencies. There was then propragation to teh entire TL/LS grid with rhythmic alpha activity. Notably the hippocampus and cortex are firing independently. The rhythm evolves to a 1.5 Hz frequency with independent fast seizure activity over the LH grid. 
+ 
+At 02:44, there was a seizure of different electrographic presentation than previously recorded seizures. It started with a phase reversal around LH 6-7 then fast buzz over LH 4-10. There was then fast buzz over LH 13-15 and LAT 5-6 followed by rhythmic fast activity phase reversing over LT 10-11, LT 17-18, LAT 2, and LS 1-2. There was then approximately 3-4 Hz spike and wave maximal over LH 3-7 with spread to LT 24-36 and LAT 1-6. This evolved to 2 Hz spike and wave. There was then post-ictal diffuse suppression. Clinically the patient arouse approximately 6 seconds after the seizure end and reported feeling extremely disoriented. He then felt anxious for approximately an hour afterward. The patient reported this feeling as something that has preceded GTC seizures in the past. 
+ 
+At 08:17 a push button event was recorded for "seizure aura". Electrographically there was a delta wave with an overriding fast buzz as with the previous seizures followed by 2 seconds of diffuse suppression and then a 2 Hz spike and wave maximal at LH 5-7. This was followed by rhythmic alpha activity maximal at LT 4-6, LT 22-25, and LS 5-8. Clinically the patient alerted and pressed the button. This seizure lasted for approximately 5 seconds. 
+ 
+At 11:45:48 there was a seizure that started with a diffuse delta wave with an overriding fast buzz as described with previous seizures, followed by 1 second of diffuse suppression with a low amplitude buzz over LH 5-11 followed by 2 Hz spike and wave in LT 10-12 then fast alpha activity maximal at LT 11-13, LT 17-19, LT 23-26, LS1, and LAT (briefly). There is then secondary hippocampus firing with 1 Hz spike and wave for 2-3 seconds. The hippocampal rhythm wanes while there is then 2-3 Hz activity developing in the surrounding region (notably LT26-28 and LT33-35) . The hippocampus starts again with fast activity followed by 3 Hz spike and wave. Around the same time there is development of a second independent seizure at LT 15, LT 22, and LT 30 with 3-4 Hz activity that increases and then decreases in frequency to 2 Hz. There is diffuse suppression once the seizure ends, evolving to diffuse polymorphic delta before gradual resumption of the background. Clinically the patient closed his eyes near the onset of the seizures and then alerted, stating that he was having a seizure. He pressed the button at 11:46:03. He then gestured but appeared to stop talking and had possible behavioral arrest although he was not asked a question during this time . The seizure lasted approximately 1 minute. 
+ 
+At 15:17 there was a second that started with a diffuse delta wave with overriding fast buzz and then 1-2 seconds of attenuation followed by rhythmic alpha frequencies maximal in the LAT grid. There was then 3 Hz spike and wave discharges in the LH grid, maximal at LH 3-9. Rhythmic alpha activity was then noticed in the LH and LT grids followed by a brief appearance of the background pattern. Next, fast activity was noted over the entire LH grid with rhythmic 4 Hz in LT 26-28 and LT 33-35. The LH grid continued to have rhythmic 7-8 Hz activity while the LT and LAT grids demonstrated rhythmic 4 Hz spike and wave which evolved to 2 Hz, becoming higher in amplitude before ending. Clinically the patient alert and snapped his fingers. The seizure lasted approximately 1 minute. 
+ 
+Summary: During this day of recording five electroclinical seizures were recorded with apparent propagation from LS/LT to LH. There was a single instance where there was propagation from LH electrode to LS/LT (at 02:44) that was within a minute of a typical electrographic seizure beginning over LS/LT. The sharp waves and buzzes of fast activity conferred an increased risk of focal-onset seizures. These were most frequently seen at LH6-10, LH5, LS1, and LT12/19. At times, the sharp waves at LS1 and LT12/19 occurred synchronously or independently. Larger discharges from LH entrained spikes in LS, and vice versa. This pattern was consistent with dual pathology. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+ 
+ 
+Day 7 – 2013-01-01
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharp waves and buzzes of fast activity conferred an increased risk of focal-onset seizures. These were most frequently seen at LH6-10, LH5, LS1, and LT12/19. At times, the sharp waves at LS1 and LT12/19 occurred synchronously or independently. Larger discharges from LH entrained spikes in LS, and vice versa. This pattern was consistent with dual pathology. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+ 
+Day 8 – 2013-01-01 through 16:07
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharp waves and buzzes of fast activity conferred an increased risk of focal-onset seizures. These were most frequently seen at LH6-10, LH5, LS1, and LT12/19. At times, the sharp waves at LS1 and LT12/19 occurred synchronously or independently. Larger discharges from LH entrained spikes in LS, and vice versa. This pattern was consistent with dual pathology. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+ 
+Summary of EEG and Behavior: The interictal EEG was abnormal. Twenty-one electrographic seizures were recorded. A majority of the seizures were electroclinical with the patient's typical aura. On day 1 of recording (post-op day 1), the seizures had variable onset over the lateral temporal grid with early involvement of LS1. THere was rare early involvement of the LAT strip. On this day's recording, there were frequent buzzes of fast activity throughout the LT grid which were not seen later in the recording. Subsequently, the seizures had onset at LS1 with rapid spread to the LT grid (maximal LT12 and 19) followed by spread to the hippocampus (which typically showed an independent firing pattern from LS and LT). There was a single seizure with onset at LH 6-9 followed by spread to LS1 and the surrounding electrodes on the LT grid. This seizure occurred within 1 minute of a typical seizure beginning over LS1.
+ 
+Interictally, there were frequent sharp waves and buzzes of fast activity at LH6-10, LH5, LS1, and LT12/19. At times, the interictal findings over LH were preceded within milliseconds by those over LS and LT or vice versa. The discharges over LS and LT occurred both synchronously and independently. 
+ 
+Language mapping was performed on 3 days of the recording with motor mapping performed on the first day of mapping. Please see separate report for details of this portion of the record.
+ 
+Clinical Correlation: This 8 day EEG recording was an abnormal awake and asleep EEG. 
+ 
+Twenty-one electrographic seizures were captured in total. On day 1 of recording, there were variable seizure onsets typically over the LT grid which could reflect post-operative irritability. After the first day of recording, eleven seizures (all seizures but one) had onset at LS1 with early spread to the LT grid (maximal LT12 and 19) followed by spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode with spread to LS1 and the surrounding LT electrodes; this seizure occurred shortly after a typical seizure with onset over LS1.
+ 
+The sharp waves and buzzes of fast activity conferred an increased risk of focal-onset seizures. These were most frequently seen at LH6-10, LH5, LS1, and LT12/19. At times, the sharp waves at LS1 and LT12/19 occurred synchronously or independently. Larger discharges from LH entrained spikes in LS, and vice versa. This pattern was consistent with dual pathology
+ 
+This EEG was reviewed with epilepsy attending. The above findings were conveyed to the primary team at regular intervals, and advice on management was given when appropriate.
+I have reviewed the interpretation of this diagnostic test. I agree with the documented findings as edited by me.
+ 

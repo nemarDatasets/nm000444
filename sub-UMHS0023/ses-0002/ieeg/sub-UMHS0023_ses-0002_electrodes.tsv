@@ -1,0 +1,70 @@
+name	x	y	z	size	type	group	hemisphere	placement_index	region_text	region_id	soz	resected	high_iis
+LT1	n/a	n/a	n/a	n/a	grid	LT	L	1	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT2	n/a	n/a	n/a	n/a	grid	LT	L	2	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT3	n/a	n/a	n/a	n/a	grid	LT	L	3	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT4	n/a	n/a	n/a	n/a	grid	LT	L	4	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT5	n/a	n/a	n/a	n/a	grid	LT	L	5	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT6	n/a	n/a	n/a	n/a	grid	LT	L	6	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT7	n/a	n/a	n/a	n/a	grid	LT	L	7	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT8	n/a	n/a	n/a	n/a	grid	LT	L	8	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT9	n/a	n/a	n/a	n/a	grid	LT	L	9	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT10	n/a	n/a	n/a	n/a	grid	LT	L	10	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT11	n/a	n/a	n/a	n/a	grid	LT	L	11	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT12	n/a	n/a	n/a	n/a	grid	LT	L	12	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT13	n/a	n/a	n/a	n/a	grid	LT	L	13	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT14	n/a	n/a	n/a	n/a	grid	LT	L	14	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT15	n/a	n/a	n/a	n/a	grid	LT	L	15	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT16	n/a	n/a	n/a	n/a	grid	LT	L	16	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT17	n/a	n/a	n/a	n/a	grid	LT	L	17	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT18	n/a	n/a	n/a	n/a	grid	LT	L	18	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT19	n/a	n/a	n/a	n/a	grid	LT	L	19	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT20	n/a	n/a	n/a	n/a	grid	LT	L	20	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT21	n/a	n/a	n/a	n/a	grid	LT	L	21	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT22	n/a	n/a	n/a	n/a	grid	LT	L	22	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT23	n/a	n/a	n/a	n/a	grid	LT	L	23	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT24	n/a	n/a	n/a	n/a	grid	LT	L	24	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT25	n/a	n/a	n/a	n/a	grid	LT	L	25	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT26	n/a	n/a	n/a	n/a	grid	LT	L	26	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT27	n/a	n/a	n/a	n/a	grid	LT	L	27	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT28	n/a	n/a	n/a	n/a	grid	LT	L	28	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT29	n/a	n/a	n/a	n/a	grid	LT	L	29	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT30	n/a	n/a	n/a	n/a	grid	LT	L	30	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT31	n/a	n/a	n/a	n/a	grid	LT	L	31	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	true	n/a	n/a
+LT32	n/a	n/a	n/a	n/a	grid	LT	L	32	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT33	n/a	n/a	n/a	n/a	grid	LT	L	33	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT34	n/a	n/a	n/a	n/a	grid	LT	L	34	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LT35	n/a	n/a	n/a	n/a	grid	LT	L	35	1-35 LT grid (report: seizure onsets "over the LT grid"; no placement key in the report)	n/a	false	n/a	n/a
+LAT1	n/a	n/a	n/a	n/a	grid	LAT	L	36	36-41 LAT grid	n/a	false	n/a	n/a
+LAT2	n/a	n/a	n/a	n/a	grid	LAT	L	37	36-41 LAT grid	n/a	false	n/a	n/a
+LAT3	n/a	n/a	n/a	n/a	grid	LAT	L	38	36-41 LAT grid	n/a	false	n/a	n/a
+LAT4	n/a	n/a	n/a	n/a	grid	LAT	L	39	36-41 LAT grid	n/a	false	n/a	n/a
+LAT5	n/a	n/a	n/a	n/a	grid	LAT	L	40	36-41 LAT grid	n/a	false	n/a	n/a
+LAT6	n/a	n/a	n/a	n/a	grid	LAT	L	41	36-41 LAT grid	n/a	false	n/a	n/a
+LH1	n/a	n/a	n/a	n/a	depth	LH	L	42	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	false	n/a	n/a
+LH2	n/a	n/a	n/a	n/a	depth	LH	L	43	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	false	n/a	n/a
+LH3	n/a	n/a	n/a	n/a	depth	LH	L	44	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	false	n/a	n/a
+LH4	n/a	n/a	n/a	n/a	depth	LH	L	45	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	true	n/a	n/a
+LH5	n/a	n/a	n/a	n/a	depth	LH	L	46	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	true	n/a	n/a
+LH6	n/a	n/a	n/a	n/a	depth	LH	L	47	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	true	n/a	n/a
+LH7	n/a	n/a	n/a	n/a	depth	LH	L	48	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	true	n/a	n/a
+LH8	n/a	n/a	n/a	n/a	depth	LH	L	49	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	true	n/a	n/a
+LH9	n/a	n/a	n/a	n/a	depth	LH	L	50	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	true	n/a	n/a
+LH10	n/a	n/a	n/a	n/a	depth	LH	L	51	42-51 LH depth (report: "spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode")	hippocampus	true	n/a	n/a
+PV1	n/a	n/a	n/a	n/a	depth	PV	L	52	52-59 PV depth (patient has a periventricular heterotopia; target not stated)	n/a	false	n/a	n/a
+PV2	n/a	n/a	n/a	n/a	depth	PV	L	53	52-59 PV depth (patient has a periventricular heterotopia; target not stated)	n/a	false	n/a	n/a
+PV3	n/a	n/a	n/a	n/a	depth	PV	L	54	52-59 PV depth (patient has a periventricular heterotopia; target not stated)	n/a	false	n/a	n/a
+PV4	n/a	n/a	n/a	n/a	depth	PV	L	55	52-59 PV depth (patient has a periventricular heterotopia; target not stated)	n/a	false	n/a	n/a
+PV5	n/a	n/a	n/a	n/a	depth	PV	L	56	52-59 PV depth (patient has a periventricular heterotopia; target not stated)	n/a	false	n/a	n/a
+PV6	n/a	n/a	n/a	n/a	depth	PV	L	57	52-59 PV depth (patient has a periventricular heterotopia; target not stated)	n/a	false	n/a	n/a
+PV7	n/a	n/a	n/a	n/a	depth	PV	L	58	52-59 PV depth (patient has a periventricular heterotopia; target not stated)	n/a	false	n/a	n/a
+PV8	n/a	n/a	n/a	n/a	depth	PV	L	59	52-59 PV depth (patient has a periventricular heterotopia; target not stated)	n/a	false	n/a	n/a
+LS1	n/a	n/a	n/a	n/a	depth	LS	L	60	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	true	n/a	n/a
+LS2	n/a	n/a	n/a	n/a	depth	LS	L	61	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	true	n/a	n/a
+LS3	n/a	n/a	n/a	n/a	depth	LS	L	62	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	true	n/a	n/a
+LS4	n/a	n/a	n/a	n/a	depth	LS	L	63	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	false	n/a	n/a
+LS5	n/a	n/a	n/a	n/a	depth	LS	L	64	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	false	n/a	n/a
+LS6	n/a	n/a	n/a	n/a	depth	LS	L	65	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	false	n/a	n/a
+LS7	n/a	n/a	n/a	n/a	depth	LS	L	66	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	false	n/a	n/a
+LS8	n/a	n/a	n/a	n/a	depth	LS	L	67	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	false	n/a	n/a
+LS9	n/a	n/a	n/a	n/a	depth	LS	L	68	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	false	n/a	n/a
+LS10	n/a	n/a	n/a	n/a	depth	LS	L	69	60-69 LS depth (eleven seizures had onset at LS1; target not stated)	n/a	false	n/a	n/a

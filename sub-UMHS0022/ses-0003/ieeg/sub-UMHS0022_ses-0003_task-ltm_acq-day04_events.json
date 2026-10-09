@@ -1,0 +1,23 @@
+{
+  "onset": {
+    "Description": "Persyst comment time (seconds from the first sample of this file; .lay [Comments] field 1), or the sample of a recording discontinuity",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Persyst comment duration (.lay [Comments] field 2)",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "onset x SamplingFrequency, rounded (0-based sample index)"
+  },
+  "trial_type": {
+    "Description": "Verbatim Persyst comment text (clinical/technician annotations and automatic detector labels such as XLSpike, XLEvent, @SeizureDetected(Persyst), sleep-stage tags W/1/2/3/REM), scrubbed: staff names -> [staff], reviewer initials -> [initials], room numbers -> [room], dates -> year-month-01; or a recording_discontinuity derived from the .lay [SampleTimes] wall-clock map"
+  },
+  "event_source": {
+    "Description": "persyst_comment or persyst_sampletimes",
+    "Levels": {
+      "persyst_comment": ".lay [Comments] entry",
+      "persyst_sampletimes": "gap > 1 s between consecutive .lay [SampleTimes] anchors"
+    }
+  }
+}

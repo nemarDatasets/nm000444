@@ -1,0 +1,17 @@
+onset	duration	sample	trial_type	event_source
+0.000000	0.000000	0	W	persyst_comment
+0.001000	0.000000	4	Analyzer info - Persyst	persyst_comment
+0.024000	0.000000	98	Start Recording	persyst_comment
+0.290000	0.000000	1188	Started Analyzer - Persyst	persyst_comment
+4.976000	0.000000	20382	Video Recording ON	persyst_comment
+694.456000	0.000000	2844492	x	persyst_comment
+747.911000	0.000000	3063443	still these	persyst_comment
+2373.621000	0.000000	9722352	with chewing	persyst_comment
+5797.000000	0.000000	23744512	W	persyst_comment
+8417.650000	0.000000	34478694	checking hw/ changing cable	persyst_comment
+8730.331000	0.000000	35759436	unplugged IV pole, 60Hz gone	persyst_comment
+8770.593000	0.000000	35924349	notch filter on	persyst_comment
+8771.601000	0.000000	35928478	Gain/Filter Change	persyst_comment
+9133.341000	0.000000	37410165	Gain/Filter Change	persyst_comment
+9176.000000	0.000000	37584896	W	persyst_comment
+9177.787000	0.000000	37592216	[initials] r	persyst_comment

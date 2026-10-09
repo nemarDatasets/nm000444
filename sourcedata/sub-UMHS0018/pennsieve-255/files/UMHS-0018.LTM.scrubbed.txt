@@ -1,0 +1,114 @@
+
+EPILEPSY LABORATORY
+CLINICAL NEUROPHYSIOLOGY LABORATORIES
+DEPARTMENT OF NEUROLOGY
+UNIVERSITY OF MICHIGAN
+
+Patient 18            Age: 41 y.o.    
+Dates of recording: 
+
+Introduction:  The patient is a 41 y.o. male with a history of medically refractory epilepsy, suspected left frontal cortical dysplasia, and previous SPECT with ictal hyperfusion in the left anterior cingulate region. This long-term video-EEG monitoring study was performed following stereotactic EEG depth electrode implantation to better characterize the zone of ictal onset for surgical planning. The patient is on neuroactive medications. 
+
+Four 10-contact electrodes, labeled A-D, were implanted as described below. In each case, contact 1 is the most deep while contact 10 is the most superficial.
+
+A (AL) - Implanted orthogonally through the left F3 gyrus, following a horizontal trajectory, and terminating in the left orbitofrontal region
+B (BD) - Implanted orthogonally superior to depth A with a similar trajectory and terminating in the anterior cingulate region implicated as the ictal onset zone by MRI and SPECT
+C (CD) - Implanted with a vertical approach through the superior right frontal cortex and covering the right anterior cingulum and rostral prefrontal regions
+D (DD) - Implanted with an oblique approach entering through the superior left frontal region and covering the left pre-SMA and SSMA regions
+
+He has a current medication list which includes the following prescription(s): carbamazepine (TEGRETOL XR), citalopram (CELEXA), diazepam (VALIUM), divalproex (DEPAKOTE), ibuprofen (MOTRIN), levetiracetam (KEPPRA), naproxen (NAPROSYN), omega-3 fatty acids-fish oil, tramadol (ULTRAM), and vitamin b complex & vit c no.4, and the following Inpatient/Clinic-Administered Medications: acetaminophen (TYLENOL), calcium citrate-vitamin d3 (CITRACAL + D), calcium gluconate in 0.9% nacl, calcium gluconate, carbamazepine (TEGRETOL XR), ancef, citalopram (CELEXA), dextrose, divalproex (DEPAKOTE) delayed release tablet 750 mg, docusate sodium (COLACE), hydralazine (APRESOLINE), insulin lispro (HUMALOG), labetalol (TRANDATE), levetiracetam (KEPPRA), magnesium oxide, magnesium sulfate in water, magnesium sulfate in water or d5w, methylsalicylate-menthol (BENGAY), ondansetron (ZOFRAN) **OR** ondansetron (ZOFRAN), potassium and sodium phosphates (PHOS-NAK), potassium chloride (KLOR-CON), potassium chloride, potassium chloride, sodium chloride, sodium phosphate 15 mmol in dextrose 5% 115 mL IVPB, and tramadol (ULTRAM).
+
+Baseline EEG Recording: No formal baseline was obtained.
+
+Day 1 - , starting at 08:50
+
+Interictal Scalp EEG Samples: During wakefulness, the posterior dominant background consisted of a symmetric, sustained, reactive 10-11 Hz rhythm. Drowsiness was marked by attenuation of the waking background and intermixed periods of slowing. During stage II sleep there were symmetric V waves, K complexes and sleep spindles. Slow wave sleep was marked by appropriate bursts of diffuse delta. REM sleep was characterized by the absence of myogenic artifact and the presence of rapid eye movements superimposed on a background of mixed frequencies.
+
+Interictal Depth EEG Samples: The background consisted of a low voltage admixture of alpha and beta frequencies with some superimposed slower activity.  There was near-continuous rhythmic 1 Hz slow waves involving BD 1-4. There were continuously repetitive, at times periodic 1 Hz,  spike waves maximal at BD 1 with a field sometimes extending to BD 2-4 and AL1-3 that occasionally demonstrated waxing and waning evolution in frequency, reaching up to 2 Hz. . 
+
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+
+Summary: During this day of recording no events were recorded. The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4 and periodic spike waves at maximal at BD1.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures.. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+
+Day 2 
+
+Interictal Scalp EEG Samples: During wakefulness and sleep, the EEG was as described above.
+
+Interictal Depth EEG Samples: Interictal samples were identical to those previously described. In addition, rare runs of beta-frequency spike waves were seen at contact BD 1 lasting up to 2 seconds in duration.
+
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+
+Summary: During this day of recording no events were recorded. The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4, runs of fast (12-16 Hz) spikes at BD1, and periodic spike waves at maximal at BD1.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures.. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+
+Day 3  
+Interictal EEG Samples:  Interictal samples were identical to those previously recorded.
+
+Ictal Recordings/ Push-Button Events: There was a seizure at 01:06.   (NOTE THIS OCCURS IN THE DAY 2 FILE DUE TO TIMING)
+
+Electrographically, there was a train of small spikes at ~16 Hz lasting ~2 seconds at BD1 followed by suppression for  10 seconds followed by re-emergence of fast spikes at A1-2, B2-5, C1-6 with highest amplitude at contacts of B depth electrode. The seizure lasted 22 seconds followed by suppression. 
+
+Clinically, 5 seconds after the EEG onset, patient opened eyes and sat up with vocalization followed by body rocking. 
+
+Seizure #2:  (19:59:14): The electrographic onset was with 14 Hz spikes initially maximal at BD1>BD4, >BD2 with a dipole at BD3. This was followed by BD1/B2 high amptlidue spike and wave discharges q2 seconds x 2, followed by low amplitude fast activity at BD1=BD4 x 10 seconds that then evolved in to beta spikes [~16 Hz] BD1>B4. This devolved into 2 hz spike and wave discharges for 3 seconds before seizure termination at 19:59:36. For the final 3 seconds of the seizure, spike and wave discharges were also seen in the AL 1-8 electrodes. There was post-ictal diffuse attenuation for several seconds.
+-          Clinically, the patient pushed the button at 19:59:27 and developed hypermotor movements of the torso. Both arms were flexed, the left was superior to the right. There was grunting briefly
+
+Summary: During this day of recording, two seizures were recorded with onset over B depth contact 1. The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4, runs of fast (12-16 Hz) spikes at BD1, and periodic spike waves at maximal at BD1.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures.  Monitoring was continued in order to capture pateint typical seizures. The EKG channel revealed no abnormalities.
+
+
+Clinical Diagnosis Code: 
+345.41 G40.219 Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, without status epilepticus
+
+Day 4  
+
+Interictal EEG Samples:  Interictal samples were identical to those previously recorded.
+
+Ictal Recordings/ Push-Button Events: During this period the patient two seizures.
+
+Seizure #3: At 09:02:31  (Day 4b file), the patient had a seizure identical to that seen on the evening of [date removed]. The seizure started at BD1, with 12 Hz spikes for 2 seconds. This was followed by low amplitude fast activity x10s, followed by 18 Hz spikes x 10 seconds, which developed a field to BD4>BD3>BD2. There was an abrupt end at 09:02:53 followed by diffuse post ictal attenuation of the background for about 10 seconds. Clinically, the patient developed hypermotor activity/agitation 6 seconds after the electrographic onset of the seizure, similar to that seen in his previous seizures. 
+
+There was one seizure at 17:55 (day 4D file) similar to what was described before. 
+
+Summary: During this day of recording two seizures were recorded. The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4, runs of fast (12-16 Hz) spikes at BD1, and periodic spike waves at maximal at BD1.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures. Monitoring was continued in order to capture pateint typical seizures. The EKG channel revealed no abnormalities.
+
+Day  5  
+
+Interictal EEG Samples:  Interictal samples were identical to those previously recorded.
+
+Ictal Recordings/ Push-Button Events: During this period the patient had 3 seizures similar to described previously at 01:31, 11:31, 15:54;45.  
+
+Summary: During this day of recording 3 seizures were recorded (total 6 seizures). The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4, runs of fast (12-16 Hz) spikes at BD1, and periodic spike waves at maximal at BD1.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures.  Monitoring was continued in order to capture pateint typical seizures. The EKG channel revealed no abnormalities.
+
+Day  6  
+
+Interictal EEG Samples:  Interictal samples were identical to those previously recorded.
+
+Ictal Recordings/ Push-Button Events: During this period the patient had no seizures or push button events. 
+
+Summary: During this day of recording no events were recorded. The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4, runs of fast (12-16 Hz) spikes at BD1, and periodic spike waves at maximal at BD1.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures.. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+
+Day  7  
+
+Interictal EEG Samples:  Interictal samples were identical to those previously recorded.
+
+Ictal Recordings/ Push-Button Events: During this period the patient had 4 seizures at 03:36, 10:00, 11:28 and 16:38. These were clinically and electrographically similar to those described previously described. 
+
+Summary: During this day of recording 4 seizures were recorded (10 seizures total). The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4, runs of fast (12-16 Hz) spikes at BD1, and periodic spike waves at maximal at BD1.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+
+Day  8  through 16:25 (end of record)
+
+Interictal EEG Samples:  Interictal samples were identical to those previously recorded.
+
+Ictal Recordings/ Push-Button Events: During this period the patient had one seizure at 11:50. This was clinically and electrographically similar to those described previously described.. 
+
+Summary: During this day of recording, one typical seizure (11 seizures total) was recorded. The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4, runs of fast (12-16 Hz) spikes at BD1, and periodic spike waves at maximal at BD1.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures. Monitoring was discontinued. The EKG channel revealed no abnormalities.
+
+Summary of EEG and Behavior: The interictal EEG was abnormal due to near-continuous rhythmic delta involving contacts BD 1-4, runs of fast (12-16 Hz) spikes at BD1, and periodic spike waves at maximal at BD1.  Eleven of the patient’s typical events were recorded.  Each seizure began with a run of fast spikes or low voltage fast activity at BD 1-4, most prominent at BD 1.   
+
+Clinical Correlation:  This 8 day EEG recording was an abnormal awake and asleep EEG.  The continuous rhythmic delta suggests a structural lesion. The spike wave discharges confer an increased risk of focal seizures.  The patient’s typical episodes were recorded and were consistent with left frontal seizures developing over the deep leads of the BD contacts, which was targeted to the MRI T2 flair lesion/anterior cingulate gyrus.
+
+I have personally reviewed the interpretation of this diagnostic test. I agree with the documented findings as edited by me. 
+
+
+Diagnosis: 345.41 Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures, with intractable epilepsy
+
+

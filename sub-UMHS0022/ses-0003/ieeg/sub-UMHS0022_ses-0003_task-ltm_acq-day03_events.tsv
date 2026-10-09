@@ -1,0 +1,128 @@
+onset	duration	sample	trial_type	event_source
+0.000000	0.000000	0	W	persyst_comment
+0.002000	0.000000	8	Analyzer info - Persyst	persyst_comment
+0.024000	0.000000	98	Start Recording	persyst_comment
+0.183000	0.000000	750	Started Analyzer - Persyst	persyst_comment
+5.004000	0.000000	20496	Video Recording ON	persyst_comment
+5062.000000	0.000000	20733952	W	persyst_comment
+5077.000000	0.000000	20795392	W	persyst_comment
+10212.074000	0.000000	41828655	r	persyst_comment
+11642.932000	0.000000	47689449	Clip Note	persyst_comment
+11717.087000	0.000000	47993188	eating	persyst_comment
+15369.017000	0.000000	62951494	muscle artifact	persyst_comment
+17732.000000	0.000000	72630272	1	persyst_comment
+17913.747000	0.000000	73374708	subclinical sz	persyst_comment
+17934.719000	0.000000	73460609	end	persyst_comment
+18165.000000	0.000000	74403840	2	persyst_comment
+18196.000000	0.000000	74530816	1	persyst_comment
+18289.000000	0.000000	74911744	2	persyst_comment
+18351.000000	0.000000	75165696	W	persyst_comment
+18382.000000	0.000000	75292672	1	persyst_comment
+18568.000000	0.000000	76054528	2	persyst_comment
+18847.000000	0.000000	77197312	W	persyst_comment
+18878.000000	0.000000	77324288	1	persyst_comment
+18884.273213	717.606787	77349983	@Clip: @Clip1	persyst_comment
+18909.000000	0.000000	77451264	2	persyst_comment
+18940.000000	0.000000	77578240	1	persyst_comment
+19002.000000	0.000000	77832192	1	persyst_comment
+19157.000000	0.000000	78467072	W	persyst_comment
+19188.000000	0.000000	78594048	2	persyst_comment
+19219.000000	0.000000	78721024	1	persyst_comment
+19342.000000	0.000000	79224832	2	persyst_comment
+19434.000000	0.000000	79601664	1	persyst_comment
+19496.000000	0.000000	79855616	2	persyst_comment
+19710.000000	0.000000	80732160	1	persyst_comment
+19741.000000	0.000000	80859136	W	persyst_comment
+22531.975000	0.000000	92290970	[initials]	persyst_comment
+23584.257000	0.000000	96601117	Clip Note	persyst_comment
+23613.916000	0.000000	96722600	Cell phone in bed causing 60Hz artifact	persyst_comment
+23702.484000	0.000000	97085374	Phone unplugged	persyst_comment
+38985.281000	0.000000	159683711	Clip Note	persyst_comment
+39027.000000	685.723447	159854592	@Clip: pt22_d3_1754_long	persyst_comment
+39219.585500	497.503000	160643422	@Clip: pt22_d3_1754	persyst_comment
+39226.104876	0.000000	160670126	onset	persyst_comment
+39226.306000	0.000000	160670949	SZ	persyst_comment
+39236.188000	0.000000	160711426	spike and slow at LA2/LA3	persyst_comment
+39250.516000	0.000000	160770114	Patient says "Im having a seizure"	persyst_comment
+39251.633000	0.000000	160774689	right arm flexes	persyst_comment
+39253.320000	0.000000	160781599	dystonic right arm	persyst_comment
+39254.411000	0.000000	160786067	Patient Event	persyst_comment
+39256.425000	0.000000	160794317	Patient Event	persyst_comment
+39257.008000	0.000000	160796705	right arm elevates	persyst_comment
+39262.242000	0.000000	160818143	event	persyst_comment
+39263.672000	0.000000	160824001	right arm remains flexed and elevated	persyst_comment
+39265.758000	0.000000	160832545	talking, seems aware	persyst_comment
+39273.375000	0.000000	160863744	right arm relaxes	persyst_comment
+39277.609000	0.000000	160881086	3-4 Hz spike and wave LA2, LC1, LC2	persyst_comment
+39280.555000	0.000000	160893153	oral automatisms	persyst_comment
+39285.141000	0.000000	160911938	flexion of both arms	persyst_comment
+39300.510000	0.000000	160974889	lip smacking	persyst_comment
+39309.242000	0.000000	161010655	Memory cue "purple cow"	persyst_comment
+39312.430000	0.000000	161023713	LA7/8 & LC6/7 rhythmic polyspikes	persyst_comment
+39339.711000	0.000000	161135456	gaze to right	persyst_comment
+39343.648000	0.000000	161151582	appears to acknowledge staff	persyst_comment
+39372.781000	0.000000	161270911	chewing atuomatisms	persyst_comment
+39379.453000	0.000000	161298239	3-4 Hz rhythmic LC1/LA8 spikes/polyspikes	persyst_comment
+39527.313000	0.000000	161903874	bihemispheric on scalp	persyst_comment
+39537.852000	0.000000	161947042	legs twiching head forced  right - unsure if version	persyst_comment
+39550.930000	0.000000	162000609	LD 8-10 involved here	persyst_comment
+39563.635000	0.000000	162052649	event	persyst_comment
+39576.070000	0.000000	162103583	LE 5 8-9 hz spikes	persyst_comment
+39608.836000	0.000000	162237792	rhythmic shaking of right arm	persyst_comment
+39624.688000	0.000000	162302722	head back	persyst_comment
+39637.578000	0.000000	162355519	head moving left	persyst_comment
+39639.711000	0.000000	162364256	gaze left	persyst_comment
+39643.109000	0.000000	162378174	bihemispheric	persyst_comment
+39654.359000	0.000000	162424254	generalized tonic clonic movements	persyst_comment
+39660.998000	0.000000	162451448	event	persyst_comment
+39697.112000	0.000000	162599371	Patient Event	persyst_comment
+39699.553000	0.000000	162609369	Patient Event	persyst_comment
+39702.296000	0.000000	162620604	Patient Event	persyst_comment
+39711.133000	0.000000	162656801	e	persyst_comment
+39814.891000	0.000000	163081794	pulse ox on	persyst_comment
+39842.586000	0.000000	163195232	staff around pt	persyst_comment
+42409.154000	0.000000	173707895	checking vital	persyst_comment
+54133.766000	0.000000	221731906	[initials]	persyst_comment
+60760.477000	0.000000	248874914	Clip Note	persyst_comment
+60879.135000	0.000000	249360937	LC6-7	persyst_comment
+61321.186000	0.000000	251171578	Clip Note	persyst_comment
+61410.083000	0.000000	251535700	LA2, 3	persyst_comment
+61762.729000	0.000000	252980138	stop recording	persyst_comment
+62409.380000	0.000000	255628820	Started recording	persyst_comment
+62411.302490	0	255636695	recording_discontinuity: 77.523 s of wall-clock time not recorded before this sample	persyst_sampletimes
+62411.327000	0.000000	255636795	Start Recording	persyst_comment
+62411.469000	0.000000	255637377	Started Analyzer - Persyst	persyst_comment
+62416.211000	0.000000	255656800	Video Recording ON	persyst_comment
+66717.143000	0.000000	273273418	Clip Note	persyst_comment
+66776.473000	0.000000	273516433	LA2-3, LC6-7	persyst_comment
+67347.136000	0.000000	275853869	Clip Note	persyst_comment
+67421.222000	0.000000	276157325	C6-7	persyst_comment
+75531.109000	0.000000	309375422	ground trouble?	persyst_comment
+79289.000000	0.000000	324767744	1	persyst_comment
+79475.000000	0.000000	325529600	2	persyst_comment
+79723.000000	0.000000	326545408	W	persyst_comment
+80404.000000	0.000000	329334784	1	persyst_comment
+80435.000000	0.000000	329461760	2	persyst_comment
+81486.000000	0.000000	333766656	3	persyst_comment
+82596.000000	0.000000	338313216	2	persyst_comment
+82596.299000	0.000000	338314441	x broader field	persyst_comment
+82689.000000	0.000000	338694144	3	persyst_comment
+83741.000000	0.000000	343003136	2	persyst_comment
+83772.000000	0.000000	343130112	3	persyst_comment
+84296.000000	0.000000	345276416	W	persyst_comment
+84629.000000	0.000000	346640384	1	persyst_comment
+84784.000000	0.000000	347275264	2	persyst_comment
+84908.000000	0.000000	347783168	W	persyst_comment
+84939.000000	0.000000	347910144	1	persyst_comment
+85032.000000	0.000000	348291072	W	persyst_comment
+85063.000000	0.000000	348418048	1	persyst_comment
+85094.000000	0.000000	348545024	2	persyst_comment
+85683.000000	0.000000	350957568	1	persyst_comment
+85745.000000	0.000000	351211520	W	persyst_comment
+85895.000000	0.000000	351825920	2	persyst_comment
+86174.000000	0.000000	352968704	1	persyst_comment
+86205.000000	0.000000	353095680	W	persyst_comment
+86277.000000	0.000000	353390592	W	persyst_comment
+86292.686000	0.000000	353454842	r	persyst_comment
+86298.163000	0.000000	353477276	Study restarting	persyst_comment
+86298.511000	0.000000	353478701	[initials] r	persyst_comment

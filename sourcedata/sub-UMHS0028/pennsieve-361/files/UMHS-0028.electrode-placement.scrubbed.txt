@@ -1,0 +1,9 @@
+
+1-6 AD DEPTH
+7-26 FO grid
+27-32 AT grid
+33-38 AP grid
+39-44 MT grid
+45-54 PT grid
+55-64 BT grid
+65-85 scalp

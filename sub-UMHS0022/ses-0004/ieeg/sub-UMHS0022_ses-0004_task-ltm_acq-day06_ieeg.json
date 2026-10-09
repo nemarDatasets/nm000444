@@ -1,0 +1,18 @@
+{
+  "TaskName": "ltm",
+  "TaskDescription": "Clinical multi-day long-term video-EEG monitoring for pre-surgical epilepsy evaluation (no experimental task); continuous recording with clinical and automatic annotations",
+  "InstitutionName": "University of Michigan",
+  "SamplingFrequency": 4096.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 86379.83618164062,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 19,
+  "ECGChannelCount": 2,
+  "MiscChannelCount": 0,
+  "iEEGReference": "Referential recording: every Persyst channel is named '<contact>-Ref' (common reference); the reference electrode is not described in the source",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 44,
+  "iEEGElectrodeGroups": "LA: LA: L hippocampal head (1-8); LB: LB: L hippocampal body (1-8); LC: LC: L hippocampal tail (1-8); LD: LD: L frontal (1-10); LE: LE: L parietal (1-10)",
+  "iEEGPlacementScheme": "sEEG (5 depths)"
+}

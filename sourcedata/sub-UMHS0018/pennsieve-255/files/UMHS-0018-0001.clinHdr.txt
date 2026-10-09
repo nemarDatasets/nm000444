@@ -1,0 +1,9 @@
+knowSOZ         true
+knowIfResected  true
+didResect       true
+knowResectedVol true
+knowOutcome     true
+ILAE_outcome    1.5
+RV              [ 1 11 12 33 34 ]
+SOZ             [ 11:14 ]
+highIIS         [ 11 ]

@@ -1,0 +1,38 @@
+{
+  "placement_index": {
+    "Description": "Contact number in the source electrode-placement.docx / clinHdr.txt / readme.md numbering"
+  },
+  "region_text": {
+    "Description": "Verbatim placement text for the electrode group (electrode-placement.docx and LTM.docx key; batch3/enrich/c-umich/regions_by_subject.tsv)"
+  },
+  "region_id": {
+    "Description": "Coarse region label hand-mapped from region_text by the enrichment lane (no atlas); n/a where the source states no target"
+  },
+  "hemisphere": {
+    "Description": "L or R as stated in the source text"
+  },
+  "soz": {
+    "Description": "Contact in the seizure onset zone per the source (clinHdr.txt SOZ or readme.md)",
+    "Levels": {
+      "true": "yes",
+      "false": "no",
+      "n/a": "not given by the source"
+    }
+  },
+  "resected": {
+    "Description": "Contact in the resected volume per the source (clinHdr.txt RV or readme.md)",
+    "Levels": {
+      "true": "yes",
+      "false": "no",
+      "n/a": "not given by the source"
+    }
+  },
+  "high_iis": {
+    "Description": "Contact listed in clinHdr.txt highIIS (locations with frequent interictal spikes)",
+    "Levels": {
+      "true": "yes",
+      "false": "no",
+      "n/a": "not given by the source"
+    }
+  }
+}

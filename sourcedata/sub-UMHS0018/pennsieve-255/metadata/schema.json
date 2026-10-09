@@ -1,0 +1,52 @@
+{
+    "models": [
+        {
+            "name": "patient",
+            "displayName": "Patient",
+            "description": "",
+            "properties": [
+                {
+                    "name": "id",
+                    "displayName": "ID",
+                    "description": "",
+                    "dataType": {
+                        "type": "String"
+                    }
+                },
+                {
+                    "name": "sex",
+                    "displayName": "Sex",
+                    "description": "",
+                    "dataType": {
+                        "type": "Enum",
+                        "items": {
+                            "type": "String",
+                            "enum": [
+                                "Female",
+                                "Male"
+                            ]
+                        }
+                    }
+                }
+            ],
+            "file": "records/patient.csv"
+        },
+        {
+            "name": "file",
+            "displayName": "File",
+            "description": "A file in the dataset",
+            "properties": [
+                {
+                    "name": "path",
+                    "displayName": "Path",
+                    "description": "The path to the file from the root of the dataset",
+                    "dataType": {
+                        "type": "String"
+                    }
+                }
+            ],
+            "file": "records/file.csv"
+        }
+    ],
+    "relationships": []
+}

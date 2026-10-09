@@ -1,0 +1,45 @@
+name	x	y	z	size	type	group	hemisphere	placement_index	region_text	region_id	soz	resected	high_iis
+LA1	n/a	n/a	n/a	n/a	depth	LA	L	1	LA: L hippocampal head (1-8)	hippocampus	n/a	n/a	n/a
+LA2	n/a	n/a	n/a	n/a	depth	LA	L	2	LA: L hippocampal head (1-8)	hippocampus	n/a	n/a	n/a
+LA3	n/a	n/a	n/a	n/a	depth	LA	L	3	LA: L hippocampal head (1-8)	hippocampus	n/a	n/a	n/a
+LA4	n/a	n/a	n/a	n/a	depth	LA	L	4	LA: L hippocampal head (1-8)	hippocampus	n/a	n/a	n/a
+LA5	n/a	n/a	n/a	n/a	depth	LA	L	5	LA: L hippocampal head (1-8)	hippocampus	n/a	n/a	n/a
+LA6	n/a	n/a	n/a	n/a	depth	LA	L	6	LA: L hippocampal head (1-8)	hippocampus	n/a	n/a	n/a
+LA7	n/a	n/a	n/a	n/a	depth	LA	L	7	LA: L hippocampal head (1-8)	hippocampus	n/a	n/a	n/a
+LA8	n/a	n/a	n/a	n/a	depth	LA	L	8	LA: L hippocampal head (1-8)	hippocampus	n/a	n/a	n/a
+LB1	n/a	n/a	n/a	n/a	depth	LB	L	9	LB: L hippocampal body (1-8)	hippocampus	n/a	n/a	n/a
+LB2	n/a	n/a	n/a	n/a	depth	LB	L	10	LB: L hippocampal body (1-8)	hippocampus	n/a	n/a	n/a
+LB3	n/a	n/a	n/a	n/a	depth	LB	L	11	LB: L hippocampal body (1-8)	hippocampus	n/a	n/a	n/a
+LB4	n/a	n/a	n/a	n/a	depth	LB	L	12	LB: L hippocampal body (1-8)	hippocampus	n/a	n/a	n/a
+LB5	n/a	n/a	n/a	n/a	depth	LB	L	13	LB: L hippocampal body (1-8)	hippocampus	n/a	n/a	n/a
+LB6	n/a	n/a	n/a	n/a	depth	LB	L	14	LB: L hippocampal body (1-8)	hippocampus	n/a	n/a	n/a
+LB7	n/a	n/a	n/a	n/a	depth	LB	L	15	LB: L hippocampal body (1-8)	hippocampus	n/a	n/a	n/a
+LB8	n/a	n/a	n/a	n/a	depth	LB	L	16	LB: L hippocampal body (1-8)	hippocampus	n/a	n/a	n/a
+LC1	n/a	n/a	n/a	n/a	depth	LC	L	17	LC: L hippocampal tail (1-8)	hippocampus	n/a	n/a	n/a
+LC2	n/a	n/a	n/a	n/a	depth	LC	L	18	LC: L hippocampal tail (1-8)	hippocampus	n/a	n/a	n/a
+LC3	n/a	n/a	n/a	n/a	depth	LC	L	19	LC: L hippocampal tail (1-8)	hippocampus	n/a	n/a	n/a
+LC4	n/a	n/a	n/a	n/a	depth	LC	L	20	LC: L hippocampal tail (1-8)	hippocampus	n/a	n/a	n/a
+LC5	n/a	n/a	n/a	n/a	depth	LC	L	21	LC: L hippocampal tail (1-8)	hippocampus	n/a	n/a	n/a
+LC6	n/a	n/a	n/a	n/a	depth	LC	L	22	LC: L hippocampal tail (1-8)	hippocampus	n/a	n/a	n/a
+LC7	n/a	n/a	n/a	n/a	depth	LC	L	23	LC: L hippocampal tail (1-8)	hippocampus	n/a	n/a	n/a
+LC8	n/a	n/a	n/a	n/a	depth	LC	L	24	LC: L hippocampal tail (1-8)	hippocampus	n/a	n/a	n/a
+LD1	n/a	n/a	n/a	n/a	depth	LD	L	25	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD2	n/a	n/a	n/a	n/a	depth	LD	L	26	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD3	n/a	n/a	n/a	n/a	depth	LD	L	27	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD4	n/a	n/a	n/a	n/a	depth	LD	L	28	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD5	n/a	n/a	n/a	n/a	depth	LD	L	29	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD6	n/a	n/a	n/a	n/a	depth	LD	L	30	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD7	n/a	n/a	n/a	n/a	depth	LD	L	31	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD8	n/a	n/a	n/a	n/a	depth	LD	L	32	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD9	n/a	n/a	n/a	n/a	depth	LD	L	33	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LD10	n/a	n/a	n/a	n/a	depth	LD	L	34	LD: L frontal (1-10)	pfc	n/a	n/a	n/a
+LE1	n/a	n/a	n/a	n/a	depth	LE	L	35	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE2	n/a	n/a	n/a	n/a	depth	LE	L	36	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE3	n/a	n/a	n/a	n/a	depth	LE	L	37	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE4	n/a	n/a	n/a	n/a	depth	LE	L	38	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE5	n/a	n/a	n/a	n/a	depth	LE	L	39	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE6	n/a	n/a	n/a	n/a	depth	LE	L	40	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE7	n/a	n/a	n/a	n/a	depth	LE	L	41	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE8	n/a	n/a	n/a	n/a	depth	LE	L	42	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE9	n/a	n/a	n/a	n/a	depth	LE	L	43	LE: L parietal (1-10)	parietal	n/a	n/a	n/a
+LE10	n/a	n/a	n/a	n/a	depth	LE	L	44	LE: L parietal (1-10)	parietal	n/a	n/a	n/a

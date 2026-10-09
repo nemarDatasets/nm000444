@@ -1,0 +1,56 @@
+{
+  "Name": "Michigan High Res EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates (UMHS0018, UMHS0019, UMHS0022, UMHS0023, UMHS0028)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-SA-4.0",
+  "Authors": [
+    "William Stacey",
+    "Stephen Gliske"
+  ],
+  "HowToAcknowledge": "Cite the five Pennsieve source datasets (Stacey W, Gliske S; Michigan High Res EEG database): https://doi.org/10.26275/pmnr-f6br, https://doi.org/10.26275/ngob-yc3c, https://doi.org/10.26275/73j6-8nej, https://doi.org/10.26275/s3jn-eo59, https://doi.org/10.26275/jkbj-f3bn",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.26275/pmnr-f6br",
+    "https://doi.org/10.26275/ngob-yc3c",
+    "https://doi.org/10.26275/73j6-8nej",
+    "https://doi.org/10.26275/s3jn-eo59",
+    "https://doi.org/10.26275/jkbj-f3bn",
+    "https://discover.pennsieve.io/datasets/255",
+    "https://discover.pennsieve.io/datasets/358",
+    "https://discover.pennsieve.io/datasets/359",
+    "https://discover.pennsieve.io/datasets/360",
+    "https://discover.pennsieve.io/datasets/361"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://discover.pennsieve.io/datasets/255/version/2",
+      "DOI": "doi:10.26275/pmnr-f6br",
+      "Version": "2"
+    },
+    {
+      "URL": "https://discover.pennsieve.io/datasets/358/version/1",
+      "DOI": "doi:10.26275/ngob-yc3c",
+      "Version": "1"
+    },
+    {
+      "URL": "https://discover.pennsieve.io/datasets/359/version/1",
+      "DOI": "doi:10.26275/73j6-8nej",
+      "Version": "1"
+    },
+    {
+      "URL": "https://discover.pennsieve.io/datasets/360/version/1",
+      "DOI": "doi:10.26275/s3jn-eo59",
+      "Version": "1"
+    },
+    {
+      "URL": "https://discover.pennsieve.io/datasets/361/version/1",
+      "DOI": "doi:10.26275/jkbj-f3bn",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "b3w9_umich_convert.py",
+      "Description": "Persyst .lay/.dat to BIDS BrainVision, lossless (binary unchanged, .lay Calibration as resolution); privacy scrub of annotations, dates and clinical texts"
+    }
+  ]
+}

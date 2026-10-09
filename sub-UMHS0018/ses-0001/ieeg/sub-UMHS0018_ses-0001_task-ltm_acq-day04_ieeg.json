@@ -1,0 +1,18 @@
+{
+  "TaskName": "ltm",
+  "TaskDescription": "Clinical multi-day long-term video-EEG monitoring for pre-surgical epilepsy evaluation (no experimental task); continuous recording with clinical and automatic annotations",
+  "InstitutionName": "University of Michigan",
+  "SamplingFrequency": 4096.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 25787.998779296875,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 19,
+  "ECGChannelCount": 2,
+  "MiscChannelCount": 1,
+  "iEEGReference": "Referential recording: every Persyst channel is named '<contact>-Ref' (common reference); the reference electrode is not described in the source",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 40,
+  "iEEGElectrodeGroups": "AL: A (AL) - Implanted orthogonally through the left F3 gyrus, following a horizontal trajectory, and terminating in the left orbitofrontal region; BD: B (BD) - Implanted orthogonally superior to depth A with a similar trajectory and terminating in the anterior cingulate region implicated as the ictal onset zone by MRI and SPECT; CD: C (CD) - Implanted with a vertical approach through the superior right frontal cortex and covering the right anterior cingulum and rostral prefrontal regions; DD: D (DD) - Implanted with an oblique approach entering through the superior left frontal region and covering the left pre-SMA and SSMA regions",
+  "iEEGPlacementScheme": "sEEG (4 depths, 10 contacts each)"
+}

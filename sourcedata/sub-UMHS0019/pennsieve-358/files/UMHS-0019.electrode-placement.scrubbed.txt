@@ -1,0 +1,8 @@
+
+1-35 is parietal grid
+36-45 is parietal temporal grid
+46-80 is lateral temporal grid
+81-100 is basal temporal grid
+101-106 is ant temporal grid
+107-127 is normal scalp EEG
+

@@ -1,0 +1,51 @@
+onset	duration	sample	trial_type	event_source
+0.000000	0.000000	0	Video Recording ON	persyst_comment
+0.000000	0.000000	0	W	persyst_comment
+0.002000	0.000000	8	Analyzer info - Persyst	persyst_comment
+0.202000	0.000000	827	Recording Analyzer - Persyst	persyst_comment
+8.154000	0.000000	33399	Start Recording	persyst_comment
+32.954000	0.000000	134980	Started Analyzer - Persyst	persyst_comment
+277.303000	0.000000	1135833	changing connectors for LB	persyst_comment
+409.579000	0.000000	1677636	connecting new connector	persyst_comment
+572.200000	0.000000	2343731	attempted to reclean electrode	persyst_comment
+691.836000	0.000000	2833760	integrety check	persyst_comment
+916.590000	0.000000	3754353	depht integrety good	persyst_comment
+937.956000	0.000000	3841868	Started Analyzer - Persyst	persyst_comment
+1110.667000	0.000000	4549292	surface integrety check good	persyst_comment
+1210.000000	0.000000	4956160	1	persyst_comment
+1273.723000	0.000000	5217169	Gain/Filter Change	persyst_comment
+1312.958000	0.000000	5377876	Started Analyzer - Persyst	persyst_comment
+1333.000000	0.000000	5459968	2	persyst_comment
+1364.000000	0.000000	5586944	1	persyst_comment
+1399.706000	0.000000	5733196	Started Analyzer - Persyst	persyst_comment
+1409.708000	0.000000	5774164	Started Analyzer - Persyst	persyst_comment
+1426.000000	0.000000	5840896	2	persyst_comment
+1439.104000	0.000000	5894570	changed senesitivity to different levels of some depths in LD, LC, and LE	persyst_comment
+1488.000000	0.000000	6094848	W	persyst_comment
+1518.000000	0.000000	6217728	1	persyst_comment
+1610.000000	0.000000	6594560	W	persyst_comment
+1751.967000	0.000000	7176057	Analyzer info - Persyst	persyst_comment
+1772.053000	0.000000	7258329	Gain/Filter Change	persyst_comment
+1933.122000	0.000000	7918068	Gain/Filter Change	persyst_comment
+1985.475000	0.000000	8132506	changedLB 1and 7 and back	persyst_comment
+2027.969000	0.000000	8306561	Channels On/Off	persyst_comment
+7859.000000	0.000000	32190464	1	persyst_comment
+8045.000000	0.000000	32952320	2	persyst_comment
+8076.000000	0.000000	33079296	1	persyst_comment
+8262.000000	0.000000	33841152	2	persyst_comment
+8355.000000	0.000000	34222080	1	persyst_comment
+8572.000000	0.000000	35110912	2	persyst_comment
+8603.000000	0.000000	35237888	1	persyst_comment
+8634.000000	0.000000	35364864	2	persyst_comment
+8665.000000	0.000000	35491840	1	persyst_comment
+8913.000000	0.000000	36507648	2	persyst_comment
+8975.000000	0.000000	36761600	1	persyst_comment
+9099.000000	0.000000	37269504	2	persyst_comment
+9161.000000	0.000000	37523456	W	persyst_comment
+9192.000000	0.000000	37650432	1	persyst_comment
+9254.000000	0.000000	37904384	W	persyst_comment
+9316.000000	0.000000	38158336	1	persyst_comment
+9347.000000	0.000000	38285312	W	persyst_comment
+9378.000000	0.000000	38412288	1	persyst_comment
+9471.000000	0.000000	38793216	W	persyst_comment
+15299.000000	0.000000	62664704	W	persyst_comment

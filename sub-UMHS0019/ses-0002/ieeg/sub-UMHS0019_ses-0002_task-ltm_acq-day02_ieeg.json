@@ -1,0 +1,18 @@
+{
+  "TaskName": "ltm",
+  "TaskDescription": "Clinical multi-day long-term video-EEG monitoring for pre-surgical epilepsy evaluation (no experimental task); continuous recording with clinical and automatic annotations",
+  "InstitutionName": "University of Michigan",
+  "SamplingFrequency": 4096.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 85138.203125,
+  "RecordingType": "discontinuous",
+  "EEGChannelCount": 19,
+  "ECGChannelCount": 2,
+  "MiscChannelCount": 1,
+  "iEEGReference": "Referential recording: every Persyst channel is named '<contact>-Ref' (common reference); the reference electrode is not described in the source",
+  "ECOGChannelCount": 106,
+  "SEEGChannelCount": 0,
+  "iEEGElectrodeGroups": "AT: AT: Anterior Temporal: a 1x6 electrode strip was placed over the right anterior temporal tip; BT: BT: Basal Temporal: a 4x5 electrode grid was placed over the basal temporal region; LT: LT: Lateral Temporal: a 5x7 electrode grid was placed over the right lateral temporal neocortex; PR: PR: Parietal (Right): a 5x7 electrode grid was placed over the right lateral parietal neocortex ... The most posterior contacts were overriding the parietal and occipital lobes; PT: PT: Posterior Temporal: a 2x5 electrode grid was placed over the right posterior temporal region overlying the temporal gyrus and occipital lobe ... Contact 10 ... was over the middle temporal gyrus",
+  "iEEGPlacementScheme": "ECoG (5 grids + 1 strip)"
+}

@@ -1,0 +1,281 @@
+{
+  "pennsieveDatasetId" : 255,
+  "version" : 2,
+  "name" : "Michigan High Res EEG - UMHS0018",
+  "description" : "Scalp and stereotactic EEG for UMHS0018. Class Ib outcome",
+  "creator" : {
+    "first_name" : "William",
+    "last_name" : "Stacey",
+    "orcid" : "0000-0002-8359-8057"
+  },
+  "contributors" : [
+    {
+      "first_name" : "William",
+      "last_name" : "Stacey",
+      "orcid" : "0000-0002-8359-8057",
+      "middle_initial" : "C",
+      "degree" : "M.D."
+    },
+    {
+      "first_name" : "Stephen",
+      "last_name" : "Gliske",
+      "degree" : "Ph.D."
+    }
+  ],
+  "sourceOrganization" : "Stacey Lab",
+  "keywords" : [
+    "eeg",
+    "intracranial",
+    "sleep",
+    "high resolution"
+  ],
+  "datePublished" : "2023-12-18",
+  "license" : "Creative Commons Attribution - NonCommercial-ShareAlike",
+  "@id" : "https://doi.org/10.26275/pmnr-f6br",
+  "publisher" : "The University of Pennsylvania",
+  "@context" : "http://schema.org/",
+  "@type" : "Dataset",
+  "schemaVersion" : "http://schema.org/version/3.7/",
+  "collections" : [
+    {
+      "name" : "Michigan High Res EEG database"
+    }
+  ],
+  "relatedPublications" : [
+  ],
+  "files" : [
+    {
+      "name" : "UMHS-0018-0001.chanHdr.txt",
+      "path" : "files/UMHS-0018-0001.chanHdr.txt",
+      "size" : 143,
+      "fileType" : "Text",
+      "sourcePackageId" : "N:package:5c9073de-5be8-445a-a808-8ad57c9cf257",
+      "s3VersionId" : "LvOVZwxQ_9UNNDU4hY0e45YaeYO4ywRb"
+    },
+    {
+      "name" : "UMHS-0018-0001.clinHdr.txt",
+      "path" : "files/UMHS-0018-0001.clinHdr.txt",
+      "size" : 217,
+      "fileType" : "Text",
+      "sourcePackageId" : "N:package:2efd2619-5edf-4aa1-976f-e41775853d1a",
+      "s3VersionId" : "oiYJw9cClHzfQWI9MyTBnQ09ALQ4WdWE"
+    },
+    {
+      "name" : "UMHS-0018-0001.day-01.lay",
+      "path" : "files/UMHS-0018-0001.day-01",
+      "size" : 133618,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:ca47861a-8c60-4698-87bf-e2d7ef324272",
+      "s3VersionId" : "M3bKO5T5E6WsnXJqz8aQSs0DQ_xD.qd5"
+    },
+    {
+      "name" : "UMHS-0018-0001.day-01.dat",
+      "path" : "files/UMHS-0018-0001.day-01.dat",
+      "size" : 25112021572,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:e2829e40-4033-42b1-8ec6-cfc64efe2796",
+      "s3VersionId" : "S9fDfIuhjfITdYxJtXtkyK6QYlu2H9pp"
+    },
+    {
+      "name" : "UMHS-0018-0001.day-02.lay",
+      "path" : "files/UMHS-0018-0001.day-02",
+      "size" : 274329,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:c537cda5-f5f3-46d1-99d7-d3e6cf62626a",
+      "s3VersionId" : "0ZbjA6S5GuQ_g8eenmehGOTp7d3ZGurX"
+    },
+    {
+      "name" : "UMHS-0018-0001.day-02.dat",
+      "path" : "files/UMHS-0018-0001.day-02.dat",
+      "size" : 59479900384,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:39afcef5-01ca-42e3-80fc-61e63f90eca2",
+      "s3VersionId" : "SpVbzf.A9TwovdXLLYU.R.MbELcxGv7e"
+    },
+    {
+      "name" : "UMHS-0018-0001.day-03.lay",
+      "path" : "files/UMHS-0018-0001.day-03",
+      "size" : 94080,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:e87d181f-a287-4282-b567-9a36310564c8",
+      "s3VersionId" : "cEttMhXCBlG8JEXMecBkDTpPA0K7cQ2K"
+    },
+    {
+      "name" : "UMHS-0018-0001.day-03.dat",
+      "path" : "files/UMHS-0018-0001.day-03.dat",
+      "size" : 20298079188,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:680a39ab-3ebc-422a-ac2b-a0b71e92278a",
+      "s3VersionId" : "ROV47ky7g2ev2IEJliDB6bfxxpt9Rom7"
+    },
+    {
+      "name" : "UMHS-0018-0001.day-04.lay",
+      "path" : "files/UMHS-0018-0001.day-04",
+      "size" : 67670,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:9037d9f0-7eca-47d0-90d3-bd6f06fe8bfc",
+      "s3VersionId" : "vdF_MJUduFSQ5uRV5wHN2MsqMLAe2o74"
+    },
+    {
+      "name" : "UMHS-0018-0001.day-04.dat",
+      "path" : "files/UMHS-0018-0001.day-04.dat",
+      "size" : 13097827732,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:d892d0fb-2569-4d52-ba54-5f5a5920606b",
+      "s3VersionId" : "qKFwQ10jAUGi4QHzWCcWwvZTnirrPx1A"
+    },
+    {
+      "name" : "UMHS-0018-0002.chanHdr.txt",
+      "path" : "files/UMHS-0018-0002.chanHdr.txt",
+      "size" : 143,
+      "fileType" : "Text",
+      "sourcePackageId" : "N:package:3dd4ea7f-7430-4eec-9729-156218428628",
+      "s3VersionId" : "xYYKI7otuUX3BCGCYpuRMN5wm5IhbA65"
+    },
+    {
+      "name" : "UMHS-0018-0002.clinHdr.txt",
+      "path" : "files/UMHS-0018-0002.clinHdr.txt",
+      "size" : 217,
+      "fileType" : "Text",
+      "sourcePackageId" : "N:package:670767ca-ee6b-4d8f-8847-934cfec67c77",
+      "s3VersionId" : "VVmFvKr4ERTRKuEFtTBFgDzv7Ltjz.He"
+    },
+    {
+      "name" : "UMHS-0018-0002.day-04.lay",
+      "path" : "files/UMHS-0018-0002.day-04",
+      "size" : 18800,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:fa19a7aa-759c-4fa5-a727-cf692d4ba0cd",
+      "s3VersionId" : "XRmaVHxMPVnCLt6MxAVJMhhDQNFBWiw6"
+    },
+    {
+      "name" : "UMHS-0018-0002.day-04.dat",
+      "path" : "files/UMHS-0018-0002.day-04.dat",
+      "size" : 4597997252,
+      "fileType" : "Persyst",
+      "sourcePackageId" : "N:package:403d2ed2-d74b-4518-966e-5fa6b7e84064",
+      "s3VersionId" : "RfeIIAwMJ6wVo1vrF0FlPfh0jEXIeZJM"
+    },
+    {
+      "name" : "UMHS-0018-sleep-scores.mat",
+      "path" : "files/UMHS-0018-sleep-scores.mat",
+      "size" : 3291,
+      "fileType" : "MAT",
+      "sourcePackageId" : "N:package:68735c71-0beb-4aea-ab85-491dd0ad0909",
+      "s3VersionId" : "PB1yWoD6x72uiF.DYGY8KLJDsvMCnmI7"
+    },
+    {
+      "name" : "UMHS-0018.LTM.docx",
+      "path" : "files/UMHS-0018.LTM.docx",
+      "size" : 18338,
+      "fileType" : "MSWord",
+      "sourcePackageId" : "N:package:44e29ba8-f488-4a33-ae55-11534a22153d",
+      "s3VersionId" : "gtFAOQHp9TYCABYq6w28_DJhAL1PsuPs"
+    },
+    {
+      "name" : "UMHS-0018.electrode-placement.docx",
+      "path" : "files/UMHS-0018.electrode-placement.docx",
+      "size" : 11406,
+      "fileType" : "MSWord",
+      "sourcePackageId" : "N:package:740a9422-b48b-4a94-bd3d-5a976644f059",
+      "s3VersionId" : "E7X.gUZCng8ejENgngWnFNI2VqK71Bx2"
+    },
+    {
+      "name" : "UMHS-0018.images_corrected_RV.pptx",
+      "path" : "files/UMHS-0018.images_corrected_RV.pptx",
+      "size" : 4000008,
+      "fileType" : "PowerPoint",
+      "sourcePackageId" : "N:package:a28d3ea0-c5ed-4a3d-8039-c11da7d4d644",
+      "s3VersionId" : "bRdtc.Ln1q4Mrk3GlMTxYjH12GwSea47"
+    },
+    {
+      "name" : "UMHS-0018.pathology.docx",
+      "path" : "files/UMHS-0018.pathology.docx",
+      "size" : 13228,
+      "fileType" : "MSWord",
+      "sourcePackageId" : "N:package:15252928-bd72-4220-8ee7-e540fd9674fe",
+      "s3VersionId" : "W9vVFP3wIJo3gvTqZm.pSQ5pQmd.Sg.4"
+    },
+    {
+      "name" : "UMHS-0018.surgical-report.docx",
+      "path" : "files/UMHS-0018.surgical-report.docx",
+      "size" : 12841,
+      "fileType" : "MSWord",
+      "sourcePackageId" : "N:package:0560f256-dc9d-475d-91f0-e9ec5cb25c1f",
+      "s3VersionId" : "GYo4Ddohs3hht_82SOaC10h4FFUzqeJs"
+    },
+    {
+      "name" : "banner.jpg",
+      "path" : "banner.jpg",
+      "size" : 12933,
+      "fileType" : "JPEG",
+      "s3VersionId" : "su7XqJ7lxCfboDQWcLazdRkNmM97GEoV"
+    },
+    {
+      "name" : "changelog.md",
+      "path" : "changelog.md",
+      "size" : 24,
+      "fileType" : "Markdown",
+      "s3VersionId" : "_FAJqwDaUlt4VPbGM52CeV6yR4BZcr6N"
+    },
+    {
+      "name" : "file.csv",
+      "path" : "metadata/records/file.csv",
+      "size" : 2679,
+      "fileType" : "CSV",
+      "s3VersionId" : "aXcwQjZD69R6ev66PfnNsfLogZIqQflT"
+    },
+    {
+      "name" : "inifile.m",
+      "path" : "files/inifile.m",
+      "size" : 32026,
+      "fileType" : "MATLAB",
+      "sourcePackageId" : "N:package:f7e7d0a0-6bc2-44e9-a212-efc4a861512e",
+      "s3VersionId" : "_PfsRHnj2rfcI_p8ctsixmVr.fgqiICp"
+    },
+    {
+      "name" : "lay_data_read.m",
+      "path" : "files/lay_data_read.m",
+      "size" : 1196,
+      "fileType" : "MATLAB",
+      "sourcePackageId" : "N:package:6822ffd9-f80e-4cb2-833c-6249fd24a3d4",
+      "s3VersionId" : "LgW3244LLUgUInqh.JWwloBhp0RoDgy."
+    },
+    {
+      "name" : "lay_hdr_read.m",
+      "path" : "files/lay_hdr_read.m",
+      "size" : 5671,
+      "fileType" : "MATLAB",
+      "sourcePackageId" : "N:package:9239f6b0-91c9-413a-944f-313630d405d3",
+      "s3VersionId" : "mW.RM8FuZfjT.xLhKVowyGaxk2KD9.nH"
+    },
+    {
+      "name" : "manifest.json",
+      "path" : "manifest.json",
+      "size" : 9093,
+      "fileType" : "Json"
+    },
+    {
+      "name" : "patient.csv",
+      "path" : "metadata/records/patient.csv",
+      "size" : 63,
+      "fileType" : "CSV",
+      "s3VersionId" : "8Gi1OAl_VPtT5LqRjAJlScIh4ER1o2UU"
+    },
+    {
+      "name" : "readme.md",
+      "path" : "readme.md",
+      "size" : 2861,
+      "fileType" : "Markdown",
+      "s3VersionId" : "NL7JzQYrpg0mTjbi71rXCsqd4oRX2QO1"
+    },
+    {
+      "name" : "schema.json",
+      "path" : "metadata/schema.json",
+      "size" : 1525,
+      "fileType" : "Json",
+      "s3VersionId" : "kwAYsoGAo8Dt1JQAummn6KnTss52FHM0"
+    }
+  ],
+  "pennsieveSchemaVersion" : "4.0"
+}

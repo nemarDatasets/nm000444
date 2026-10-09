@@ -1,0 +1,7 @@
+
+1-8 LA depth
+9-16 LB depth
+17-24 LC depth
+25-34 LD depth
+35-44 LE depth
+45-65 scalp

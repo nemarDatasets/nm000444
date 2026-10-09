@@ -1,0 +1,18 @@
+{
+  "TaskName": "ltm",
+  "TaskDescription": "Clinical multi-day long-term video-EEG monitoring for pre-surgical epilepsy evaluation (no experimental task); continuous recording with clinical and automatic annotations",
+  "InstitutionName": "University of Michigan",
+  "SamplingFrequency": 4096.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 86381.07177734375,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 19,
+  "ECGChannelCount": 2,
+  "MiscChannelCount": 1,
+  "iEEGReference": "Referential recording: every Persyst channel is named '<contact>-Ref' (common reference); the reference electrode is not described in the source",
+  "ECOGChannelCount": 58,
+  "SEEGChannelCount": 6,
+  "iEEGElectrodeGroups": "AD: The depth electrode was labeled AD 1-6 (right temporal; \"AT4/5, AP1/2/3 and AD3/4 which localized to the right anterior and inferior temporal lobe\"); AP: The strip over the posterior aspect of the anterior temporal lobe was labeled AP 1-6; AT: The anterior temporal lobe strip was labeled AT 1-6; BT: The basal temporal 2x5 grid was labeled BT 11-20; FA: The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid); FO: The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid); MT: The mid-temporal strip was labeled MT 1-6; PT: The posterior temporal grid 2x5 was labeled PT 1-10",
+  "iEEGPlacementScheme": "ECoG grids/strips + 1 depth"
+}

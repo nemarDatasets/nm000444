@@ -1,0 +1,4 @@
+filename	acq_time	monitoring_day	source_file
+ieeg/sub-UMHS0023_ses-0003_task-ltm_acq-day05_ieeg.vhdr	2013-01-01T19:48:59	5	UMHS-0023-0003.day-05.dat
+ieeg/sub-UMHS0023_ses-0003_task-ltm_acq-day06_ieeg.vhdr	2013-01-01T07:00:25	6	UMHS-0023-0003.day-06.dat
+eeg/sub-UMHS0023_ses-0003_task-ltm_acq-day06scalp_eeg.vhdr	2013-01-01T07:00:26	6	UMHS-0023-0003.day-06-scalp.dat

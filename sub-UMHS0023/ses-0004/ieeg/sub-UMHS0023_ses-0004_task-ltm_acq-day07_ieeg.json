@@ -1,0 +1,18 @@
+{
+  "TaskName": "ltm",
+  "TaskDescription": "Clinical multi-day long-term video-EEG monitoring for pre-surgical epilepsy evaluation (no experimental task); continuous recording with clinical and automatic annotations",
+  "InstitutionName": "University of Michigan",
+  "SamplingFrequency": 4096.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 86359.21264648438,
+  "RecordingType": "discontinuous",
+  "EEGChannelCount": 19,
+  "ECGChannelCount": 2,
+  "MiscChannelCount": 2,
+  "iEEGReference": "Referential recording: every Persyst channel is named '<contact>-Ref' (common reference); the reference electrode is not described in the source",
+  "ECOGChannelCount": 41,
+  "SEEGChannelCount": 28,
+  "iEEGElectrodeGroups": "LAT: 36-41 LAT grid; LH: 42-51 LH depth (report: \"spread to the hippocampus which fired independently. In one instance, there was onset over the LH electrode\"); LS: 60-69 LS depth (eleven seizures had onset at LS1; target not stated); LT: 1-35 LT grid (report: seizure onsets \"over the LT grid\"; no placement key in the report); PV: 52-59 PV depth (patient has a periventricular heterotopia; target not stated)",
+  "iEEGPlacementScheme": "ECoG grids + depths"
+}

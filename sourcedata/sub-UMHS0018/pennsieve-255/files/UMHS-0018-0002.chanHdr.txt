@@ -1,0 +1,9 @@
+nChan     62
+nChanTot  62
+macro     [1:62]
+micro     []
+depth     [1:40]
+ECoG      []
+external  [41:59]
+chanMap   []
+chanMap_local []

@@ -1,0 +1,23 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	description	persyst_name	soz	resected	high_iis
+Fp1	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	Fp1-Ref	n/a	n/a	n/a
+F7	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	F7-Ref	n/a	n/a	n/a
+T3	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	T3-Ref	n/a	n/a	n/a
+T5	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	T5-Ref	n/a	n/a	n/a
+O1	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	O1-Ref	n/a	n/a	n/a
+F3	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	F3-Ref	n/a	n/a	n/a
+C3	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	C3-Ref	n/a	n/a	n/a
+P3	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	P3-Ref	n/a	n/a	n/a
+Fz	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	Fz-Ref	n/a	n/a	n/a
+Cz	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	Cz-Ref	n/a	n/a	n/a
+Pz	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	Pz-Ref	n/a	n/a	n/a
+Fp2	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	Fp2-Ref	n/a	n/a	n/a
+F8	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	F8-Ref	n/a	n/a	n/a
+T4	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	T4-Ref	n/a	n/a	n/a
+T6	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	T6-Ref	n/a	n/a	n/a
+O2	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	O2-Ref	n/a	n/a	n/a
+F4	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	F4-Ref	n/a	n/a	n/a
+C4	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	C4-Ref	n/a	n/a	n/a
+P4	EEG	µV	n/a	n/a	292.571	scalp	scalp EEG (10-20)	P4-Ref	n/a	n/a	n/a
+EKG1	ECG	µV	n/a	n/a	292.571	n/a	EKG	EKG1-Ref	n/a	n/a	n/a
+EKG2	ECG	µV	n/a	n/a	292.571	n/a	EKG	EKG2-Ref	n/a	n/a	n/a
+Event	MISC	µV	n/a	n/a	292.571	n/a	Persyst Event channel	Event-Ref	n/a	n/a	n/a

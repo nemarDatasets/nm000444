@@ -1,0 +1,125 @@
+
+EPILEPSY LABORATORY
+CLINICAL NEUROPHYSIOLOGY LABORATORIES
+DEPARTMENT OF NEUROLOGY
+UNIVERSITY OF MICHIGAN
+ 
+Patient: 22 Age: 39 y.o. 
+
+Introduction: The patient is a 39 y.o. male with a history of refractory epilepsy, non-accidental head trauma at 3 months, right sided spastic hemiparesis, and language impairment who is s/p depth electrode placement on [date removed]. His semiology involves dizziness and lightheadedness followed by rhythmic movements of the right hemibody. This long-term video-EEG monitoring study was performed for pre-surgical planning. The patient is on neuroactive medications. 
+ 
+He has a current medication list which includes the following prescription(s): acetaminophen (TYLENOL), clonazepam (KLONOPIN), lamotrigine (LAMICTAL), lamotrigine (LAMICTAL), lamotrigine (LAMICTAL), levetiracetam (KEPPRA), oxcarbazepine (OXTELLAR XR), and sertraline (ZOLOFT), and the following Inpatient/Clinic-Administered Medications: acetaminophen (TYLENOL), ancef, clonazepam (KLONOPIN), dextrose, docusate sodium (COLACE), heparin, hydralazine (APRESOLINE), hydrocodone-acetaminophen (NORCO), insulin lispro (HUMALOG), labetalol (TRANDATE), lamoTRIgine (LaMICtal) tablet 350 mg, levETIRAcetam (KEPPRA) tablet 2,000 mg, lidocaine-diphenhydramine-alum-mag hydroxide (MAGIC MOUTHWASH), morphine, ondansetron (ZOFRAN) **OR** ondansetron (ZOFRAN), oxcarbazepine (TRILEPTAL), senna (SENOKOT), and sertraline (ZOLOFT).
+ 
+Baseline EEG Recording: No formal baseline recording was obtained.
+ 
+Depth Electrodes:
+LA: L hippocampal head (1-8) - green
+LB: L hippocampal body (1-8) - brown
+LC: L hippocampal tail (1-8) - orange
+LD: L frontal (1-10) - purple
+LE: L parietal (1-10) - blue
+ 
+Day 1 -, starting at 08:54
+ 
+Interictal EEG Samples: On the depth electrodes, there were frequent negative sharps with after-going slow waves at LC6/7 and sharps with after-going slow waves at LA3 with a field to LA2 and LB1 as well as at LB1 with a field to LA4 and, occasionally, a broader field to LC1/2. Rare, less prominent positive sharp waves at LC1/2 were seen.
+ 
+On scalp EEG, during wakefulness, there was a posterior dominant rhythm of 10 Hz that was reactive to eye opening and closure. A normal anterior-posterior amplitude-frequency gradient was seen. During drowsiness there were bursts of diffuse slowing and waxing and waning of the posterior dominant rhythm. During stage II sleepa symmetric V waves, K complexes, and sleep spindles were seen, better formed over the right. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharps with after-going slow waves seen frequently at LC6/7 and LA3 and seen rarely at LC1/2 as well as the spikes at LB1 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurology team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+Day 2 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. In this day's recording, the sharp waves at LA3 tended to have a broader field extending to LB1-3. Occasionally, buzzes of fast activity were seen at LA3.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharps with after-going slow waves seen most frequently LA3 sometimes with a broad field but also seen at LC6/7 and seen rarely at LC1/2, the spikes at LB1, and the fast activity at LA3 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurology team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+  
+Day 3 - 
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. There were occasional brief discharges of diffuse gamma activity that lasted 1-2 seconds.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had 5 push button events to indicate a seizure which started at 17:54.
+ 
+Seizure # 1: (17:54:21 - 18:02:17): Clinically the seizure started at 17:54:36 when the patient said "I'm having a seizure." This was followed by right arm flexion with dystonic posturing. The right arm then elevated and remained flexed during which the patient seemed aware and acknowledged the staff. The right arm briefly relaxed, this was followed by oral automatisms and lip smacking. Flexion of both arms then occurred. At 17:59:07 there was forced head deviation to the right followed by clonic right arm shaking. At 18:00:50 the patient's head moved backwards then moved to the left with a leftward gaze as the seizure became bihemispheric. After this there was rhythmic generalized tonic-clonic movements which stopped as the seizure terminated at 18:02:17.
+ 
+Electrographically the seizure began before clinical onset at 17:54:21 with a lead in of spikes at LA2/1 and LB1. The spikes became rhythmic with 3-4Hz rhythmic spike and wave discharges max at LA2 with a broader field towards LA3 as well as LC2>LC1. As the seizure progressed the rhythmic 3-4 Hz spikes spread to involve LA3/4/5/6/7/8 and LC1/2/3 and eventually LC6/7. Then rhythmic 2-3 Hz polyspike discharges were noted at LA8>LA7 and LC6>LC7. At 17:59:36 LD8/9/10 were also involved with rhythmic 8-9 Hz spikes. As the seizure generalized there was clear involvement of LA8, LC6, LD8/9/10, and LE 5.
+ 
+On the surface electrodes rhythmic 2-3 Hz spikes at F7/T3 with a broader field toward the midline. This evolved to sharply contoured theta broadly over the left hemisphere. Rhythmic delta was present over the left anterior temporal region with occasional phase reversals at T3 and continued in this fashion with rhythmic spikes also occurring at P3/O1. Generalized 2-3 delta with embedded spikes was present at 18:01:08 as the seizure became bihemispheric. Following termination of the seizure at 18:02:17 there was diffuse attenuation of the EEG followed by diffuse polymorphic 0.5-1 Hz delta activity. 2 mg IV lorazepam was given at 18:08.
+ 
+Summary: During this day of recording one electroclinical seizure was recorded with onset beginning over the LA (hippocampal head) and LB (hippocampal body) electrodes prior to clinical onset. The sharps with after-going slow waves seen most frequently LA3 sometimes with a broad field but also seen at LC6/7 and seen rarely at LC1/2, the spikes at LB1, and the fast activity at LA3 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate. The primary team was instructed to give 5mg IV diazepam for further seizures and to give 350 mg Lamictal in the AM.
+Today the patient's oxcarbazepine will be discontinued, his lamotrigine will be decreased to 200 mg for his PM dose.
+ 
+ 
+Day 4 - 
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharps with after-going slow waves seen most frequently LA3 sometimes with a broad field but also seen at LC6/7 and seen rarely at LC1/2, the spikes at LB1, and the fast activity at LA3 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate. 
+Day 5 - 
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had 2 electroclinical seizures.
+ 
+Seizure 1 (01:22): Clinically, this began with tapping of the left foot beginning 14 seconds after the earliest electrographic onset. He then had a paucity of movement and said "I'm having a seizure". He grunted as his right arm flexed and appeared to fight it with his left hand. The camera was then blocked for a remainder of the seizure. When visible, he had eye deviation to the left, a paucity of movement with intermittent lip smacking. He was not responsive during this time although he was able to track. He had flexion at his hips and knees with his feet lifted off of the bed through a majority of the seizure.
+ 
+On intracranial EEG, the earliest electrographic onset involved a negative spike at LA2, LA3 with a field to LA1, 4,5, LB1, and LC1-3. This was followed in 3 seconds By 2-3 delta maximal at LA2 with a field to LA 3, LC1. This was followed by sharply contoured 7-8 Hz activity in the same distribution that became monomorphic theta followed by the build of alpha at LA1-3, LB1, LC1-2 that evolved to 7-10 Hz theta/alpha activity in the same distribution. This evolved to 1.5-2 Hz delta with a spread in field to involve the entire LA, LB, and LC electrodes. This subsequently accelerated to 5-6 Hz theta activity with a field spreading to the LD electrode with very subtle involvement of the LE electrode. There was subsequent evolvement to 2-4 Hz spike-wave discharges over LA1-5 and LC1-4 with a field over the LA and LC electrodes with sudden offset followed by 2-3 Hz semi-periodic sharp waves maximal at LC6-8 with a field over LD8-10 seen every 1-2 seconds before ending.
+ 
+On scalp, with the earliest electrographic onset, there was a sharp wave at F7, F3, Fp1 followed by bifrontally-predominant, low-amplitude 1-2 Hz delta activity. In 26 seconds from earliest electrographic onset, there was a build of 2 Hz sharply contoured delta over the left temporal chain with a broad field that evolved to 5 Hz theta that slowed to 1.5 Hz delta. The end of the seizure was obscured by motion artifact on EEG.
+ 
+Seizure 2 (05:50): Clinically, the patient had an arousal from drowsiness and said he was having a seizure while having dystonic flexion of his right arm. The patient was able to push the button command after onset. He then had a paucity of movement. After this point, he was no longer following commands or responding to questioning. He had flexion at his hips and knees with his feet lifted off of the bed. The earliest clinical sign was 27 seconds from the earliest electrographic onset on intracranial EEG.
+ 
+On intracranial EEG, the earliest onset involved a spike at LA2-4, LB1 with a field to LC1-3. There was subsequent sharply contoured theta maximal at LA2 and 3 with an intermittent field to LB1 with low-amplitude, blunted transients at these locations seen every 1-2 seconds. There was then build of low amplitude alpha/beta activity at LA2 and 3 with a spread in field to LB1. This evolved to form theta/alpha activity (5-10 Hz) with embedded sharps at LA1-3, LB1, LC1-2 with a subtle field over the LA, LB, and LC electrodes. This evolved to 1.5-2 Hz rhythmic delta at LA2-3, LC6 with a field over the LA, LB, and LC electrodes. There was then build of beta activity at LA2, 3, and LB1 with evolution to 3-5 Hz spike-wave maximal at LA2 and 3 with spread to the LA and LC electrodes. There was intermittent attenuation of this activity lasting 0.5-1 seconds and there were subsequently short bursts of this activity lasting 0.5-2 seconds. This was followed by semi-periodic sharp waves over the LA and LC seen every 1.5 seconds with subsequent semi-periodic sharps at LC6 seen at 1.5 Hz with a field to LD8-10 and LA2-3, LA8, and LB1.
+ 
+The earliest electrographic onset on scalp involved poorly modulated 5-7 Hz theta over F7 and Fp1 that evolved to form sharply contoured 2 Hz delta, maximal F7 and F3 with a subtle diffuse field. The record was then obscured by EMG and motion artifact but, when visible, there was diffuse, monomorphic 5 Hz theta that slowed to 1.5-3 Hz delta with embedded sharps. At the end of the seizure, he attempted to sit up with continued dystonic flexion of his right arm and flexion at his hips. 
+ 
+In addition, there was a push button for a possible aura at 04:16 with no electrographic correlate. 
+ 
+Summary: During this day of recording 2 typical electroclinical seizures were recorded with a correlate on intracranial EEG beginning over the LA electrode with a field to LB and LC suggestive of mesial temporal onset. This correlate preceded the earliest clinical signs by 14-27 seconds. The sharps with after-going slow waves seen most frequently LA3 sometimes with a broad field but also seen at LC6/7 and seen rarely at LC1/2, the spikes at LB1, and the fast activity at LA3 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate. 
+Day 6 
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharps with after-going slow waves seen most frequently LA3 sometimes with a broad field but also seen at LC6/7 and seen rarely at LC1/2, the spikes at LB1, and the fast activity at LA3 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate. 
+Day 7 - 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had 4 seizures:
+ 
+12:58:47 - The ictal rhythm began with rhythmic 0.5- 1 Hz high amplitude sharp waves at LA 3/2 that evolved into 4- 5 Hz blunted sharp waves followed by attenuation at LA3/2 for 7 seconds. Subsequently, the ictal rhythm consisted of 12-13 hz fast activity at LA 2/3 and LB 1, that evolved into high amplitude 8-9 Hz sharp waves that waxed and waned and decelerated to 3-4 Hz delta -theta waves before the offset. The ictal rhythm had an extended field to LC 1/2. The clinical semiology consisted of a change in facial expression, staring, brief upward eye deviation, subtle left hand automatisms while the right arm remained flexed as it was noticed to be, even prior to the onset of the electrographic correlate. The seizure lasted approximately 2 minutes. 
+ 
+15:47:51 - The ictal rhythm was similar to the previous seizure at 12:58. There was no definite clinical correlate. The patient continued to speak and interact with the care giver during the seizure. The seizure lasted 50 seconds approximately.
+ 
+15:55:28 - The ictal rhythm was similar to the previous seizure at 12:58. There was no definite clinical correlate. The patient was looking at his phone and moved his crossed legs in a semirhythmic fashion that appeared to be voluntary and continued even after the end of seizure. The seizure lasted 22 seconds approximately.
+ 
+21:01:00- The ictal rhythm was similar to the previous seizure at 12:58. The clinical semiology consisted of a dystonic elevation and flexion of the right arm. He said "call" indicating he was having a seizure and then began shaking both arms. He attempted to stop the dystonic flexion of his right arm with his left arm. He then had flexion of his left arm and froze in that position for several seconds. He was able to answer questions appropriately and follow commands during this seizure. 
+ 
+Summary: During this day of recording there were 3 focal seizures recorded at LA 3/2 with a spread to LB1. The sharps with after-going slow waves seen most frequently LA3 sometimes with a broad field but also seen at LC6/7 and seen rarely at LC1/2, the spikes at LB1, and the fast activity at LA3 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate. 
+ 
+ 
+Day 8 - through 16:09
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The sharps with after-going slow waves seen most frequently LA3 sometimes with a broad field but also seen at LC6/7 and seen rarely at LC1/2, the spikes at LB1, and the fast activity at LA3 conferred an increased risk of focal-onset seizures. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+ 
+Summary of EEG and Behavior: The interictal intracranial EEG was abnormal due to sharp waves seen most frequently at LA3 (sometimes extending to LA2/4, LB1), and also seen frequently at LC1/2, LB1, and LC6/7, as well as fast activity at LA3. Five of the patient’s typical events were recorded with dystonic posturing of the right arm. The intracranial EEG change first occurred at LA2/3 with spread to LB1. In shorter seizures, the seizures remained confined to electrodes LA, LB, and LC (the hippocampal electrodes). Two subclinical seizures with identical electrographic correlates were seen. 
+ 
+Clinical Correlation: This 8 day EEG recording was an abnormal awake and asleep EEG. The sharps with after-going slow waves seen most frequently LA3 sometimes with a broad field but also seen at LC6/7 and seen rarely at LC1/2, the spikes at LB1, and the fast activity at LA3 conferred an increased risk of focal-onset seizures. Seven of the patient's seizures were captured (5 with clinical correlates), and were all most consistent with mesial temporal onset. 
+ 
+This EEG was reviewed with epilepsy attending. The above findings were conveyed to the primary team at regular intervals, and advice on management was given when appropriate.
+I have reviewed the interpretation of this diagnostic test. I agree with the documented findings as edited by me.
+ 
+ 
+Clinical Diagnosis Code: 
+345.51 G40.019 Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with seizures of localized onset, intractable, without status epilepticus (e.g. BECTS, CEOP)
+ 

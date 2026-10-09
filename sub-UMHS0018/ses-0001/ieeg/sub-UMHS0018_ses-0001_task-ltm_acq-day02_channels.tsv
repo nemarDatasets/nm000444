@@ -1,0 +1,63 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	description	persyst_name	soz	resected	high_iis
+AL1	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 1	AL1-Ref	false	true	false
+AL2	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 2	AL2-Ref	false	false	false
+AL3	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 3	AL3-Ref	false	false	false
+AL4	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 4	AL4-Ref	false	false	false
+AL5	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 5	AL5-Ref	false	false	false
+AL6	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 6	AL6-Ref	false	false	false
+AL7	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 7	AL7-Ref	false	false	false
+AL8	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 8	AL8-Ref	false	false	false
+AL9	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 9	AL9-Ref	false	false	false
+AL10	SEEG	µV	n/a	n/a	4096.0	AL	AL depth contact 10	AL10-Ref	false	false	false
+BD1	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 1	BD1-Ref	true	true	true
+BD2	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 2	BD2-Ref	true	true	false
+BD3	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 3	BD3-Ref	true	false	false
+BD4	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 4	BD4-Ref	true	false	false
+BD5	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 5	BD5-Ref	false	false	false
+BD6	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 6	BD6-Ref	false	false	false
+BD7	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 7	BD7-Ref	false	false	false
+BD8	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 8	BD8-Ref	false	false	false
+BD9	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 9	BD9-Ref	false	false	false
+BD10	SEEG	µV	n/a	n/a	4096.0	BD	BD depth contact 10	BD10-Ref	false	false	false
+CD1	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 1	CD1-Ref	false	false	false
+CD2	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 2	CD2-Ref	false	false	false
+CD3	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 3	CD3-Ref	false	false	false
+CD4	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 4	CD4-Ref	false	false	false
+CD5	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 5	CD5-Ref	false	false	false
+CD6	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 6	CD6-Ref	false	false	false
+CD7	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 7	CD7-Ref	false	false	false
+CD8	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 8	CD8-Ref	false	false	false
+CD9	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 9	CD9-Ref	false	false	false
+CD10	SEEG	µV	n/a	n/a	4096.0	CD	CD depth contact 10	CD10-Ref	false	false	false
+DD1	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 1	DD1-Ref	false	false	false
+DD2	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 2	DD2-Ref	false	false	false
+DD3	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 3	DD3-Ref	false	true	false
+DD4	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 4	DD4-Ref	false	true	false
+DD5	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 5	DD5-Ref	false	false	false
+DD6	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 6	DD6-Ref	false	false	false
+DD7	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 7	DD7-Ref	false	false	false
+DD8	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 8	DD8-Ref	false	false	false
+DD9	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 9	DD9-Ref	false	false	false
+DD10	SEEG	µV	n/a	n/a	4096.0	DD	DD depth contact 10	DD10-Ref	false	false	false
+Fp1	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Fp1-Ref	n/a	n/a	n/a
+F7	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F7-Ref	n/a	n/a	n/a
+T3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T3-Ref	n/a	n/a	n/a
+T5	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T5-Ref	n/a	n/a	n/a
+O1	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	O1-Ref	n/a	n/a	n/a
+F3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F3-Ref	n/a	n/a	n/a
+C3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	C3-Ref	n/a	n/a	n/a
+P3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	P3-Ref	n/a	n/a	n/a
+Fz	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Fz-Ref	n/a	n/a	n/a
+Cz	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Cz-Ref	n/a	n/a	n/a
+Pz	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Pz-Ref	n/a	n/a	n/a
+Fp2	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Fp2-Ref	n/a	n/a	n/a
+F8	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F8-Ref	n/a	n/a	n/a
+T4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T4-Ref	n/a	n/a	n/a
+T6	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T6-Ref	n/a	n/a	n/a
+O2	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	O2-Ref	n/a	n/a	n/a
+F4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F4-Ref	n/a	n/a	n/a
+C4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	C4-Ref	n/a	n/a	n/a
+P4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	P4-Ref	n/a	n/a	n/a
+EKG1	ECG	µV	n/a	n/a	4096.0	n/a	EKG	EKG1-Ref	n/a	n/a	n/a
+EKG2	ECG	µV	n/a	n/a	4096.0	n/a	EKG	EKG2-Ref	n/a	n/a	n/a
+Event	MISC	µV	n/a	n/a	4096.0	n/a	Persyst Event channel	Event-Ref	n/a	n/a	n/a

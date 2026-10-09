@@ -1,0 +1,129 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	description	persyst_name	soz	resected	high_iis
+PR1	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 1	PR1-Ref	false	false	false
+PR2	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 2	PR2-Ref	false	false	false
+PR3	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 3	PR3-Ref	false	false	false
+PR4	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 4	PR4-Ref	false	false	false
+PR5	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 5	PR5-Ref	false	false	false
+PR6	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 6	PR6-Ref	false	false	false
+PR7	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 7	PR7-Ref	false	false	false
+PR8	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 8	PR8-Ref	false	false	false
+PR9	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 9	PR9-Ref	false	false	false
+PR10	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 10	PR10-Ref	false	false	false
+PR11	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 11	PR11-Ref	false	false	false
+PR12	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 12	PR12-Ref	false	false	false
+PR13	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 13	PR13-Ref	false	false	false
+PR14	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 14	PR14-Ref	false	false	false
+PR15	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 15	PR15-Ref	false	false	false
+PR16	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 16	PR16-Ref	false	false	false
+PR17	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 17	PR17-Ref	false	false	false
+PR18	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 18	PR18-Ref	false	false	false
+PR19	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 19	PR19-Ref	false	false	false
+PR20	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 20	PR20-Ref	false	false	false
+PR21	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 21	PR21-Ref	false	false	false
+PR22	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 22	PR22-Ref	false	false	false
+PR23	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 23	PR23-Ref	false	false	false
+PR24	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 24	PR24-Ref	false	false	false
+PR25	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 25	PR25-Ref	false	false	false
+PR26	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 26	PR26-Ref	false	false	false
+PR27	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 27	PR27-Ref	false	false	false
+PR28	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 28	PR28-Ref	false	false	false
+PR29	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 29	PR29-Ref	false	false	false
+PR30	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 30	PR30-Ref	false	false	false
+PR31	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 31	PR31-Ref	false	false	false
+PR32	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 32	PR32-Ref	false	false	false
+PR33	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 33	PR33-Ref	false	false	false
+PR34	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 34	PR34-Ref	false	false	false
+PR35	ECOG	µV	n/a	n/a	4096.0	PR	PR grid contact 35	PR35-Ref	false	false	false
+PT1	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 1	PT1-Ref	false	false	false
+PT2	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 2	PT2-Ref	false	false	false
+PT3	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 3	PT3-Ref	false	false	false
+PT4	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 4	PT4-Ref	false	false	false
+PT5	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 5	PT5-Ref	false	false	false
+PT6	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 6	PT6-Ref	false	false	false
+PT7	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 7	PT7-Ref	false	false	false
+PT8	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 8	PT8-Ref	false	false	false
+PT9	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 9	PT9-Ref	false	false	false
+PT10	ECOG	µV	n/a	n/a	4096.0	PT	PT grid contact 10	PT10-Ref	false	false	false
+LT1	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 1	LT1-Ref	false	true	false
+LT2	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 2	LT2-Ref	false	true	false
+LT3	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 3	LT3-Ref	false	true	false
+LT4	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 4	LT4-Ref	false	true	false
+LT5	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 5	LT5-Ref	false	true	false
+LT6	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 6	LT6-Ref	false	true	false
+LT7	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 7	LT7-Ref	false	false	false
+LT8	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 8	LT8-Ref	false	true	false
+LT9	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 9	LT9-Ref	false	true	false
+LT10	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 10	LT10-Ref	false	true	false
+LT11	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 11	LT11-Ref	false	true	false
+LT12	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 12	LT12-Ref	false	true	false
+LT13	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 13	LT13-Ref	false	false	false
+LT14	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 14	LT14-Ref	false	false	false
+LT15	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 15	LT15-Ref	false	false	false
+LT16	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 16	LT16-Ref	false	false	false
+LT17	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 17	LT17-Ref	false	true	false
+LT18	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 18	LT18-Ref	false	true	false
+LT19	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 19	LT19-Ref	false	true	false
+LT20	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 20	LT20-Ref	false	false	false
+LT21	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 21	LT21-Ref	false	false	false
+LT22	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 22	LT22-Ref	false	false	false
+LT23	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 23	LT23-Ref	false	false	false
+LT24	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 24	LT24-Ref	false	false	false
+LT25	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 25	LT25-Ref	false	false	false
+LT26	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 26	LT26-Ref	false	false	false
+LT27	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 27	LT27-Ref	false	false	false
+LT28	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 28	LT28-Ref	false	false	false
+LT29	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 29	LT29-Ref	false	false	false
+LT30	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 30	LT30-Ref	false	false	false
+LT31	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 31	LT31-Ref	false	false	false
+LT32	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 32	LT32-Ref	false	false	false
+LT33	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 33	LT33-Ref	false	false	false
+LT34	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 34	LT34-Ref	false	false	false
+LT35	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 35	LT35-Ref	false	false	false
+BT1	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 1	BT1-Ref	false	true	false
+BT2	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 2	BT2-Ref	false	true	false
+BT3	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 3	BT3-Ref	false	true	false
+BT4	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 4	BT4-Ref	false	true	false
+BT5	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 5	BT5-Ref	false	true	false
+BT6	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 6	BT6-Ref	false	true	true
+BT7	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 7	BT7-Ref	false	true	true
+BT8	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 8	BT8-Ref	false	true	true
+BT9	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 9	BT9-Ref	false	true	false
+BT10	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 10	BT10-Ref	false	true	false
+BT11	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 11	BT11-Ref	true	true	true
+BT12	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 12	BT12-Ref	true	true	true
+BT13	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 13	BT13-Ref	false	true	false
+BT14	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 14	BT14-Ref	false	true	false
+BT15	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 15	BT15-Ref	false	true	false
+BT16	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 16	BT16-Ref	false	true	true
+BT17	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 17	BT17-Ref	false	true	true
+BT18	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 18	BT18-Ref	false	true	false
+BT19	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 19	BT19-Ref	false	true	false
+BT20	ECOG	µV	n/a	n/a	4096.0	BT	BT grid contact 20	BT20-Ref	false	true	false
+AT1	ECOG	µV	n/a	n/a	4096.0	AT	AT strip contact 1	AT1-Ref	false	true	false
+AT2	ECOG	µV	n/a	n/a	4096.0	AT	AT strip contact 2	AT2-Ref	false	true	false
+AT3	ECOG	µV	n/a	n/a	4096.0	AT	AT strip contact 3	AT3-Ref	false	true	false
+AT4	ECOG	µV	n/a	n/a	4096.0	AT	AT strip contact 4	AT4-Ref	false	true	false
+AT5	ECOG	µV	n/a	n/a	4096.0	AT	AT strip contact 5	AT5-Ref	false	true	false
+AT6	ECOG	µV	n/a	n/a	4096.0	AT	AT strip contact 6	AT6-Ref	false	true	false
+FP1	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	FP1-Ref	n/a	n/a	n/a
+F7	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F7-Ref	n/a	n/a	n/a
+T3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T3-Ref	n/a	n/a	n/a
+T5	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T5-Ref	n/a	n/a	n/a
+O1	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	O1-Ref	n/a	n/a	n/a
+F3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F3-Ref	n/a	n/a	n/a
+C3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	C3-Ref	n/a	n/a	n/a
+P3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	P3-Ref	n/a	n/a	n/a
+FZ	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	FZ-Ref	n/a	n/a	n/a
+CZ	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	CZ-Ref	n/a	n/a	n/a
+PZ	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	PZ-Ref	n/a	n/a	n/a
+FP2	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	FP2-Ref	n/a	n/a	n/a
+F8	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F8-Ref	n/a	n/a	n/a
+T4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T4-Ref	n/a	n/a	n/a
+T6	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T6-Ref	n/a	n/a	n/a
+O2	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	O2-Ref	n/a	n/a	n/a
+F4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F4-Ref	n/a	n/a	n/a
+C4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	C4-Ref	n/a	n/a	n/a
+P4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	P4-Ref	n/a	n/a	n/a
+EKG1	ECG	µV	n/a	n/a	4096.0	n/a	EKG	EKG1-Ref	n/a	n/a	n/a
+EKG2	ECG	µV	n/a	n/a	4096.0	n/a	EKG	EKG2-Ref	n/a	n/a	n/a
+Event	MISC	µV	n/a	n/a	4096.0	n/a	Persyst Event channel	Event	n/a	n/a	n/a

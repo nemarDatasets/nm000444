@@ -1,0 +1,6 @@
+
+1-10 ALK depth
+11-20 BDK depth
+21-30 CD K depth
+31-40 DD K depth
+41-61 scalp

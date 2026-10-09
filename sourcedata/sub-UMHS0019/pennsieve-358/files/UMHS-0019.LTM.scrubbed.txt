@@ -1,0 +1,186 @@
+
+Referring physician: [name removed]
+ 
+Introduction: Patient 19 is a 56 y.o. female with a history of pharmacoresistant localization-related epilepsy with 2 spell types: 1) rising epigastric sensation with LOA, moaning/groaning, L face contortion, grunting and sniffing, oral automatisms. Sometimes bipedal automatisms; 2) various strange behaviors such as repetitive phrases, screaming, aimless wandering. This long-term video-EEG monitoring study was performed in order to diagnose the etiology of the patient's clinical events. The patient is on neuroactive medications. 
+ 
+She  has a current medication list which includes the following prescription(s): acetaminophen/diphenhydramine, calcium-vitamin d, levetiracetam (KEPPRA), and oxcarbazepine (TRILEPTAL), and the following Inpatient/Clinic-Administered Medications: acetaminophen (TYLENOL), bisacodyl (DULCOLAX) **OR** bisacodyl (DULCOLAX), calcium citrate-vitamin d3 (CITRACAL + D), calcium gluconate in 0.9% nacl, calcium gluconate, ancef, dextrose, docusate sodium (COLACE), hydralazine (APRESOLINE), insulin lispro (HUMALOG), labetalol (TRANDATE), levETIRAcetam (KEPPRA) tablet 2,000 mg, magnesium oxide, magnesium sulfate in water, magnesium sulfate in water or d5w, ondansetron (ZOFRAN) **OR** ondansetron (ZOFRAN), oxcarbazepine (TRILEPTAL), oxycodone (ROXICODONE), polyethylene glycol 3350 (MIRALAX), potassium and sodium phosphates (PHOS-NAK), potassium chloride (KLOR-CON), potassium chloride, potassium chloride, ranitidine (ZANTAC), senna (SENOKOT), sodium chloride, and sodium phosphate 15 mmol in dextrose 5% 115 mL IVPB.
+ 
+No scalp recording was obtained on the first day of recording. 
+ 
+Key for intracranial grids:
+ 
+PR: Parietal (Right): a 5x7 electrode grid was placed over the right lateral parietal neocortex. Contact 1 was most posterior and superior. The most posterior contacts were overriding the parietal and occipital lobes. Contact 35 was most anterior and inferior. Contacts 34 and 35 were overriding the lateral temporal (LT) grid and were adjacent to LT 35 and 34, respectively. Contact 34 was just adjacent to the Sylvian fissure.
+PT: Posterior Temporal: a 2x5 electrode grid was placed over the right posterior temporal region overlying the temporal gyrus and occipital lobe. Contact 1 was most posterior and superior. Contact 10 was most anterior and inferior and was over the middle temporal gyrus.
+LT: Lateral Temporal: a 5x7 electrode grid was placed over the right lateral temporal neocortex. Contact 1 was most anterior and inferior on the temporal tip. Contact 35 was most superior and posterior and was just adjacent to the most posterior portion of the Sylvian fissure.
+BT: Basal Temporal: a 4x5 electrode grid was placed over the basal temporal region. Contact 1 was most posterior and medial. Contact 20 was most anterior and lateral.
+AT: Anterior Temporal: a 1x6 electrode strip was placed over the right anterior temporal tip. Contact 1 was most mesial and posterior. Contact 6 was most lateral. Contacts 1 and 2 overlapped with the basal temporal grid.
+ 
+ 
+Baseline EEG Recording: No formal baseline recording was obtained. 
+ 
+Day 1 -, starting at 08:34
+ 
+Interictal EEG Samples: 
+ 
+The intracranial electrodes revealed a background admixture predominantly of theta and alpha in a majority of grids. There was frequent intermittent polymorphic delta slowing also seen over the anterior inferior parietal region (PR 27-28), the inferior anterior lateral temporal region (LT 1-3, 9-11), the entire basal temporal region (BT1-20), and the lateral anterior temporal tip (AT 4-6).
+ 
+There were interictal epileptiform discharges at the following locations:
+PR grid: There were occasional buzzes of fast activity at PR25-27. 
+BT grid: There were frequent spike-wave discharges seen at BT11 and BT17 with a field to BT12, 13, 16, and BT 17. At times, these were seen in trains with surrounding 3-4 Hz semi-rhythmic delta.
+LT grid: There were frequent sharp waves at LT4 and LT11. 
+AT strip: There was occasional 2-3 Hz semi-rhythmic delta activity seen at AT5 sometimes with a field extending to AT4 and BT20.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The buzzes of fast activity at PR25-26; spike-wave discharges, semi-rhythmic delta, and buzzes of fast activity at BT11 and BT17; sharp waves at LT4, LT11; and rhythmic delta at AT5 conferred an increased risk of focal-onset seizures Of note, there were no scalp electrodes placed on this day of recording. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities. The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+Day 2 - 
+ 
+Interictal EEG Samples: Scalp recording was included in this day's recording. The posterior dominant rhythm was 9 Hz with a normal anterior-posterior gradient in frequencies and amplitudes. During drowsiness there were bursts of diffuse slowing and waxing and waning of the posterior dominant rhythm. During stage II sleep symmetric V waves, K complexes, and sleep spindles were seen. 
+ 
+Interictal samples on the intracranial electrodes were similar to those previously recorded. 
+ 
+There were interictal epileptiform discharges at the following locations:
+PR grid: The buzzes of fast activity at PR25-27 seen on the prior day's recording were less prominent in this day's recording. There were frequent runs of 1-2 Hz periodic sharp waves at PR26-28, PR 30-31. 
+PT grid: There were frequent runs of 1-2 Hz periodic sharp waves at PT 10.
+BT grid: There were frequent spike-wave discharges seen at BT11 and BT17 with a field to BT12, 13, 16, and BT 17. At times, these were seen in trains with surrounding 3-4 Hz semi-rhythmic delta.
+LT grid: There were frequent sharp waves at LT4 and LT11 which, at times, occurred in trains with after-going slow waves. There were frequent runs of 1-2 Hz periodic sharp waves at LT7, 14, LT33-35.
+AT strip: There was occasional 2-3 Hz semi-rhythmic delta activity seen at AT5 sometimes with a field extending to AT4 and BT20. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The frequent spikes and sharp waves seen at BT11, 17 and LT 4, 11 conferred an increased risk of focal-onset seizures. The 1-2 Hz periodic sharp waves at PR26-28, PR 30-31, and LT7, 14, 33-35 conferred an increased risk of focal-onset seizures. The buzzes of fast activity at PR 25-27 were of unclear significance but could confer an increased risk of focal-onset seizures. The semi-rhythmic delta over the AT strip was consistent with regional neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+[name removed], MD
+Epilepsy Fellow
+ 
+This EEG was reviewed with epilepsy attending Dr. [name removed]. The above findings were conveyed to the primary team at regular intervals, and advice on management was given when appropriate. Please note, this is a preliminary report and updated on a daily basis. The final report will have a summary of behavior and electrographic findings with clinical correlation. 
+ 
+Day 3 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. The 1-2 Hz periodic sharp waves over the PR grid, LT grid, and PT grid were no longer seen.
+ 
+There were interictal epileptiform discharges at the following locations:
+PR grid: There were occasional buzzes of fast activity at PR25-27.
+BT grid: There were frequent spike-wave discharges seen at BT11 and BT17 with a field to BT6-8, 12, 18. At times, these were seen in trains with surrounding 3-4 Hz semi-rhythmic delta and/or had a field to AT3-5.
+LT grid: There were frequent sharp waves at LT4 and LT11 which, at times, occurred in trains with after-going slow waves. 
+AT strip: There was occasional 2-3 Hz semi-rhythmic delta activity seen at AT5 sometimes with a field extending to AT4 and BT20. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The frequent spikes and sharp waves seen at BT11, 17 and LT 4, 11 conferred an increased risk of focal-onset seizures. The buzzes of fast activity at PR 25-27 were of unclear significance but could confer an increased risk of focal-onset seizures. The 1-2 Hz periodic sharp waves were no longer seen in this day's recording and likely represented transient cortical irritation during surgery. The semi-rhythmic delta over the AT strip was consistent with regional neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+This EEG was reviewed with epilepsy attending Dr. [name removed]. The above findings were conveyed to the primary team at regular intervals, and advice on management was given when appropriate. Please note, this is a preliminary report and updated on a daily basis. The final report will have a summary of behavior and electrographic findings with clinical correlation. 
+ 
+[name removed], DO
+Epilepsy Fellow
+ 
+Day 4 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. The spikes, sharp waves, and rhythmic slowing seen over the PR grid was no longer seen; the sharp waves seen over the LT grid was only rarely seen. Bursts of beta-range and higher frequency activity lasting less than 1 second was seen over PR 26 and 27, sometimes with a field to the posterior/superior area of the LT grid (varying involvement of LT26, 27, LT33-35), were seen. This activity was of unclear significance.
+ 
+There were interictal epileptiform discharges at the following locations:
+BT grid: There were frequent spike-wave discharges seen at BT6-8, 11, 12, 16, 17 (maximal 11, 17) which tended to occur in trains with overriding fast activity. At times, these had a field to AT3-5.
+LT grid: There were rare sharp waves at LT4 and LT11 which, at times, occurred in trains with after-going slow waves and occasionally with overriding fast activity.
+AT strip: There was occasional 2-3 Hz semi-rhythmic delta activity seen at AT3-5 sometimes with a field extending to AT4 and BT20. 
+ 
+There were continued frequent spikes and sharp waves at BT11, 7, and 18.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The frequent spikes and sharp waves seen at BT11, 17 and and rare sharps at LT 4, 11 conferred an increased risk of focal-onset seizures. The buzzes of fast activity at PR 25-27 were of unclear significance but could confer an increased risk of focal-onset seizures. The semi-rhythmic delta over the AT strip was consistent with regional neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+ 
+This EEG was reviewed with epilepsy attending Dr. [name removed]. The above findings were conveyed to the primary team at regular intervals, and advice on management was given when appropriate. Please note, this is a preliminary report and updated on a daily basis. The final report will have a summary of behavior and electrographic findings with clinical correlation. 
+ 
+[name removed], MD 
+[name removed], MD
+Epilepsy Fellows
+ 
+Day 5 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. 
+ 
+There were interictal epileptiform discharges at the following locations:
+BT grid: There were frequent spike-wave discharges seen at BT6-8, 11, 12, 16, 17 (maximal 11, 17). At times, these had a field to AT3-5. There were buzzes of fast activity at BT13, 17-19.
+LT grid: There were rare sharp waves at LT4 and LT11 which, at times, occurred in trains with after-going slow waves and occasionally with overriding fast activity. 
+AT strip: There was occasional 2-4 Hz rhythmic delta activity at AT3-6. There was frequent overriding fast activity.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The frequent spikes and sharp waves seen at BT11, 17; frequent fast activity at AT3-6 and BT13, 17-19; and rare sharps at LT 4, 11 conferred an increased risk of focal-onset seizures. The fast (mostly beta) activity at PR 25-27 were of unclear significance but could confer an increased risk of focal-onset seizures. The semi-rhythmic delta over the AT strip was consistent with regional neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+Day 6 - 
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded described on Day 5 with interictal epileptiform discharges seen at the same electrodes on intracranial EEG. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had three electroclinical seizures.
+ 
+Medication changes: levetiracetam 2000 mg PM dose held. 
+ 
+Seizure 1 (onset at 02:14; lasting 1 minute and 20 seconds): The first clinical sign was 6 seconds after the electrographic change on intracranial EEG. The patient had an arousal at that time and then had a vocalization. She had nonspecific movements of her limbs under the blanket. She had possible right sided manual automatisms where she reached for the side of the bed. She was facing away from the camera so her face was not visible. 
+ 
+On intracranial EEG, the seizure began with a 3-4 Hz periodic spike and after-going slow waves lasting less than 1 second that were maximal at BT11 with a field to BT6, 7, 12, 18-20 and AT 3-6. There was transient overriding fast activity at BT 18 and persistent overriding fast activity over the AT 3-6 and BT 18-20. There was then suppression of activity over the BT grid before a build in alpha/beta activity over this grid, maximal at BT7 and BT12. There was then a development of admixed theta with some embedded sharp waves over these electrodes. This change was concurrent with the development of spike-waves in the alpha range (10-11 Hz) which slowed to the theta range (5 Hz) over PR17-20, PR24-27. There was subsequent spread in field to PR10-11 and LT34. Shortly thereafter, the activity over the BT and AT grids evolved to form 4-5 Hz spike-waves with involvement of PR10-11, PR16-20, and PR24-28. This activity accelerated in frequency and faded over the PR grid while building over the LT grid at electrodes 1-11. The spikes and waves over the BT grid, AT strip and over LT 1-5, 7-11 became more periodic with intervening suppression lasting up to 1 second before abruptly ending at all leads but BT 7, BT12, and BT17. At these electrodes, there was rhythmic 1.5-3 Hz delta slowing with overriding sharps that abruptly ended. Post-ictally, there was suppression of activity over LT1-20 and the BT grid and AT strip.
+ 
+On scalp EEG, this began with a delta wave over the right temporal region with a field to the right paracentral region concurrent with the change on intracranial EEG. The EG was then obscured by motion artifact but, when visible, there was 5-6 Hz monomorphic theta over the right temporal region with a broad field that developed embedded sharp waves. This activity evolved to form 1.5-3 Hz rythmic delta with overriding sharps over the right temporal region with a diffuse field. Post-ictally, there was diffuse delta slowing, best seen over the right temporal region. 
+ 
+Seizure 2 (onset at 09:42); lasting 1.5 minutes): The first clinical sign was 5 seconds after the electrographic change on intracranial EEG. This seizure began with oral automatisms. She then had vocalization with pulling of the face to the left with intermittent nonspecific movements under the blanket. 
+ 
+On intracranial EEG, this was electrographically identical to Seizure 1 until electrographic offset when the activity over the LT grid ended concurrently with the activity over the BT grid and AT strip. There was again post-ictal suppression at LT1-20, the BT grid, and the AT strip.
+ 
+On scalp EEG, there was development of alpha/beta activity over the right hemisphere, maximal over the right temporal region. There was then evolution to 5-6 Hz, quasi-monomorphic theta over the right temporal region which evolved to rhythmic 1.5-3 Hz delta with overriding sharp waves maximal over the right temporal region with a diffuse field. There was post-ictal diffuse delta slowing best seen over the right temporal region. 
+ 
+Seizure 3 (onset at 10:45; lasting 1.5 minutes): This was clinically identical to Seizure 2. 
+ 
+On intracranial EEG, this was similar to Seizure 2 except that the electrographic onset began with a train of spike-waves in the theta-range lasting less than 1 second in the same distribution as that seen at the onset of Seizures 1 and 2. There was earlier involvement of PR18-20, PR25-27 which was seen within 1 second of EEG onset. 
+ 
+On scalp EEG, this was identical to Seizure 2.
+ 
+Seizure 4 (onset at 14:25; lasting 1.5 minutes): The patient was off camera for this seizure initially. A vocalization was heard 16 seconds after electrographic onset on intracranial EEG.
+ 
+On intracranial EEG, this was identical to Seizure 3 except that the offset described above was followed by 5-6 Hz rhythmic theta with embedded sharps which slowed to 2 Hz before ending. 
+ 
+On scalp EEG, this began with a sharp wave maximal at T4 followed by polymorphic delta slowing. There was then development of overriding alpha/beta activity and evolution to monomorphic theta as previously seen.
+ 
+Seizure 5 (onset at 14:59; lasting 1.5 minutes): The earliest clinical change was 7 seconds after electrographic onset on intracranial EEG and involved some subtle facial movements. This was followed by a sigh and oral automatisms beginning 8 seconds later. She was able to respond appropriately to questioning; she was oriented to place and self but not year. 
+ 
+On intracranial and scalp EEG, this was identical to Seizure 1. On scalp EEG, this was identical to Seizure 1. The portion obscured by motion artifact following the delta wave in Seizure 1 on scalp involed polymorphic delta activity with overriding alpha/beta activity that evolved to form monomorphic theta as seen with Seizure 2.
+ 
+Medication changes: 
+Levetiracetam AM dose held
+Valium 5 mg IV given at 11:04
+Levetiracetam 2000 mg BID restarted at night
+ 
+Summary: During this day of recording, after holding levetiracetam, five electroclinical seizures were recorded with onset over the basal temporal grid and anterior temporal strip (at BT11 with a field to BT 6, 7, 12 and AT 3, 4). The frequent spikes and sharp waves seen at BT11, 17; frequent fast activity at AT3-6 and BT13, 17-19; and rare sharps at LT 4, 11 conferred an increased risk of focal-onset seizures. The fast (mostly beta) activity at PR 25-27 were of unclear significance but could confer an increased risk of focal-onset seizures. The semi-rhythmic delta over the AT strip was consistent with regional neuronal dysfunction. Monitoring was continued in order to evaluate for treatment effects. The EKG channel revealed no abnormalities.The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+Day 7 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. The sharp waves at LT 4 and 11 were no longer seen. In this day's recording, the semi-rhythmic delta over the AT strip, at times, developed a field involving part or all of the BT grid.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Medication changes:
+Levetiracetam decreased to 1000 mg BID beginning with AM dose.
+ 
+Summary: During this day of recording no events were recorded. The frequent spikes and sharp waves seen at BT11, 17; frequent fast activity at AT3-6 and BT13, 17-19; and rare sharps at LT 4, 11 conferred an increased risk of focal-onset seizures. The fast (mostly beta) activity at PR 25-27 were of unclear significance but could confer an increased risk of focal-onset seizures. The semi-rhythmic delta over the AT strip was consistent with regional neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.The neurosurgery team was updated regarding the EEG interpretation, and advice on management was given when appropriate.
+Day 8 -  through 16:25
+ 
+Interictal EEG Samples: Interictal samples were identical to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had no events or seizures.
+ 
+Summary: During this day of recording no events were recorded. The frequent spikes and sharp waves seen at BT11, 17, frequent fast activity at AT3-6 and BT6-8, 11, 12, 16, 17, and rare sharps at LT 4, 11 conferred an increased risk of focal-onset seizures. The fast (mostly beta) activity at PR 25-27 were of unclear significance but could confer an increased risk of focal-onset seizures. The semi-rhythmic delta over the AT strip was consistent with regional neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.The neurology team was updated regarding the EEG interpretation, and advice on management was given when appropriate. 
+Summary of EEG and Behavior: The interictal EEG was abnormal. On the intracranial recording, initially periodic sharp waves were seen at LT 7, 14, 33-35, PR 28, 30-31, 22-23, PT 10. These resolved by post-op day 3. Persistently post-operatively, spike-waves were seen at BT 6-8, 11, 12, 16, 17 sometimes with a field to AT 3-5 as well as buzzes of fast activity over AT 3-5, BT11-13, 17-19 frequently associated with sharp waves but sometimes overriding rhythmic delta activity that waxed and waned without clear evolution. There were also periods of fast activity lasting less than 1 second over PR 26 and 27. There were rare sharp waves at LT 4 and 11 that were not seen on the final 2 days of recording.
+ 
+Five of the patient’s typical events of oral automatisms and vocalizations with left facial clonic movements were recorded. The first associated electrographic change involved a sharp wave with after-going slow maximal at BT 11 and 12 with a field to BT6-7, 16-20; AT3-6. This then spread to involve PR 17-20, 24-27 before spreading superiorly to PR 10-11 and inferiorly to LT 34. There was then entrainment of the remainder of the electrodes. On scalp EEG, there was frequently a heralding sharp wave maximal over the right temporal region with subsequent development of alpha/theta activity over the right temporal region which evolved to form monomorphic theta activity within 10 seconds of EEG onset. 
+ 
+Clinical Correlation: This 8 day EEG recording was an abnormal awake and asleep EEG. 
+ 
+The periodic sharp waves seen initially on the intracranial recording over portions of the LT, PR, and PT grids likely represented transient post-operative changes as they were no longer seen beyond post-op day 2. The spike-waves at BT 6-8, 11, 12, 16, 17, AT 3-5, and fast activity over BT 11-13, 17-19, AT 3-5 conferred an increased risk of focal-onset seizures. The intermittent rhythmic delta slowing over the AT grid was suggestive of regional neuronal dysfunction. The periods of fast activity over PR 26 and 27 likely conferred an increased risk of focal-onset seizures. The rare sharp waves at LT 4 and 11 became progressively less frequent until they were no longer seen on the final day of recording; these conferred an increased risk of focal-onset seizures. 
+ 
+Five of the patient's typical electroclinical seizures were captured. The intracranial electrographic correlate was suggestive of mesial temporal onset. The scalp electrographic correlate was identical to those previously recorded. The monomorphic theta seen early in this correlate was suggestive of mesial temporal onset. 
+ 
+This EEG was reviewed with epilepsy attending Dr. [name removed]. The above findings were conveyed to the primary team at regular intervals, and advice on management was given when appropriate.
+[name removed], MD
+Epilepsy Fellow 
+ 
+Clinical Diagnosis Code: 
+345.51 G40.019 Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with seizures of localized onset, intractable, without status epilepticus (e.g. BECTS, CEOP)
+ 

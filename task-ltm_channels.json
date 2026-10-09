@@ -1,0 +1,32 @@
+{
+  "group": {
+    "Description": "Electrode group (electrode name prefix from electrode-placement.docx / LTM.docx); 'scalp' for 10-20 scalp channels; n/a otherwise"
+  },
+  "persyst_name": {
+    "Description": "Channel name in the Persyst .lay [ChannelMap] (the BIDS name drops the common '-Ref' suffix)"
+  },
+  "soz": {
+    "Description": "Contact in the seizure onset zone per the source (clinHdr.txt SOZ or readme.md)",
+    "Levels": {
+      "true": "yes",
+      "false": "no",
+      "n/a": "not given by the source or not an intracranial contact"
+    }
+  },
+  "resected": {
+    "Description": "Contact in the resected volume per the source (clinHdr.txt RV or readme.md)",
+    "Levels": {
+      "true": "yes",
+      "false": "no",
+      "n/a": "not given by the source or not an intracranial contact"
+    }
+  },
+  "high_iis": {
+    "Description": "Contact listed in clinHdr.txt highIIS (frequent interictal spikes)",
+    "Levels": {
+      "true": "yes",
+      "false": "no",
+      "n/a": "not given by the source or not an intracranial contact"
+    }
+  }
+}

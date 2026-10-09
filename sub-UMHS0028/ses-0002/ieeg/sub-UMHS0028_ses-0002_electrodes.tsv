@@ -1,0 +1,65 @@
+name	x	y	z	size	type	group	hemisphere	placement_index	region_text	region_id	soz	resected	high_iis
+AD1	n/a	n/a	n/a	n/a	depth	AD	R	1	The depth electrode was labeled AD 1-6 (right temporal; "AT4/5, AP1/2/3 and AD3/4 which localized to the right anterior and inferior temporal lobe")	n/a	false	true	n/a
+AD2	n/a	n/a	n/a	n/a	depth	AD	R	2	The depth electrode was labeled AD 1-6 (right temporal; "AT4/5, AP1/2/3 and AD3/4 which localized to the right anterior and inferior temporal lobe")	n/a	false	true	n/a
+AD3	n/a	n/a	n/a	n/a	depth	AD	R	3	The depth electrode was labeled AD 1-6 (right temporal; "AT4/5, AP1/2/3 and AD3/4 which localized to the right anterior and inferior temporal lobe")	n/a	true	true	n/a
+AD4	n/a	n/a	n/a	n/a	depth	AD	R	4	The depth electrode was labeled AD 1-6 (right temporal; "AT4/5, AP1/2/3 and AD3/4 which localized to the right anterior and inferior temporal lobe")	n/a	true	true	n/a
+AD5	n/a	n/a	n/a	n/a	depth	AD	R	5	The depth electrode was labeled AD 1-6 (right temporal; "AT4/5, AP1/2/3 and AD3/4 which localized to the right anterior and inferior temporal lobe")	n/a	true	true	n/a
+AD6	n/a	n/a	n/a	n/a	depth	AD	R	6	The depth electrode was labeled AD 1-6 (right temporal; "AT4/5, AP1/2/3 and AD3/4 which localized to the right anterior and inferior temporal lobe")	n/a	true	true	n/a
+FA1	n/a	n/a	n/a	n/a	grid	FA	R	7	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA2	n/a	n/a	n/a	n/a	grid	FA	R	8	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA3	n/a	n/a	n/a	n/a	grid	FA	R	9	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA4	n/a	n/a	n/a	n/a	grid	FA	R	10	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA5	n/a	n/a	n/a	n/a	grid	FA	R	11	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA6	n/a	n/a	n/a	n/a	grid	FA	R	12	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA7	n/a	n/a	n/a	n/a	grid	FA	R	13	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA8	n/a	n/a	n/a	n/a	grid	FA	R	14	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA9	n/a	n/a	n/a	n/a	grid	FA	R	15	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FA10	n/a	n/a	n/a	n/a	grid	FA	R	16	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO11	n/a	n/a	n/a	n/a	grid	FO	R	17	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO12	n/a	n/a	n/a	n/a	grid	FO	R	18	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO13	n/a	n/a	n/a	n/a	grid	FO	R	19	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO14	n/a	n/a	n/a	n/a	grid	FO	R	20	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO15	n/a	n/a	n/a	n/a	grid	FO	R	21	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO16	n/a	n/a	n/a	n/a	grid	FO	R	22	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO17	n/a	n/a	n/a	n/a	grid	FO	R	23	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO18	n/a	n/a	n/a	n/a	grid	FO	R	24	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO19	n/a	n/a	n/a	n/a	grid	FO	R	25	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+FO20	n/a	n/a	n/a	n/a	grid	FO	R	26	The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10 (placement file: 7-26 FO grid)	ifg;pfc	false	false	n/a
+AT1	n/a	n/a	n/a	n/a	strip	AT	R	27	The anterior temporal lobe strip was labeled AT 1-6	tpole	false	true	n/a
+AT2	n/a	n/a	n/a	n/a	strip	AT	R	28	The anterior temporal lobe strip was labeled AT 1-6	tpole	false	true	n/a
+AT3	n/a	n/a	n/a	n/a	strip	AT	R	29	The anterior temporal lobe strip was labeled AT 1-6	tpole	false	true	n/a
+AT4	n/a	n/a	n/a	n/a	strip	AT	R	30	The anterior temporal lobe strip was labeled AT 1-6	tpole	false	true	n/a
+AT5	n/a	n/a	n/a	n/a	strip	AT	R	31	The anterior temporal lobe strip was labeled AT 1-6	tpole	false	true	n/a
+AT6	n/a	n/a	n/a	n/a	strip	AT	R	32	The anterior temporal lobe strip was labeled AT 1-6	tpole	false	true	n/a
+AP1	n/a	n/a	n/a	n/a	strip	AP	R	33	The strip over the posterior aspect of the anterior temporal lobe was labeled AP 1-6	ltc	true	true	n/a
+AP2	n/a	n/a	n/a	n/a	strip	AP	R	34	The strip over the posterior aspect of the anterior temporal lobe was labeled AP 1-6	ltc	false	true	n/a
+AP3	n/a	n/a	n/a	n/a	strip	AP	R	35	The strip over the posterior aspect of the anterior temporal lobe was labeled AP 1-6	ltc	false	true	n/a
+AP4	n/a	n/a	n/a	n/a	strip	AP	R	36	The strip over the posterior aspect of the anterior temporal lobe was labeled AP 1-6	ltc	false	true	n/a
+AP5	n/a	n/a	n/a	n/a	strip	AP	R	37	The strip over the posterior aspect of the anterior temporal lobe was labeled AP 1-6	ltc	false	true	n/a
+AP6	n/a	n/a	n/a	n/a	strip	AP	R	38	The strip over the posterior aspect of the anterior temporal lobe was labeled AP 1-6	ltc	false	true	n/a
+MT1	n/a	n/a	n/a	n/a	strip	MT	R	39	The mid-temporal strip was labeled MT 1-6	ltc	false	true	n/a
+MT2	n/a	n/a	n/a	n/a	strip	MT	R	40	The mid-temporal strip was labeled MT 1-6	ltc	false	true	n/a
+MT3	n/a	n/a	n/a	n/a	strip	MT	R	41	The mid-temporal strip was labeled MT 1-6	ltc	false	true	n/a
+MT4	n/a	n/a	n/a	n/a	strip	MT	R	42	The mid-temporal strip was labeled MT 1-6	ltc	false	true	n/a
+MT5	n/a	n/a	n/a	n/a	strip	MT	R	43	The mid-temporal strip was labeled MT 1-6	ltc	false	true	n/a
+MT6	n/a	n/a	n/a	n/a	strip	MT	R	44	The mid-temporal strip was labeled MT 1-6	ltc	false	true	n/a
+PT1	n/a	n/a	n/a	n/a	grid	PT	R	45	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT2	n/a	n/a	n/a	n/a	grid	PT	R	46	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT3	n/a	n/a	n/a	n/a	grid	PT	R	47	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT4	n/a	n/a	n/a	n/a	grid	PT	R	48	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT5	n/a	n/a	n/a	n/a	grid	PT	R	49	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT6	n/a	n/a	n/a	n/a	grid	PT	R	50	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT7	n/a	n/a	n/a	n/a	grid	PT	R	51	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT8	n/a	n/a	n/a	n/a	grid	PT	R	52	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT9	n/a	n/a	n/a	n/a	grid	PT	R	53	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+PT10	n/a	n/a	n/a	n/a	grid	PT	R	54	The posterior temporal grid 2x5 was labeled PT 1-10	ltc	false	false	n/a
+BT11	n/a	n/a	n/a	n/a	grid	BT	R	55	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT12	n/a	n/a	n/a	n/a	grid	BT	R	56	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT13	n/a	n/a	n/a	n/a	grid	BT	R	57	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT14	n/a	n/a	n/a	n/a	grid	BT	R	58	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT15	n/a	n/a	n/a	n/a	grid	BT	R	59	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT16	n/a	n/a	n/a	n/a	grid	BT	R	60	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT17	n/a	n/a	n/a	n/a	grid	BT	R	61	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT18	n/a	n/a	n/a	n/a	grid	BT	R	62	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT19	n/a	n/a	n/a	n/a	grid	BT	R	63	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a
+BT20	n/a	n/a	n/a	n/a	grid	BT	R	64	The basal temporal 2x5 grid was labeled BT 11-20	vtc	false	false	n/a

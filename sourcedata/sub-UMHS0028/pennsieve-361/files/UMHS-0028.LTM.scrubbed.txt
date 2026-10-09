@@ -1,0 +1,208 @@
+
+Patient 28 Age: 14 y.o. 11 m.o. 
+Dates of recording: 
+ 
+ 
+Introduction: The patient is a 14 y.o. 11 m.o. girl with a history of treatment-resistant focal epilepsy secondary to a right mesial temporal oligodendroglioma, s/p right frontal craniotomy and tumor resection [about 6.5 years ago]. She has continued to have treatment-resistant focal epilepsy and is currently admitted after a right temporal craniotomy with subdural electrode and depth electrode placement over the right temporal and frontal lobes for seizure localization. This long-term video-EEG monitoring study was performed in order to aid in seizure localization. The patient is on neuroactive medications. 
+ 
+She  has a current medication list which includes the following prescription(s): cholecalciferol (VITAMIN D3), clonazepam, eslicarbazepine (APTIOM), medroxyprogesterone (DEPO-PROVERA), melatonin, midazolam, promethazine (PHENERGAN), and zonisamide (ZONEGRAN), and the following Inpatient/Clinic-Administered Medications: acetaminophen (TYLENOL), cefazolin, docusate sodium (COLACE), eslicarbazepine (APTIOM), melatonin, ondansetron (ZOFRAN) **OR** ondansetron (ZOFRAN), oxycodone (ROXICODONE), promethazine (PHENERGAN) 6.25 mg in dextrose 5% 10 mL IV syringe, promethazine (PHENERGAN), sodium chloride 0.9 %, zonisamide (ZONEGRAN), and zonisamide (ZONEGRAN).
+ 
+Key:  Two 4x5 electrode grids that were each cut in half, and three 1x6 electrode strips and one depth electrode with 6 contacts were placed. The anterior temporal lobe strip was labeled AT 1-6. The strip over the posterior aspect of the anterior temporal lobe was labeled AP 1-6. The mid-temporal strip was labeled MT 1-6. The basal temporal 2x5 grid was labeled BT 11-20. The posterior temporal grid 2x5 was labeled PT 1-10. The frontal opercular 2x5 grid was labeled FO 11-20. The mid to anterior frontal 2x5 grid was labeled FA 1-10. The depth electrode was labeled AD 1-6. 
+ 
+A representation of the electrode placement is illustrated here (not anatomically precise or exactly to scale):
+ 
+Right lateral aspect, with anterior brain to the right of the image, and superior brain at the top of the image: 
+ 
+
+ 
+ 
+Basal temporal aspect, with anterior brain to the left of the image, and medial brain at the top of the image:
+ 
+
+ 
+ 
+Baseline EEG Recording: A formal baseline recording was not obtained. 
+ 
+Day 1 -, starting at 11:05
+ 
+Interictal EEG Samples: 
+ 
+On scalp EEG, the awake background was a symmetric, well-modulated 9 Hz posterior dominant rhythm that reacted to eye opening and had a well defined anterior-posterior gradient. There was occasional focal polymorphic theta slowing over the right temporal region.
+ 
+On intracranial EEG, the record revealed leads AT 2-3 were isoelectric with the reference. There were frequent sharp waves that were activated in sleep, maximal at AT 4-5 and AP 1-3 with an occasional field to AD 3-4. There were occasional sharp waves at AP 1-2 that had a phase reversal between these two electrodes. There were rare sharp waves at FA 14-15 and 20. There were occasional runs of semirhythmic 2-3 Hz delta slowing noted in AT 4-5 and AP 2-3. During sleep there were abundant high amplitude sharp/polypike discharges followed by 2-3 seconds of attenuation at AT 4-5 and AP 1-3 that occasionally had a field to AD 3-4.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had 2 subclinical seizures and 1 electroclinical seizure.
+ 
+Seizure 1 (11:31): Electrographically there was 2 Hz rhythmic sharp and slow wave discharges with a phase reversal at AP 1-2. This pattern had a waxing and waning offset but lasted approximately 2 minutes. There was no obvious scalp EEG correlate and there was no obvious clinical correlate. 
+ 
+Seizure 2 (12:26): Electrographically there was 1.5 Hz low amplitude polyspike and wave discharges noted in AT4-5, AP1 that evolved in amplitude and increased in frequency to 2 Hz. The seizure lasted approximately 3 minutes and 37 seconds. There was no obvious clinical correlate.
+ 
+Seizure 3 (17:05-17:08) Electrographically there was a buzz of gamma activity at AT 4>5, AP 1>2/3 then AD 4>3. There was no change in AT 2 and AT 3, but these electrodes have been isoelectric with the reference. This pattern continued, becoming higher in amplitude and evolving into 5-6 Hz spike wave discharges (AP1 and AT4 maximium) followed by a brief pause and then 1-2 Hz high amplitude spike waves which continued to evolve in amplitude and frequency over AP2/3>1, AT4/5, and AD5. Eventually this 4-5 hz spike wave activity spread to MT5>6 before termination. Clinically the patient was sleeping when the seizure began. She had an arousal and looked around the room scared at which time the patient's mother came to beside and asked the patient if she was having a seizure but the patient was unable to respond. She then moved her right arm between her legs and continued to lay in bed. She was able to acknowledge others in the room but was unable to respond verbally. There was a push button activation at 17:07 to indicate this seizure. This was not quite a typical seizure, as the patient was unable to speak at all, and it lacked some motor aspects of her typical seizures (she usually places her hands over her groin and shakes, likely related to the sudden urge to urinate during her seizures). On surface EEG there was diffuse bifrontal maximum semi-rhythmic delta activity whic evolved into right mid to anterior temporal semi-rhythmic 7 Hz activity which again evolved into 7-8 Hz rhythmic spike waves maximal at T6 before terminating. This seizure was associated with sinus tachycardia of approximately 180 bpm.
+ 
+Medication Administration/Changes:
+Home Medications: eslicarbazepine 1,200 mg QHS, zonisamide 100 mg AM, 400 mg PM, clonazepam 1 mg AM, 0.5 mg PM
+Changes: eslicarbazepine was decreased to 800 mg QHS and both morning and evening doses of clonazepam were discontinued.
+ 
+Summary: There were two subclinical seizures recorded that arose from AP 1/AT 4-5 and AP 1-2, respectively. One electrolinical seizure arose from AP1-2, AT4/5, AD3/4. This seizure was atypical because the patient was unable to speak during her seizure, whereas during her normal seizure she can speak. There were frequent sharp/polyspike waves at AT 4-5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic 2-3 Hz delta slowing noted in AT 4-5 and AP2-3 which indicated focal neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed no abnormalities.
+ 
+ 
+Day 2 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had one electroclinical seizure with an associated push button activation.
+ 
+Seizure 4 (00:24-00:26): Electrographically this seizure was similar to seizure # 3 consisting of a burst of gamma activity maximum at AT4/5, AP1>2, and AD3/4. This activity continued, increasing in amplitude and evolving into rhythmic 5-6 Hz theta maximum at AT4/5, AP2/3 then AD5>6. This sharply contoured theta increased in amplitude over AP2/3 and then MT5 waxing and waning before termination primarily over MT5, AP4/5 and AD6. The patient was off camera when the seizure began. After she returned to the field of view she was unable to speak but was able to follow commands. According to Her mother this was an atypical seizure because the degree of ictal aphasia was greater then normal. On surface EEG there was diffuse right greater than left bifrontal maximum semi-rhythmic delta activity which evolved into right mid to anterior temporal semi-rhythmic 7 Hz activity which again evolved into 7-8 Hz rhythmic spike waves maximum at T6 before termination. There was a push button activation for this seizure at 00:25. This seizure had ictal tachycardia of approximately 180 bpm.
+ 
+Seizure 5 (22:52 -22:54): Electrographically this seizure was similar to seizure 3 and 4. Clinically the patient was sleeping and became aroused. She turned to the right and placed her right arm between her legs and looked around the room. She got her mother's attention by kicking the bed to indicate that she was having a seizure. Initially she was unable to speak but could respond to yes and no questions by nodding and eventually was able to say her name before the seizure terminated. On surface EEG a diffuse burst of bifrontal maximum semi-rhythmic delta occurred which was shortly followed by rhythmic, sharply contoured bitemporal, left greater than right 7-8 hz alpha activity that became better formed and more apiculate over the left hemisphere before seizure termination. This seizure ictal tachycardia of approximately 180 bpm.
+ 
+Medication Administration/Changes:
+Home Medications: eslicarbazepine 1,200 mg QHS, zonisamide 100 mg AM, 400 mg PM, clonazepam 1 mg AM, 0.5 mg PM
+Changes: eslicarbazepine was decreased to 400 mg QHS.
+ 
+Summary: During this day of recording two electrolinical seizures arose from AP1-2, AT4/5, AD3/4. According to Her mother these seizure was atypical because the patient was unable to speak during her seizure, whereas during her normal seizure she can speak. There were frequent sharp/polyspike waves at AT 4-5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic 2-3 Hz delta slowing noted in AT 4-5 and AP2-3 which indicated focal neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed sinus arrhythmia.
+ 
+ 
+ 
+Day 3 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. Frequent interictal epileptiform discharges were recorded from AT4/5, AP1/2/3, and AD 4/5. There were occasional FO15/20 spike and slow waves rare MT4/5 spike and slow waves.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had two electroclinical seizures.
+ 
+Seizure 6 (02:41-02:43): Electrographically this seizure was the same as seizures # 3, 4,and 5. Clinically the patient was sleeping when she aroused, moving her right arm between her legs. She looked around the room then to the right and then continued to lie in bed. No memory or verbal cue was given during this seizure so the degree of speech impairment was unable to be determined. The surface EEG change occurred after intracranial seizure onset and was characterized by diffuse background attenuation of faster frequencies and faster apiculate alpha frequencies best formed over the left temporal (T3/T5 max) region with relative right temporal attenuation. This was followed higher amplitude, diffuse, polymorphic delta activity maximum over the right anterior temporal region before terminating. This seizure ictal tachycardia of approximately 180 bpm.
+ 
+Seizure 7 (06:40-06:42): Electrographically this seizure was the same as seizures # 3-6, except this seizure terminated slightly differently than the others and ended as bursts of high amplitude 7-8 Hz spike wave discharges at AT4/5 and AP2/3, rather than spreading to the MT strip. Clinically the patient was asleep when the seizure began. She had a brief arousal then moved her right arm between her legs and turned to her right. She alerted her mother by moving and then continued to lie in bed but was able to answer simple yes or no questions by nodding her head. She did not speak during this seizure. The surface EEG change occurred after intracranial seizure onset and was characterized by diffuse background attenuation of faster frequencies and faster apiculate alpha frequencies best formed over the left temporal (T3/T5 max) region with relative right temporal attenuation. This was followed higher amplitude, diffuse, polymorphic delta activity maximum over the right anterior temporal region before terminating. This seizure had ictal tachycardia of approximately 180 bpm.
+ 
+Medication Administration/Changes:
+Home Medications: eslicarbazepine 1,200 mg QHS, zonisamide 100 mg AM, 400 mg PM, clonazepam 1 mg AM, 0.5 mg PM
+- eslicarbazepine was maintained at 400 mg QHS
+- 2-4 mg IV diazepam was ordered PRN generalized convulsive seizure
+ 
+Summary: During this day of recording 2 electroclinical seizures were recorded from AT4/5, AP1/2/3, and AD3/4. Each seizure was similar in its semiology consisting of an arousal from sleep after which the patient puts her right arm between her legs and appears frightened or confused. Typically she relates an urge to urinate during her seizures. There were frequent sharp/polyspike waves at AT 4-5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic 2-3 Hz delta slowing noted in AT 4-5 and AP2-3 which indicated focal neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed sinus arrhythmia.
+ 
+ 
+I have reviewed the interpretation of this diagnostic test. I agree with the documented findings as edited by me.
+ 
+ 
+Day 4 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. Additionally rhythmic 1 Hz delta slowing was noted over AD 5/6. 
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had one electroclinical seizure at 00:24.
+ 
+Seizure # 8 (00:24 - 00:27): Clinically She was sleeping when she aroused, moving her right arm between her legs. She looked around the room, then looked to the right, and then continued to lie in bed. No memory or verbal cue was given during this seizure so the degree of speech impairment was unable to be determined. She did not speak during the seizure. Electrographically there was a buzz of gamma activity at AT 4/5, AP 1>2/3 and then then AD 4>3, within 10 seconds semi-rhythic 1.5 Hz delta activity developed at AT4>AT5, AP1>AP2/3. This pattern continued, becoming higher in amplitude and evolving into 4-5 Hz spike wave discharges (AP2>3 and AT4/5 maximium) which then occurred in a periodic fashion as 1-2 Hz high amplitude spike waves over AT 4/5, AP 1>2/3 , then followed by a well formed 6 Hz sharp sharp waves at AP2/3>1, AT 4/5 with spread to AD 4/5/6, AP 4/5 and quickly followed to MT 5. After 90 seconds the rhythmic dischares at AT 4/5 and AP2/3 ended abruptly in suppression while a 6 Hz rhythmic sharp waves continued at AD 5/6, AP 5>4/6, and MT 5/6. These rhythmic discharges then ended abruptly in diffuse attenuation over AD, AP and MT. No clear surface EEG change occurred. The seizure lasted 3 minutes and 12 seconds. This seizure had ictal tachycardia of approximately 180 bpm
+ 
+Medication Administration/Changes:
+- eslicarbazepine was restarted at 1,200 mg QHS while zonisamide was continued at 100 mg AM, 400 mg PM
+- clonazepam was held at this time
+ 
+Summary: During this day of recording 1 electroclinical seizure was recorded from AT4/5, AP1/2/3, and AD3/4 . The seizure was similar to the other seizures in semiology. It consisted of an arousal from sleep after which the patient put her right arm between her legs and appeared frightened or confused. There were frequent sharp/polyspike waves at AT 4-5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic delta slowing noted in AT 4-5, AP2-3 and AD 5-6 which indicated focal neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed sinus arrhythmia.
+ 
+ 
+I have personally reviewed the record and the interpretation of this diagnostic test. I agree with the documented findings above.
+ 
+ 
+Day 5 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had four electroclinical seizures.
+ 
+Seizure # 9 (00:09:36 - 00:09:37): Clinically the seizure was similar to those previously described. Electrographically the seizure was also similar to those previously described. The onset was unclear because the seizure was preceded by increased interictal epileptiform activity, but there was a buzz of gamma activity at AT 4/5, AP 1>2/3 and then then AD 4>3, followed by semi-rhythic 1.5 Hz delta activity with superimposed gamma at AT4>AT5, AP1>AP2 /3, which then evolved into 4-5 Hz spike wave discharges (AP2>3 and AT4/5 maximium, with field to AD4 and later to MT5). This was followed by lower amplitude 6 Hz rhythmic sharp waves at AT5 with superimposed 0.5Hz high amplitude spike discharges at AP1. After the seizure sended, there was profound postictal suppression involving the AD, AT, and AP leads. No clear surface EEG change occurred. The seizure lasted approximately 1 minute and 1 second. This seizure had ictal tachycardia of approximately 180 bpm.
+ 
+Seizure #10 (02:20:49 - 02:22:06): The seizure was clinically and electrographically similar to Seizure #9. The onset was unclear because the seizure was preceded by increased interictal activity. No clear surface EEG change occurred. The seizure lasted approximately 1 minute and 17 seconds. This seizure had ictal tachycardia of approximately 180 bpm.
+ 
+Seizure #11 (04:15:17 - 04:16:48): The seizure was clinically and electrographically similar to Seizure #9. No clear surface EEG change occurred. The seizure lasted approximately 1 minute and 31 seconds. This seizure had ictal tachycardia of approximately 180 bpm.
+ 
+Seizure #12 (06:43:20 - 06:44:35): The seizure was clinically and electrographically similar to Seizure #9. No clear surface EEG change occurred. The seizure lasted approximately 1 minute and 15 seconds. This seizure had ictal tachycardia of approximately 180 bpm.
+ 
+ 
+Medication Administration/Changes:
+- clonazepam continued to be held at this time
+- home doses of eslicarbazepine (1200mg qhs) and zonisamide (100mg AM and 400mg PM) were continued
+ 
+Summary: During this day of recording 4 electroclinical seizure were recorded from AT4/5, AP1/2/3, and AD3/4 . The seizures were similar to the previous seizures in semiology (an arousal from sleep after which She put her right arm between her legs and appeared frightened or confused). There were frequent sharp/polyspike waves at AT 4-5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic delta slowing noted in AT 4-5, AP2-3 and AD 5-6 which indicated focal neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed sinus arrhythmia.
+
+I have personally reviewed the record and the interpretation of this diagnostic test. I agree with the documented findings above.
+ 
+ 
+Day 6 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. On this day of recording leads AT1-4 were isoelectric.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had 4 seizures with one push button activation (23:39)
+ 
+Seizure #14 (02:45:10 - 02:46:19): This seizure was the same electrographically and clinically as all other recorded seizures. On surface EEG there was attenuation of the right anterior temporal leads which became rhythmic 2-3 Hz delta activity with continued suppression of faster frequencies over the right hemisphere. This activity evolved into rhythmic, sharply contoured 6-7 Hz activity maximum over the mid to posterior temporal (T4/T6 maximum) head regions. Following termination of the seizure there was relative suppression of the right anterior temporal head region. This seizure had ictal tachycardia of approximately 180 bpm.
+ 
+Seizure # 15 (04:24:19 - 04:25:33): This seizure was the same electrographically and clinically as all other recorded seizures. On surface EEG there was attenuation of the right anterior temporal leads which became rhythmic 2-3 Hz delta activity with continued suppression of faster frequencies over the right hemisphere. This activity evolved into rhythmic, sharply contoured 6-7 Hz activity maximum over the mid to posterior temporal (T4/T6 maximum) head regions. Following termination of the seizure there was relative suppression of the right anterior temporal head region. This seizure had ictal tachycardia of approximately 180 bpm.
+ 
+Seizure #16 (06:34:44 - 06:35:54): This seizure was the same electrographically and clinically as all other recorded seizures. On surface EEG there was attenuation of the right anterior temporal leads which became rhythmic 2-3 Hz delta activity with continued suppression of faster frequencies over the right hemisphere. This activity evolved into rhythmic, sharply contoured 6-7 Hz activity maximum over the mid to posterior temporal (T4/T6 maximum) head regions. Following termination of the seizure there was relative suppression of the right anterior temporal head region.
+ 
+Seizure #17 (23:39:17 - 23:40:11) This seizure was the same electrographically and clinically as all other recorded seizures. This seizure terminated slightly differently than previous seizures as 7 hz rhythmic spike waves at AT5, AP1/2/3/4/5 and AD1/2/3/4/5, and MT1/2/3/4/5. Alania did not speak during this seizure. On surface EEG there was attenuation of the right anterior temporal leads which became rhythmic 2-3 Hz delta activity with continued suppression of faster frequencies over the right hemisphere. This activity evolved into rhythmic, sharply contoured 6-7 Hz activity maximum over the mid to posterior temporal (T4/T6 maximum) head regions. Following termination of the seizure there was relative suppression of the right anterior temporal head region. The mother pushed the event marker at 23:39 to indicate that Alania had just had a seizure. There was ictal tachycardia of approximately 180 bpm during this seizure.
+ 
+Medication Administration/Changes:
+- clonazepam continued to be held at this time
+- home doses of eslicarbazepine (1200mg qhs) and zonisamide (100mg AM and 400mg PM) were continued
+ 
+Summary: During this day of recording 4 electroclinical seizures were recorded from AT5, AP1/2/3, and AD3/4 . The seizures were similar to the previous seizures in semiology (an arousal from sleep after which She put her right arm between her legs and appeared frightened or confused). There were frequent sharp/polyspike waves at AT 4-5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic delta slowing noted in AT 4-5, AP2-3 and AD 5-6 which indicated focal neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed sinus arrhythmia.
+
+I have personally reviewed the record and the interpretation of this diagnostic test. I agree with the documented findings above.
+ 
+Day 7 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. On this day of recording leads AT1-4 were isoelectric. Extra-operative cortical language mapping was performed from approximately 14:48 - 15:42. Following stimulation, after discharges were recorded at AD5/6, MT3/4, PT7/8, BT13/18, MT5, AP4, AP2/3, and AT5 typically lasting between 5-10 seconds but lasting as long as 30 seconds.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had one seizure with an associated push button activation at 07:37:59. 
+ 
+Additionally, her mother thought that She had a cluster of auras around 00:00-00:15 because She was tachycardic during this time period; however there were no electrographic or clinical changes to correlate to an aura. 10 mg intranasal midazolam was given at 00:18.
+ 
+Seizure #18 (07:37:16 - 07:38:00): Clinically this seizure was similar to previously recorded seizures but She was able to speak during the seizure. Electrographically it was the same as all other previously recorded seizures, and arose from AT5, AP1/2/3, and AD3/4. On surface EEG there was attenuation of the right anterior temporal leads which became rhythmic 2-3 Hz delta activity with continued suppression of faster frequencies over the right hemisphere. This activity evolved into rhythmic, sharply contoured 6-7 Hz activity maximum over the mid to posterior temporal (T4/T6 maximum) head regions. Following termination of the seizure there was relative suppression of the right anterior temporal head region. There was ictal tachycardia of approximately 180 bpm during this seizure.
+ 
+Medication Administration/Changes:
+- 10 mg intranasal midazolam was given at 00:18.
+- 1 mg PO clonazepam was administered in the AM but the evening dose was held.
+- home doses of eslicarbazepine (1200mg qhs) and zonisamide (100mg AM and 400mg PM) were continued
+ 
+Summary: During this day of recording 1 electroclinical seizure was recorded from AT5, AP1/2/3, and AD3/4 . This seizure was similar to the previous seizures in semiology (an arousal from sleep after which She put her right arm between her legs and appeared frightened or confused). There was no EEG change associated with the reported "aura" detected by Her mother due to tachycardia on the monitor. There were frequent sharp/polyspike waves at AT 4-5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic delta slowing noted in AT 4-5, AP2-3 and AD 5-6 which indicated focal neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed sinus arrhythmia.
+ 
+A separate report will provide results of the extra-operative cortical mapping.
+ 
+ 
+I have personally reviewed the record and the interpretation of this diagnostic test. I agree with the documented findings above.
+ 
+ 
+Day 8 - 
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. On this day of recording leads AT1-4 remained isoelectric.
+ 
+Ictal EEG Recording / Patient Events: During this period the patient had one typical seizure.
+ 
+Seizure #19 (03:46:24 - 03:47:13): This seizure was similar clinically and electrographically to all other recorded seizures. She had an arousal from sleep after which She put her right hand between her legs and appeared frightened or confused. The seizure arose from AT5, AP1/2/3, and AD3/4. On surface EEG there was attenuation of the right anterior temporal leads which became rhythmic 2-3 Hz delta activity with continued suppression of faster frequencies over the right hemisphere. This activity evolved into rhythmic, sharply contoured 6-7 Hz activity maximum over the mid to posterior temporal (T4/T6 maximum) head regions. Higher amplitude delta activity was present over right frontotemporal towards the end of the seizure. Following termination of the seizure there was relative suppression of the right anterior temporal head region. There was ictal tachycardia of approximately 180 bpm during this seizure.
+ 
+Seizure #20 (23:41:35 - 23:42:52): This seizure was similar clinically and electrographically to all other recorded seizures. She had an arousal from sleep after which She put her right hand between her legs and appeared frightened or confused. The seizure arose from AT5, AP1/2/3, and AD3/4 with low-amplitude gamma activity that gradually slowed and spread. On surface EEG there was attenuation of the right anterior temporal leads which became rhythmic 2-3 Hz delta activity with continued suppression of faster frequencies over the right hemisphere. This activity evolved into rhythmic, sharply contoured 6-7 Hz activity maximum over the mid to posterior temporal (T4/T6 maximum) head regions. Higher amplitude delta activity was present over right frontotemporal towards the end of the seizure. Following termination of the seizure there was relative suppression of the right anterior temporal head region. There was ictal tachycardia of approximately 180 bpm during this seizure.
+ 
+Medication Administration/Changes:.
+- 1 mg PO clonazepam was administered in the AM but the evening dose was held.
+- home doses of eslicarbazepine (1200mg qhs) and zonisamide (100mg AM and 400mg PM) were continued
+ 
+Summary: During this day of recording 2 electroclinical seizures were recorded from AT5, AP1/2/3, and AD3/4 . These seizures were similar to the previous seizures in semiology and electrographic features. There were frequent sharp/polyspike waves at AT 5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic delta slowing noted in AT 5, AP2-3 and AD 5-6 which indicated focal neuronal dysfunction. Monitoring was continued in order to record the patient’s typical events. The EKG channel revealed sinus arrhythmia.
+ 
+ 
+I have personally reviewed the record and the interpretation of this diagnostic test. I agree with the documented findings above.
+ 
+ 
+Day 9 - monitoring was discontinued at 14:57.
+ 
+Interictal EEG Samples: Interictal samples were similar to those previously recorded. On this day of recording leads AT1-4 remained isoelectric.
+ 
+Ictal EEG Recording / Patient Events: During this period the no patient events or seizures were recorded.
+ 
+Summary: During this day no patient events or seizures were recorded. There were frequent sharp/polyspike waves at AT 5 and AP 1-3 that occasionally had a field to AD 3-4 and during sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. These conferred an increased risk for focal-onset seizures. There were rare runs of semirhythmic delta slowing noted in AT 5, AP2-3 and AD 5-6 which indicated focal neuronal dysfunction. Monitoring was discontinued at 14:57 as She was taken to the operating room for a right anterior temporal lobectomy. The EKG channel revealed sinus arrhythmia.
+
+Summary of EEG and Behavior: This 9 day long term EEG recording with surface, subdural and depth electrodes was abnormal. The subdural and depth electrodes were placed over the right anterior temporal, mid temporal, basal temporal and posterior lobes, as well as the right frontal opercular region. There were frequent sharp/polyspike waves at AT 5 and AP 1-3 that occasionally had a field to AD 3-4. During sleep these discharges were often followed by 2-3 seconds of attenuation. There were occasional sharp waves at AP 1-2 with a phase reversal. There were rare sharp waves at FA 14-15, 20. In total 20 seizures were recorded. Two of these seizures were subclinical, originating from AP1/2 and AT4/5. The remaining 18 electroclinical seizures were Her habitual seizures and all were similar in clinical semiology and electrographic signature; they began in the right anterior and inferior temporal region (electrodes AT4/5, AP1/2/3 and AD3/4). 
+ 
+Clinical Correlation: This 9-day long term EEG was abnormal during wakefulness and sleep. The frequent sharp/polyspike waves at AT5 and AP 1-3 suggested an increased risk of focal onset seizures from this region. The semi-rhythmic delta slowing noted in AT4/5, AP2/3 and AD5/6 suggested focal neuronal dysfunction and may be consistent with an underlying structural lesion. Twenty seizures were recorded. Two subclinical seizures were recorded on the first day of monitoring and originated from AP1/2 and AT4/5. The 18 remaining electroclinical seizures were Her typical seizures consisting of an arousal from sleep followed by Alania putting her right arm between her legs and looking around the room often unable to speak but sometimes able to nod yes or no or say her name. Each seizure was associated with sinus tachycardia of approximately 180 bpm. Every electroclinical seizure began at AT4/5, AP1/2/3 and AD3/4 which localized to the right anterior and inferior temporal lobe. She was taken for surgical resection of this area on day 9.
+ 
+ 
+I have personally reviewed the record and the interpretation of this diagnostic test. I agree with the documented findings above.

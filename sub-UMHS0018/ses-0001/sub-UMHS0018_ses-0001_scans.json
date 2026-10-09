@@ -1,0 +1,11 @@
+{
+  "acq_time": {
+    "Description": "Recording start: source .lay TestDate (already shifted by the source to January 2013) with the day set to 01 for de-identification (batch-3 rule), plus the .lay TestTime (time of day kept)"
+  },
+  "monitoring_day": {
+    "Description": "Day of the long-term monitoring stay, from the source file name (UMHS-xxxx-block.day-NN)"
+  },
+  "source_file": {
+    "Description": "Persyst .dat file name in the Pennsieve release; its bytes are the BrainVision .eeg file unchanged"
+  }
+}

@@ -1,0 +1,54 @@
+onset	duration	sample	trial_type	event_source
+0.000000	0.000000	0	Analyzer info - Persyst	persyst_comment
+0.000000	0.000000	0	W	persyst_comment
+0.024000	0.000000	98	Start Recording	persyst_comment
+0.146000	0.000000	598	Started Analyzer - Persyst	persyst_comment
+4.967000	0.000000	20345	Video Recording ON	persyst_comment
+1200.000000	0.000000	4915200	Auto-Sample Clip	persyst_comment
+2400.000000	0.000000	9830400	Auto-Sample Clip	persyst_comment
+3600.000000	0.000000	14745600	Auto-Sample Clip	persyst_comment
+4800.000000	0.000000	19660800	Auto-Sample Clip	persyst_comment
+5881.718000	0.000000	24091517	[initials] r	persyst_comment
+6000.000000	0.000000	24576000	Auto-Sample Clip	persyst_comment
+7200.000000	0.000000	29491200	Auto-Sample Clip	persyst_comment
+8068.000000	0.000000	33046528	1	persyst_comment
+8099.000000	0.000000	33173504	W	persyst_comment
+8130.000000	0.000000	33300480	1	persyst_comment
+8285.000000	0.000000	33935360	2	persyst_comment
+8400.000000	0.000000	34406400	Auto-Sample Clip	persyst_comment
+9333.000000	0.000000	38227968	W	persyst_comment
+9600.000000	0.000000	39321600	Auto-Sample Clip	persyst_comment
+10800.000000	0.000000	44236800	Auto-Sample Clip	persyst_comment
+12000.000000	0.000000	49152000	Auto-Sample Clip	persyst_comment
+12549.865000	0.000000	51404247	Clip Note	persyst_comment
+13200.000000	0.000000	54067200	Auto-Sample Clip	persyst_comment
+14400.000000	0.000000	58982400	Auto-Sample Clip	persyst_comment
+15600.000000	0.000000	63897600	Auto-Sample Clip	persyst_comment
+16422.000000	0.000000	67264512	1	persyst_comment
+16484.000000	0.000000	67518464	W	persyst_comment
+16701.000000	0.000000	68407296	1	persyst_comment
+16732.000000	0.000000	68534272	W	persyst_comment
+16800.000000	0.000000	68812800	Auto-Sample Clip	persyst_comment
+16825.000000	0.000000	68915200	1	persyst_comment
+16856.000000	0.000000	69042176	W	persyst_comment
+18000.000000	0.000000	73728000	Auto-Sample Clip	persyst_comment
+18679.869000	0.000000	76512743	Clip Note	persyst_comment
+18694.935000	0.000000	76574454	[initials] r	persyst_comment
+19200.000000	0.000000	78643200	Auto-Sample Clip	persyst_comment
+20400.000000	0.000000	83558400	Auto-Sample Clip	persyst_comment
+20435.331000	0.000000	83703116	[initials] r	persyst_comment
+20510.000000	0.000000	84008960	1	persyst_comment
+20541.000000	0.000000	84135936	W	persyst_comment
+20665.000000	0.000000	84643840	1	persyst_comment
+20696.000000	0.000000	84770816	W	persyst_comment
+20758.000000	0.000000	85024768	1	persyst_comment
+20820.000000	0.000000	85278720	W	persyst_comment
+20851.000000	0.000000	85405696	1	persyst_comment
+20913.000000	0.000000	85659648	2	persyst_comment
+20975.000000	0.000000	85913600	W	persyst_comment
+21099.000000	0.000000	86421504	1	persyst_comment
+21130.000000	0.000000	86548480	W	persyst_comment
+21247.000000	0.000000	87027712	W	persyst_comment
+21265.299000	0.000000	87102665	Stop Recording	persyst_comment
+21265.299000	0.000000	87102665	Video Recording OFF	persyst_comment
+21267.034000	0.000000	87109771	[initials] r	persyst_comment

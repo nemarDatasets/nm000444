@@ -1,0 +1,4 @@
+filename	acq_time	monitoring_day	source_file
+ieeg/sub-UMHS0022_ses-0004_task-ltm_acq-day05_ieeg.vhdr	2013-01-01T10:36:26	5	UMHS-0022-0004.day-05.dat
+ieeg/sub-UMHS0022_ses-0004_task-ltm_acq-day06_ieeg.vhdr	2013-01-01T07:00:25	6	UMHS-0022-0004.day-06.dat
+ieeg/sub-UMHS0022_ses-0004_task-ltm_acq-day06clip1to3am_ieeg.vhdr	2013-01-01T01:00:00	6	UMHS-0022-0004.day-06.1-3am.dat

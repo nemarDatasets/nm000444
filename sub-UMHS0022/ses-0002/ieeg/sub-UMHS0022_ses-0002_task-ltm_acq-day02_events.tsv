@@ -1,0 +1,84 @@
+onset	duration	sample	trial_type	event_source
+0.001000	0.000000	4	Analyzer info - Persyst	persyst_comment
+0.024000	0.000000	98	Start Recording	persyst_comment
+0.147000	0.000000	602	Started Analyzer - Persyst	persyst_comment
+4.709000	0.000000	19288	n/a	persyst_comment
+4.973000	0.000000	20369	Video Recording ON	persyst_comment
+498.850000	0.000000	2043290	Clip Note	persyst_comment
+558.172000	0.000000	2286273	LC6-7	persyst_comment
+1138.000000	13.000000	4661248	@SeizureDetected(Persyst)	persyst_comment
+1774.000000	21.000000	7266304	@SeizureDetected(Persyst)	persyst_comment
+1879.000000	15.000000	7696384	@SeizureDetected(Persyst)	persyst_comment
+1904.000000	45.000000	7798784	@SeizureDetected(Persyst)	persyst_comment
+2236.137000	0.000000	9159217	LA3	persyst_comment
+2310.000000	12.000000	9461760	@SeizureDetected(Persyst)	persyst_comment
+2474.000000	24.000000	10133504	@SeizureDetected(Persyst)	persyst_comment
+2750.096000	0.000000	11264393	hw looks good, no seepage	persyst_comment
+3600.000000	0.000000	14745600	Auto-Sample	persyst_comment
+4176.456000	0.000000	17106764	Clip Note	persyst_comment
+4250.613000	0.000000	17410511	fast over LA3	persyst_comment
+4254.615000	0.000000	17426903	x	persyst_comment
+4332.342000	0.000000	17745273	Clip Note	persyst_comment
+4406.431000	0.000000	18048741	fast preceding sharp	persyst_comment
+4407.027000	0.000000	18051183	x	persyst_comment
+4459.243000	0.000000	18265059	LC6, 7	persyst_comment
+4460.636000	0.000000	18270765	broader field	persyst_comment
+4934.000000	25.000000	20209664	@SeizureDetected(Persyst)	persyst_comment
+4994.000000	21.000000	20455424	@SeizureDetected(Persyst)	persyst_comment
+5280.000000	14.000000	21626880	@SeizureDetected(Persyst)	persyst_comment
+5330.620000	0.000000	21834220	Clip Note	persyst_comment
+5404.706000	0.000000	22137676	LA2, 3, field to LA1, 4, LB1	persyst_comment
+5760.000000	57.000000	23592960	@SeizureDetected(Persyst)	persyst_comment
+7200.000000	0.000000	29491200	Auto-Sample	persyst_comment
+9028.632000	0.000000	36981277	Clip Note	persyst_comment
+9539.349000	0.000000	39073174	[initials] r	persyst_comment
+10470.000000	11.000000	42885120	@SeizureDetected(Persyst)	persyst_comment
+10800.000000	0.000000	44236800	Auto-Sample	persyst_comment
+14116.539000	0.000000	57821344	Clip Note	persyst_comment
+14400.000000	0.000000	58982400	Auto-Sample	persyst_comment
+14956.473000	0.000000	61261713	Clip Note	persyst_comment
+15157.498000	0.000000	62085112	Clip Note	persyst_comment
+16928.791000	0.000000	69340328	[initials] r	persyst_comment
+18000.000000	0.000000	73728000	Auto-Sample	persyst_comment
+18405.468000	0.000000	75388797	Clip Note	persyst_comment
+19731.027000	0.000000	80818287	Clip Note	persyst_comment
+21600.000000	0.000000	88473600	Auto-Sample	persyst_comment
+25200.000000	0.000000	103219200	Auto-Sample	persyst_comment
+26099.083000	0.000000	106901844	Clip Note	persyst_comment
+26173.246000	0.000000	107205616	LC6-7	persyst_comment
+26178.072000	0.000000	107225383	LA3	persyst_comment
+26744.429000	0.000000	109545181	[initials] r	persyst_comment
+28800.000000	0.000000	117964800	Auto-Sample	persyst_comment
+31975.713000	0.000000	130972520	[initials] r	persyst_comment
+32400.000000	0.000000	132710400	Auto-Sample	persyst_comment
+36000.000000	0.000000	147456000	Auto-Sample	persyst_comment
+39412.461000	0.000000	161433440	Clip Note	persyst_comment
+39600.000000	0.000000	162201600	Auto-Sample	persyst_comment
+42165.267000	0.000000	172708934	Clip Note	persyst_comment
+42766.896000	0.000000	175173206	pt felt fingers twitching	persyst_comment
+42776.417000	0.000000	175212204	pt giving sitter description of his sz's	persyst_comment
+42819.714000	0.000000	175389549	event	persyst_comment
+43200.000000	0.000000	176947200	Auto-Sample	persyst_comment
+45960.757000	0.000000	188255261	Clip Note	persyst_comment
+46800.000000	0.000000	191692800	Auto-Sample	persyst_comment
+50400.000000	0.000000	206438400	Auto-Sample	persyst_comment
+50656.225000	0.000000	207487898	Clip Note	persyst_comment
+50760.045000	0.000000	207913144	nothing	persyst_comment
+50760.052000	0.000000	207913173	leg twitch	persyst_comment
+54000.000000	0.000000	221184000	Auto-Sample	persyst_comment
+54812.307000	0.000000	224511209	r	persyst_comment
+57600.000000	0.000000	235929600	Auto-Sample	persyst_comment
+61200.000000	0.000000	250675200	Auto-Sample	persyst_comment
+64800.000000	0.000000	265420800	Auto-Sample	persyst_comment
+68400.000000	0.000000	280166400	Auto-Sample	persyst_comment
+72000.000000	0.000000	294912000	Auto-Sample	persyst_comment
+74871.280000	0.000000	306672763	Slowing	persyst_comment
+75600.000000	0.000000	309657600	Auto-Sample	persyst_comment
+79200.000000	0.000000	324403200	Auto-Sample	persyst_comment
+82800.000000	0.000000	339148800	Auto-Sample	persyst_comment
+83670.017000	0.000000	342712390	Clip Note	persyst_comment
+83852.737000	0.000000	343460811	x ?	persyst_comment
+84169.199000	0.000000	344757039	x more diffuse gamma	persyst_comment
+84455.454000	0.000000	345929540	x	persyst_comment
+86377.191000	0.000000	353800974	r	persyst_comment
+86382.946000	0.000000	353824547	Study restarting	persyst_comment

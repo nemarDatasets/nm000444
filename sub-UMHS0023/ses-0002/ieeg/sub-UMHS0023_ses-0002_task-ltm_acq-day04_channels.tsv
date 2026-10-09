@@ -1,0 +1,93 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	description	persyst_name	soz	resected	high_iis
+LT1	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 1	LT1-Ref	false	n/a	n/a
+LT2	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 2	LT2-Ref	false	n/a	n/a
+LT3	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 3	LT3-Ref	false	n/a	n/a
+LT4	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 4	LT4-Ref	false	n/a	n/a
+LT5	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 5	LT5-Ref	true	n/a	n/a
+LT6	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 6	LT6-Ref	true	n/a	n/a
+LT7	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 7	LT7-Ref	true	n/a	n/a
+LT8	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 8	LT8-Ref	false	n/a	n/a
+LT9	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 9	LT9-Ref	false	n/a	n/a
+LT10	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 10	LT10-Ref	true	n/a	n/a
+LT11	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 11	LT11-Ref	true	n/a	n/a
+LT12	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 12	LT12-Ref	true	n/a	n/a
+LT13	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 13	LT13-Ref	true	n/a	n/a
+LT14	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 14	LT14-Ref	false	n/a	n/a
+LT15	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 15	LT15-Ref	true	n/a	n/a
+LT16	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 16	LT16-Ref	true	n/a	n/a
+LT17	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 17	LT17-Ref	true	n/a	n/a
+LT18	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 18	LT18-Ref	true	n/a	n/a
+LT19	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 19	LT19-Ref	true	n/a	n/a
+LT20	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 20	LT20-Ref	false	n/a	n/a
+LT21	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 21	LT21-Ref	false	n/a	n/a
+LT22	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 22	LT22-Ref	false	n/a	n/a
+LT23	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 23	LT23-Ref	true	n/a	n/a
+LT24	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 24	LT24-Ref	true	n/a	n/a
+LT25	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 25	LT25-Ref	true	n/a	n/a
+LT26	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 26	LT26-Ref	true	n/a	n/a
+LT27	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 27	LT27-Ref	false	n/a	n/a
+LT28	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 28	LT28-Ref	false	n/a	n/a
+LT29	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 29	LT29-Ref	true	n/a	n/a
+LT30	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 30	LT30-Ref	true	n/a	n/a
+LT31	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 31	LT31-Ref	true	n/a	n/a
+LT32	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 32	LT32-Ref	false	n/a	n/a
+LT33	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 33	LT33-Ref	false	n/a	n/a
+LT34	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 34	LT34-Ref	false	n/a	n/a
+LT35	ECOG	µV	n/a	n/a	4096.0	LT	LT grid contact 35	LT35-Ref	false	n/a	n/a
+LAT1	ECOG	µV	n/a	n/a	4096.0	LAT	LAT grid contact 1	LAT1-Ref	false	n/a	n/a
+LAT2	ECOG	µV	n/a	n/a	4096.0	LAT	LAT grid contact 2	LAT2-Ref	false	n/a	n/a
+LAT3	ECOG	µV	n/a	n/a	4096.0	LAT	LAT grid contact 3	LAT3-Ref	false	n/a	n/a
+LAT4	ECOG	µV	n/a	n/a	4096.0	LAT	LAT grid contact 4	LAT4-Ref	false	n/a	n/a
+LAT5	ECOG	µV	n/a	n/a	4096.0	LAT	LAT grid contact 5	LAT5-Ref	false	n/a	n/a
+LAT6	ECOG	µV	n/a	n/a	4096.0	LAT	LAT grid contact 6	LAT6-Ref	false	n/a	n/a
+LH1	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 1	LH1-Ref	false	n/a	n/a
+LH2	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 2	LH2-Ref	false	n/a	n/a
+LH3	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 3	LH3-Ref	false	n/a	n/a
+LH4	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 4	LH4-Ref	true	n/a	n/a
+LH5	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 5	LH5-Ref	true	n/a	n/a
+LH6	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 6	LH6-Ref	true	n/a	n/a
+LH7	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 7	LH7-Ref	true	n/a	n/a
+LH8	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 8	LH8-Ref	true	n/a	n/a
+LH9	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 9	LH9-Ref	true	n/a	n/a
+LH10	SEEG	µV	n/a	n/a	4096.0	LH	LH depth contact 10	LH10-Ref	true	n/a	n/a
+PV1	SEEG	µV	n/a	n/a	4096.0	PV	PV depth contact 1	PV1-Ref	false	n/a	n/a
+PV2	SEEG	µV	n/a	n/a	4096.0	PV	PV depth contact 2	PV2-Ref	false	n/a	n/a
+PV3	SEEG	µV	n/a	n/a	4096.0	PV	PV depth contact 3	PV3-Ref	false	n/a	n/a
+PV4	SEEG	µV	n/a	n/a	4096.0	PV	PV depth contact 4	PV4-Ref	false	n/a	n/a
+PV5	SEEG	µV	n/a	n/a	4096.0	PV	PV depth contact 5	PV5-Ref	false	n/a	n/a
+PV6	SEEG	µV	n/a	n/a	4096.0	PV	PV depth contact 6	PV6-Ref	false	n/a	n/a
+PV7	SEEG	µV	n/a	n/a	4096.0	PV	PV depth contact 7	PV7-Ref	false	n/a	n/a
+PV8	SEEG	µV	n/a	n/a	4096.0	PV	PV depth contact 8	PV8-Ref	false	n/a	n/a
+LS1	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 1	LS1-Ref	true	n/a	n/a
+LS2	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 2	LS2-Ref	true	n/a	n/a
+LS3	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 3	LS3-Ref	true	n/a	n/a
+LS4	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 4	LS4-Ref	false	n/a	n/a
+LS5	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 5	LS5-Ref	false	n/a	n/a
+LS6	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 6	LS6-Ref	false	n/a	n/a
+LS7	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 7	LS7-Ref	false	n/a	n/a
+LS8	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 8	LS8-Ref	false	n/a	n/a
+LS9	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 9	LS9-Ref	false	n/a	n/a
+LS10	SEEG	µV	n/a	n/a	4096.0	LS	LS depth contact 10	LS10-Ref	false	n/a	n/a
+Fp1	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Fp1-Ref	n/a	n/a	n/a
+F7	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F7-Ref	n/a	n/a	n/a
+T3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T3-Ref	n/a	n/a	n/a
+T5	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T5-Ref	n/a	n/a	n/a
+O1	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	O1-Ref	n/a	n/a	n/a
+F3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F3-Ref	n/a	n/a	n/a
+C3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	C3-Ref	n/a	n/a	n/a
+P3	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	P3-Ref	n/a	n/a	n/a
+Fz	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Fz-Ref	n/a	n/a	n/a
+Cz	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Cz-Ref	n/a	n/a	n/a
+Pz	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Pz-Ref	n/a	n/a	n/a
+Fp2	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	Fp2-Ref	n/a	n/a	n/a
+F8	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F8-Ref	n/a	n/a	n/a
+T4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T4-Ref	n/a	n/a	n/a
+T6	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	T6-Ref	n/a	n/a	n/a
+O2	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	O2-Ref	n/a	n/a	n/a
+F4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	F4-Ref	n/a	n/a	n/a
+C4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	C4-Ref	n/a	n/a	n/a
+P4	EEG	µV	n/a	n/a	4096.0	scalp	scalp EEG (10-20)	P4-Ref	n/a	n/a	n/a
+EKG1	ECG	µV	n/a	n/a	4096.0	n/a	EKG	EKG1-Ref	n/a	n/a	n/a
+EKG2	ECG	µV	n/a	n/a	4096.0	n/a	EKG	EKG2-Ref	n/a	n/a	n/a
+C145	MISC	µV	n/a	n/a	4096.0	n/a	not described in the source	C145-Ref	n/a	n/a	n/a
+Event	MISC	µV	n/a	n/a	4096.0	n/a	Persyst Event channel	Event-Ref	n/a	n/a	n/a

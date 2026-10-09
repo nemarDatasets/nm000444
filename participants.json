@@ -1,0 +1,49 @@
+{
+  "participant_id": {
+    "Description": "Michigan High Res EEG patient code (UMHSxxxx) used by the source; one Pennsieve dataset per participant"
+  },
+  "age": {
+    "Description": "Age in years at monitoring as stated in readme.md (integer years)",
+    "Units": "years"
+  },
+  "age_as_reported": {
+    "Description": "readme.md Overview (age) and LTM.docx Introduction (age at monitoring) - both given when they differ"
+  },
+  "sex": {
+    "Description": "Sex as stated in the source",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "handedness": {
+    "Description": "not stated in the source"
+  },
+  "diagnosis": {
+    "Description": "LTM.docx Introduction and Clinical Correlation"
+  },
+  "implant_type": {
+    "Description": "readme.md Overview; LTM.docx; electrode-placement.docx"
+  },
+  "implanted_hemisphere": {
+    "Description": "LTM.docx electrode descriptions"
+  },
+  "n_intracranial_contacts": {
+    "Description": "intracranial channels in electrode-placement.docx (scalp channels excluded)"
+  },
+  "surgery_pathology_outcome": {
+    "Description": "surgery, pathology and outcome; readme.md Overview; clinHdr.txt ILAE_outcome"
+  },
+  "ilae_outcome": {
+    "Description": "ILAE_outcome field of clinHdr.txt (n/a where the dataset has no clinHdr.txt)"
+  },
+  "soz_or_focus": {
+    "Description": "channel indices of seizure onset zone; readme.md \"The electrodes in the seizure onset zones are\"; clinHdr.txt SOZ"
+  },
+  "pennsieve_dataset": {
+    "Description": "Source dataset on Pennsieve Discover"
+  },
+  "source_doi": {
+    "Description": "DOI of the source dataset"
+  }
+}

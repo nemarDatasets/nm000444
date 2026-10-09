@@ -1,0 +1,19 @@
+{
+  "TaskName": "ltm",
+  "TaskDescription": "Clinical multi-day long-term video-EEG monitoring for pre-surgical epilepsy evaluation (no experimental task); continuous recording with clinical and automatic annotations",
+  "InstitutionName": "University of Michigan",
+  "SamplingFrequency": 4096.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 53016.510498046875,
+  "RecordingType": "discontinuous",
+  "EEGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "MiscChannelCount": 149,
+  "iEEGReference": "Referential recording: every Persyst channel is named '<contact>-Ref' (common reference); the reference electrode is not described in the source",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "iEEGElectrodeGroups": "n/a",
+  "iEEGPlacementScheme": "ECoG grids + depths",
+  "Note": "This file's .lay names its channels C1..C148 + Event; the source gives no mapping to contacts, so they are typed MISC"
+}
