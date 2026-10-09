@@ -1,0 +1,103 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "William Stacey": {},
+    "Stephen Gliske": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.26275/pmnr-f6br",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/ngob-yc3c",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/73j6-8nej",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/s3jn-eo59",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.26275/jkbj-f3bn",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000444",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000444",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Michigan High Res EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates (UMHS0018, UMHS0019, UMHS0022, UMHS0023, UMHS0028)",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg",
+    "eeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "1.94 TB (101 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".dat",
+    ".eeg",
+    ".json",
+    ".lay",
+    ".m",
+    ".mat",
+    ".md",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Multi-day clinical long-term video-EEG recordings from five patients with drug-resistant epilepsy undergoing presurgical evaluation at the University of Michigan. The recordings combine intracranial electrodes (stereo-EEG depths and subdural ECoG grids/strips) with simultaneous scalp EEG and EKG in most sessions. Sampled at 4096 Hz, the data are a lossless BIDS redistribution of five Pennsieve datasets from the Michigan High Res EEG database. They include annotated events, sleep scores, and seizure-onset-zone and resection information.",
+  "methods_description": "Clinical long-term monitoring was recorded with Persyst systems at 4096 Hz (one scalp-only file at 292.571 Hz). Persyst .lay/.dat files were converted losslessly to BrainVision format, preserving the original binary data and the calibration (0.2 uV per bit). Annotations, dates and clinical texts were scrubbed for privacy.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Drug Resistant Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069279"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "electrocorticography"
+    },
+    {
+      "term": "long-term monitoring"
+    }
+  ],
+  "source_hash": "0005f6ba6b283395b850330c3a645e56c4a5332c537b6a746decacaeb2c7a33a"
+}
