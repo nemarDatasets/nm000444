@@ -52,5 +52,8 @@
       "Name": "b3w9_umich_convert.py",
       "Description": "Persyst .lay/.dat to BIDS BrainVision, lossless (binary unchanged, .lay Calibration as resolution); privacy scrub of annotations, dates and clinical texts"
     }
+  ],
+  "EthicsApprovals": [
+    "All data were acquired with approval of local IRB and all patients consented/assented to share their deidentified data."
   ]
 }

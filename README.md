@@ -76,3 +76,7 @@ table used for `electrodes.tsv`.
 **Electrode types.** UMHS0018 four 10-contact depths (A-D); UMHS0019 subdural grids PR 5x7, PT 2x5, LT 5x7, BT 4x5 and AT 1x6 strip; UMHS0022 five depths (LA/LB/LC hippocampal head/body/tail, LD frontal, LE parietal); UMHS0023 LT and LAT grids, LH, PV, LS depths; UMHS0028 grids FO/FA, PT, BT (2x5), strips AT, AP, MT (1x6), depth AD (1-6) (LTM.docx and electrode-placement.docx).
 
 **Localisation method.** Text descriptions only (LTM.docx electrode keys, electrode-placement.docx channel ranges; a UMHS0028 placement drawing "not anatomically precise"); images_corrected_RV.pptx (UMHS0018) (imaging with the resected volume) is not redistributed (see De-identification). SOZ and resected-volume channel indices are given per patient in readme.md / clinHdr.txt.
+
+## Ethics
+
+Human intracranial + scalp EEG (epilepsy surgery monitoring, University of Michigan). Ethics approval (verbatim from Gliske et al. 2018 Nature Communications doi:10.1038/s41467-018-04549-2, Methods): "All data were acquired with approval of local IRB and all patients consented/assented to share their deidentified data."
