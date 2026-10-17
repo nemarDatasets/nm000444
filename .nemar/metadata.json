@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates (Gliske-2018-variability-10.1038/s41467-018-04549-2)",
-  "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. Recordings combine intracranial electrodes (stereo-EEG depths and/or subdural ECoG grids and strips) with simultaneous scalp EEG and EKG in most cases. The data are a lossless BIDS redistribution of five Pennsieve datasets from the Michigan High Res EEG database. They include annotated clinical events, seizure-onset-zone and resection labels, and sleep scores.",
-  "methods_description": "Data were recorded at 4096 Hz with Persyst systems and converted losslessly from Persyst .lay/.dat files to BrainVision format. The calibration of 0.2 uV per bit was preserved. Channels were typed as SEEG, ECOG, EEG, ECG or MISC. Persyst comments were exported as events, and annotations, dates and clinical texts were scrubbed for privacy.",
+  "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. The recordings combine intracranial electrodes (stereo-EEG depths and subdural ECoG grids and strips) with, in most cases, simultaneous scalp EEG and EKG sampled at 4096 Hz. The data are a lossless BIDS redistribution of five Pennsieve datasets from the Michigan High Res EEG database. They include annotated clinical events, sleep scores, and seizure-onset-zone and resection information.",
+  "methods_description": "Recordings were acquired on Persyst systems during clinical long-term monitoring at 4096 Hz, with intracranial sEEG/ECoG contacts, 10-20 scalp EEG and EKG. Persyst .lay/.dat files were converted to BrainVision format without altering the binary data, and the .lay calibration (0.2 uV per bit) was used as the resolution. Annotations, dates and clinical texts were scrubbed for privacy. Every sample was verified against the original files through MNE-Python.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,13 +26,15 @@
       "term": "scalp EEG"
     },
     {
-      "term": "drug-resistant epilepsy"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "long-term monitoring"
+      "term": "long-term video-EEG monitoring"
     },
     {
-      "term": "high frequency oscillations"
+      "term": "high-frequency oscillations"
     }
   ],
   "related_identifiers": [
@@ -74,7 +76,7 @@
     {
       "identifier": "10.1038/s41467-018-04549-2",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -101,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "139fa95f9ebf90093bf3798d89267947626675283133da5606072c8c91c8efeb"
+  "source_hash": "dd70836c841ee51abd713cd5435449692bc84dad29e70206c69609451d6d767f"
 }
