@@ -80,3 +80,9 @@ table used for `electrodes.tsv`.
 ## Ethics
 
 Human intracranial + scalp EEG (epilepsy surgery monitoring, University of Michigan). Ethics approval (verbatim from Gliske et al. 2018 Nature Communications doi:10.1038/s41467-018-04549-2, Methods): "All data were acquired with approval of local IRB and all patients consented/assented to share their deidentified data."
+
+## Events after the end of the data (fixed 17 Oct 2026)
+
+Some Persyst comment lists run past the end of the signal file. For sub-UMHS0023 ses-0001 day02 the source `.dat` on Pennsieve holds 22,662.0 s of data (17,079,533,568 B = 92 channels x 2 B x 4096 Hz x 22,662 s) while its `.lay` comments run to 39,158.956 s ('Stop Recording'), so the rest of that day's recording is not in the source. Events that start after the end of the data were removed from events.tsv (they cannot be placed in the signal); the complete comment lists stay in `sourcedata/` (`.lay`).
+
+- `sub-UMHS0023_ses-0001_task-ltm_acq-day02_events.tsv`: 452 events removed (onsets up to 39158.956 s; data end 22662.0 s), 0 durations trimmed
