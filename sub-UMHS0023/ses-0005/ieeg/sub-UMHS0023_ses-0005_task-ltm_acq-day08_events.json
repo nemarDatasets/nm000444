@@ -11,13 +11,14 @@
     "Description": "onset x SamplingFrequency, rounded (0-based sample index)"
   },
   "trial_type": {
-    "Description": "Verbatim Persyst comment text (clinical/technician annotations and automatic detector labels such as XLSpike, XLEvent, @SeizureDetected(Persyst), sleep-stage tags W/1/2/3/REM), scrubbed: staff names -> [staff], reviewer initials -> [initials], room numbers -> [room], dates -> year-month-01; or a recording_discontinuity derived from the .lay [SampleTimes] wall-clock map"
+    "Description": "Verbatim Persyst comment text (clinical/technician annotations and automatic detector labels such as XLSpike, XLEvent, @SeizureDetected(Persyst), sleep-stage tags W/1/2/3/REM), scrubbed: staff names -> [staff], reviewer initials -> [initials], room numbers -> [room], dates -> year-month-01; or a recording_discontinuity derived from the .lay [SampleTimes] wall-clock map; or no_physiological_signal (added for NEMAR, see README)"
   },
   "event_source": {
-    "Description": "persyst_comment or persyst_sampletimes",
+    "Description": "persyst_comment, persyst_sampletimes or nemar_signal_check",
     "Levels": {
       "persyst_comment": ".lay [Comments] entry",
-      "persyst_sampletimes": "gap > 1 s between consecutive .lay [SampleTimes] anchors"
+      "persyst_sampletimes": "gap > 1 s between consecutive .lay [SampleTimes] anchors",
+      "nemar_signal_check": "added for NEMAR (Oct 2026): stretch without physiological signal measured on the data, see README"
     }
   }
 }

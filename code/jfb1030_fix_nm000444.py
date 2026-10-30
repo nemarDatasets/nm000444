@@ -101,6 +101,12 @@ if DAY08 and os.path.exists(DAY08):
             rows.append(r)
         rows.sort(key=lambda r: float(r[h.index("onset")]))
         wtext(st + "events.tsv", E[0] + "\n" + "".join("\t".join(r) + "\n" for r in rows))
+    ejp = st + "events.json"; ej = json.load(open(os.path.join(ROOT, ejp), encoding="utf-8"))
+    if "nemar_signal_check" not in ej.get("event_source", {}).get("Levels", {}):
+        ej["event_source"]["Description"] = "persyst_comment, persyst_sampletimes or nemar_signal_check"
+        ej["event_source"]["Levels"]["nemar_signal_check"] = "added for NEMAR (Oct 2026): stretch without physiological signal measured on the data, see README"
+        ej["trial_type"]["Description"] += "; or no_physiological_signal (added for NEMAR, see README)"
+        wtext(ejp, json.dumps(ej, indent=2, ensure_ascii=False) + "\n")
     jp = st + "ieeg.json"; j = json.load(open(os.path.join(ROOT, jp), encoding="utf-8"))
     note = ("Measured for NEMAR (Oct 2026, 10-s windows over the whole file): physiological signal on C1..C148 only in "
             + ", ".join(f"{a:.0f}-{b:.0f} s" for a, b in phys) + f" of {dur / 3600:.1f} h; the rest has no physiological signal "
