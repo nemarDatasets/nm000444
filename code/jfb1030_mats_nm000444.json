@@ -1,0 +1,130 @@
+{
+ "sourcedata/sub-UMHS0018/pennsieve-255/files/UMHS-0018-sleep-scores.mat": {
+  "time_min": 1970.4166666666665,
+  "time_max": 6380.972816666666,
+  "n": 424,
+  "stage_counts": {
+   "1": 172,
+   "2": 49,
+   "3": 9,
+   "4": 17,
+   "5": 172,
+   "6": 5
+  },
+  "stageCode": [
+   "1",
+   "2",
+   "3/4",
+   "REM",
+   "awake",
+   "redacted"
+  ]
+ },
+ "sourcedata/sub-UMHS0019/pennsieve-358/files/MinutesFromStart.mat": {
+  "MinutesFromStart": [
+   0.0,
+   1345.57,
+   2785.53,
+   4225.55,
+   5665.5,
+   6688.13,
+   7105.48,
+   8545.55,
+   9985.82
+  ]
+ },
+ "sourcedata/sub-UMHS0019/pennsieve-358/files/UMHS-0019-sleep-scores.mat": {
+  "time_min": 3300.4333333333334,
+  "time_max": 12505.20955,
+  "n": 1187,
+  "stage_counts": {
+   "1": 442,
+   "2": 373,
+   "3": 13,
+   "4": 113,
+   "5": 239,
+   "6": 7
+  },
+  "stageCode": [
+   "1",
+   "2",
+   "3/4",
+   "REM",
+   "awake",
+   "redacted"
+  ]
+ },
+ "sourcedata/sub-UMHS0022/pennsieve-359/files/MinutesFromStartDays4-6.mat": {
+  "MinutesFromStart": [
+   0.0,
+   1440.0,
+   1656.17,
+   2879.98
+  ]
+ },
+ "sourcedata/sub-UMHS0022/pennsieve-359/files/UMHS-0022-sleep-scores.mat": {
+  "time_min": 1911.0833333333333,
+  "time_max": 12489.717233333333,
+  "n": 733,
+  "stage_counts": {
+   "1": 228,
+   "2": 246,
+   "3": 58,
+   "4": 32,
+   "5": 159,
+   "6": 10
+  },
+  "stageCode": [
+   "1",
+   "2",
+   "3/4",
+   "REM",
+   "awake",
+   "redacted"
+  ]
+ },
+ "sourcedata/sub-UMHS0023/pennsieve-360/files/MinutesFromStartFiles2b-8.mat": {
+  "MinutesFromStart": [
+   0.0,
+   786.68,
+   2226.63,
+   3666.62,
+   4435.4,
+   5106.63,
+   6522.63,
+   6546.82,
+   7986.68
+  ]
+ },
+ "sourcedata/sub-UMHS0023/pennsieve-360/files/UMHS-0023-sleep-scores.mat": {
+  "time_min": 2068.7333333333336,
+  "time_max": 12487.198733333335,
+  "n": 2002,
+  "stage_counts": {
+   "1": 788,
+   "2": 436,
+   "3": 54,
+   "4": 172,
+   "5": 538,
+   "6": 14
+  },
+  "stageCode": [
+   "1",
+   "2",
+   "3/4",
+   "REM",
+   "awake",
+   "redacted"
+  ]
+ },
+ "sourcedata/sub-UMHS0028/pennsieve-361/files/MinutesFromStart.mat": {
+  "MinutesFromStart": [
+   0.0,
+   545.11,
+   1985.21,
+   2276.08,
+   3425.22,
+   4865.17
+  ]
+ }
+}

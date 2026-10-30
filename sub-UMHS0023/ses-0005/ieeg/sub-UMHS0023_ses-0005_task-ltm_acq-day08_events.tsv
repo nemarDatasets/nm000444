@@ -2,6 +2,7 @@ onset	duration	sample	trial_type	event_source
 0.000000	0.000000	0	Video Recording ON	persyst_comment
 0.204000	0.000000	836	Recording Analyzer - Persyst	persyst_comment
 7.348000	0.000000	30097	Start Recording	persyst_comment
+420.0	52596.5	1720320	no_physiological_signal	nemar_signal_check
 1498.667000	0.000000	6138540	Breakout box disconnected.	persyst_comment
 1498.667236	0	6138541	recording_discontinuity: 424.776 s of wall-clock time not recorded before this sample	persyst_sampletimes
 1498.670000	0.000000	6138552	Breakout box reconnected.	persyst_comment

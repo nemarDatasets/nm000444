@@ -1,2 +1,2 @@
-filename	acq_time	monitoring_day	source_file
-ieeg/sub-UMHS0018_ses-0002_task-ltm_acq-day04_ieeg.vhdr	2013-01-01T07:50:12	4	UMHS-0018-0002.day-04.dat
+filename	acq_time	monitoring_day	source_file	sleep_score_axis_start_min
+ieeg/sub-UMHS0018_ses-0002_task-ltm_acq-day04_ieeg.vhdr	2013-01-01T07:50:12	4	UMHS-0018-0002.day-04.dat	6230.20

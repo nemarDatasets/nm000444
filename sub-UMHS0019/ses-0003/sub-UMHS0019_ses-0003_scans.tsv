@@ -1,5 +1,5 @@
-filename	acq_time	monitoring_day	source_file
-ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day05_ieeg.vhdr	2013-01-01T00:02:59	5	UMHS-0019-0003.day-05.dat
-ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day06_ieeg.vhdr	2013-01-01T07:00:21	6	UMHS-0019-0003.day-06.dat
-ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day07_ieeg.vhdr	2013-01-01T07:00:24	7	UMHS-0019-0003.day-07.dat
-ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day08_ieeg.vhdr	2013-01-01T07:00:22	8	UMHS-0019-0003.day-08.dat
+filename	acq_time	monitoring_day	source_file	sleep_score_axis_start_min
+ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day05_ieeg.vhdr	2013-01-01T00:02:59	5	UMHS-0019-0003.day-05.dat	7202.98
+ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day06_ieeg.vhdr	2013-01-01T07:00:21	6	UMHS-0019-0003.day-06.dat	9060.35
+ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day07_ieeg.vhdr	2013-01-01T07:00:24	7	UMHS-0019-0003.day-07.dat	10500.40
+ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day08_ieeg.vhdr	2013-01-01T07:00:22	8	UMHS-0019-0003.day-08.dat	11940.37

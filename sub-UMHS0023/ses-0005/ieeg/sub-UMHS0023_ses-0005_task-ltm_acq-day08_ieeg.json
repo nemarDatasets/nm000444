@@ -15,5 +15,6 @@
   "SEEGChannelCount": 0,
   "iEEGElectrodeGroups": "n/a",
   "iEEGPlacementScheme": "ECoG grids + depths",
-  "Note": "This file's .lay names its channels C1..C148 + Event; the source gives no mapping to contacts, so they are typed MISC"
+  "Note": "This file's .lay names its channels C1..C148 + Event; the source gives no mapping to contacts, so they are typed MISC",
+  "RecordingNotes": "Measured for NEMAR (Oct 2026, 10-s windows over the whole file): physiological signal on C1..C148 only in 0-420 s of 14.7 h; the rest has no physiological signal (disconnected amplifier). Channel names C1..C148 are generic in the source; no electrode mapping is given. See README."
 }

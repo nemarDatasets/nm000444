@@ -86,3 +86,39 @@ Human intracranial + scalp EEG (epilepsy surgery monitoring, University of Michi
 Some Persyst comment lists run past the end of the signal file. For sub-UMHS0023 ses-0001 day02 the source `.dat` on Pennsieve holds 22,662.0 s of data (17,079,533,568 B = 92 channels x 2 B x 4096 Hz x 22,662 s) while its `.lay` comments run to 39,158.956 s ('Stop Recording'), so the rest of that day's recording is not in the source. Events that start after the end of the data were removed from events.tsv (they cannot be placed in the signal); the complete comment lists stay in `sourcedata/` (`.lay`).
 
 - `sub-UMHS0023_ses-0001_task-ltm_acq-day02_events.tsv`: 452 events removed (onsets up to 39158.956 s; data end 22662.0 s), 0 durations trimmed
+
+## Sleep scores and file times (Oct 2026)
+The source sleep scores (`sourcedata/sub-*/pennsieve-*/files/UMHS-xxxx-sleep-scores.mat`, fields `time`, `stage`,
+`stageCode`) do not state the origin of `time`. On NEMAR the recording dates keep year and month and have the day set to 01;
+the monitoring day is in `scans.tsv` (`monitoring_day`) and the time of day in `acq_time`. With minutes counted as
+monitoring_day x 1440 + time of day, the first sleep score of every patient falls on a file start to the second:
+- UMHS0018: 424 scores, time 1970.42-6380.97; first score at the start of `UMHS-0018-0001.day-01.dat` (axis 1970.42, difference 0 s)
+- UMHS0019: 1187 scores, time 3300.43-12505.21; first score at the start of `UMHS-0019-0002.day-02.dat` (axis 3300.43, difference 0 s)
+- UMHS0022: 733 scores, time 1911.08-12489.72; first score at the start of `UMHS-0022-0001.day-01.dat` (axis 1911.08, difference 0 s)
+- UMHS0023: 2002 scores, time 2068.73-12487.20; first score at the start of `UMHS-0023-0001.day-01.dat` (axis 2068.73, difference 0 s)
+So `time` is consistent with minutes from 00:00 of the day before monitoring day 1. The new `scans.tsv` column
+`sleep_score_axis_start_min` gives every file's start on this axis; a score at `time` t lies at t - sleep_score_axis_start_min
+minutes into that file (if within its duration). This mapping is inferred from the matches above, not stated by the source.
+UMHS0028 has no sleep-score file.
+
+The source also gives `MinutesFromStart*.mat` (readme: "the duration (minutes) from the first EEG sample of the patient to the
+first EEG sample taken in each session"), one value per file in file order, from the first file of the list:
+- UMHS0019 `MinutesFromStart.mat`: 0, 1345.57, 2785.53, 4225.55, 5665.5, 6688.13, 7105.48, 8545.55, 9985.82
+- UMHS0022 `MinutesFromStartDays4-6.mat`: 0, 1440, 1656.17, 2879.98
+- UMHS0023 `MinutesFromStartFiles2b-8.mat`: 0, 786.68, 2226.63, 3666.62, 4435.4, 5106.63, 6522.63, 6546.82, 7986.68
+- UMHS0028 `MinutesFromStart.mat`: 0, 545.11, 1985.21, 2276.08, 3425.22, 4865.17
+They agree with the `acq_time` differences between the files to within about 20 min (UMHS0019 is offset by 19.2 min
+throughout; UMHS0022 covers days 4-6 and UMHS0023 files 2b-8 only, as their names say). UMHS-0023-0003.day-07.dat (no `.lay`,
+see sourcedata above) is the 7th entry of MinutesFromStartFiles2b-8.mat: it starts 6522.63 min after UMHS-0023-0002.day-02,
+24 min before UMHS-0023-0004.day-07.
+
+## sub-UMHS0023 ses-0005 day08 (Oct 2026)
+This file names its 148 signal channels C1..C148 (plus `Event`); the source gives no mapping to electrodes, so they stay MISC.
+Measured in 10-s windows over the whole file (14.7 h, Voyager Job, `code/jfb1030_day08_nm000444.py`): the
+channels carry physiological signal only in 0-420 s (10-s windows in which the
+channels are not dominated by one common signal, median |r| over C1..C90 below 0.8, and the 90th-percentile channel SD is below
+2000). After that come large transients up to about 1700 s and then, for the rest of the file, one common-mode signal on all
+channels (median |r| 0.95): no physiological signal, as from a disconnected amplifier. The Persyst comments of this file mark
+"Breakout box disconnected." and "Breakout box reconnected." at 1498.7 s, next to a 424.8-s recording discontinuity. `events.tsv` now marks the rest as `no_physiological_signal`, and the
+ieeg.json `RecordingNotes` says so. An external review found that C1..C90 follow the input order of the ses-0004 day08
+montage; this is not stated by the source, so no names were changed.
