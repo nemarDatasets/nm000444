@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates (Gliske-2018-variability-10.1038/s41467-018-04549-2)",
+  "title": "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates",
   "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. The recordings combine intracranial electrodes (stereo-EEG depths and/or subdural ECoG grids and strips) with simultaneous scalp EEG and EKG in most cases. This is a BIDS redistribution of five Pennsieve Discover datasets from the Michigan High Res EEG database. It includes events, sleep scores, and seizure-onset-zone and resection annotations.",
   "methods_description": "Recordings were acquired with Persyst systems at 4096 Hz. The Persyst .dat binaries were converted losslessly to BrainVision format, with resolution taken from the .lay calibration (0.2 uV per bit). Channels were typed as SEEG, ECOG, EEG, ECG or MISC. Annotations, dates and clinical texts were de-identified, and every sample was verified against the original data by a round-trip read through MNE-Python.",
   "license": "CC-BY-NC-SA-4.0",

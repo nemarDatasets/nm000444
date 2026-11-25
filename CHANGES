@@ -1,3 +1,7 @@
+1.0.1 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.0 2026-10-08
   - Initial BIDS conversion of Pennsieve 255 v2, 358 v1, 359 v1, 360 v1, 361 v1 (Michigan High Res EEG).
   - (Oct 2026, external review by J. Gadonneix) scans.tsv sleep_score_axis_start_min and README section on the sleep-score time axis and MinutesFromStart (incl. the orphan UMHS-0023-0003.day-07.dat); sub-UMHS0023 ses-0005 day08: stretches without physiological signal marked in events.tsv and RecordingNotes. No data file changed.
