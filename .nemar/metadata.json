@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates",
-  "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. Recordings combine intracranial electrodes (stereo-EEG depths and/or subdural ECoG grids and strips) with simultaneous scalp EEG and EKG in most cases. The data are a lossless BIDS redistribution of five Pennsieve datasets from the Michigan High Res EEG database. They include sleep scores, seizure-onset-zone and resection annotations, and clinician event comments.",
-  "methods_description": "Recordings were acquired with Persyst systems at 4096 Hz during clinical long-term monitoring using sEEG depth electrodes and/or subdural ECoG grids and strips, plus 10-20 scalp EEG and EKG. Persyst .lay/.dat files were converted losslessly to BrainVision format, with the .lay calibration (0.2 uV per bit) used as the resolution. Annotations, dates and clinical texts were scrubbed for privacy.",
+  "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. The recordings combine intracranial electrodes (stereo-EEG depths and/or subdural ECoG grids and strips) with simultaneous scalp EEG and EKG in most cases. The data are a lossless BIDS redistribution of five Pennsieve Discover datasets from the Michigan High Res EEG database. They include clinician annotations, seizure marks, sleep scores, and seizure-onset-zone and resection labels.",
+  "methods_description": "Persyst .lay/.dat recordings sampled at 4096 Hz (one scalp-only file at 292.571 Hz) were converted losslessly to BrainVision format, with the binary data unchanged and the .lay calibration (0.2 uV per bit) used as resolution. Channels were typed as SEEG, ECOG, EEG, ECG or MISC. Annotations, dates and clinical texts were scrubbed for privacy.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,7 +34,7 @@
       "term": "long-term video-EEG monitoring"
     },
     {
-      "term": "drug-resistant epilepsy"
+      "term": "epilepsy surgery"
     }
   ],
   "related_identifiers": [
@@ -105,5 +105,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "160a452589e07fe7e46ad1a2bed325f40843bb01576b3c5ce4f120590befc310"
+  "source_hash": "c728c72f71f8ae6cde9a9adb93817a0e9000e29953d8968175b177918e465eb1"
 }
