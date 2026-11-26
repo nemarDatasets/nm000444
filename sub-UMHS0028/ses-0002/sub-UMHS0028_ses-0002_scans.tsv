@@ -1,5 +1,5 @@
 filename	acq_time	monitoring_day	source_file	sleep_score_axis_start_min
-ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day05_ieeg.vhdr	2013-01-01T21:53:16	5	UMHS-0028-0002.day-05.dat	n/a
-ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day06_ieeg.vhdr	2013-01-01T07:00:23	6	UMHS-0028-0002.day-06.dat	n/a
-ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day06clip1to3am_ieeg.vhdr	2013-01-01T01:00:01	6	UMHS-0028-0002.day-06.1-3am.dat	n/a
-ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day07_ieeg.vhdr	2013-01-01T07:00:29	7	UMHS-0028-0002.day-07.dat	n/a
+ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day05_ieeg.vhdr	2013-01-01T00:00:00	5	UMHS-0028-0002.day-05.dat	n/a
+ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day06_ieeg.vhdr	2013-01-01T00:00:00	6	UMHS-0028-0002.day-06.dat	n/a
+ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day06clip1to3am_ieeg.vhdr	2013-01-01T00:00:00	6	UMHS-0028-0002.day-06.1-3am.dat	n/a
+ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day07_ieeg.vhdr	2013-01-01T00:00:00	7	UMHS-0028-0002.day-07.dat	n/a

@@ -1,3 +1,6 @@
+1.0.3 2026-11-26
+  - Coarsened 45 acq_time clock timestamps across 19 scans.tsv file(s) to YYYY-MM-01T00:00:00.
+
 1.0.2 2026-11-26
   - Privacy hygiene: replaced the personal Voyager home path of the tool directory with `$HOME/bin` in `code/jfb1030_day08_nm000444.sh` (PATH line) and `code/PATHS.md`; no data changed.
 
