@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates",
-  "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. The recordings combine intracranial electrodes (stereo-EEG depths and/or subdural ECoG grids and strips) with simultaneous scalp EEG and EKG in most cases. The data are a lossless BIDS redistribution of five Pennsieve Discover datasets from the Michigan High Res EEG database, sampled at 4096 Hz. They include clinician annotations, sleep scores, and seizure-onset-zone and resection labels.",
-  "methods_description": "Persyst .lay/.dat recordings were acquired during clinical long-term video-EEG monitoring, mostly at 4096 Hz, with a 10-20 scalp montage plus sEEG and/or ECoG contacts and EKG. They were converted losslessly to BrainVision format: the .eeg binary is the Persyst .dat byte for byte, and the resolution comes from the .lay calibration (0.2 uV per bit). Annotations, dates and clinical texts were scrubbed for privacy.",
+  "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy evaluated for surgery at the University of Michigan. The recordings combine intracranial electrodes (stereo-EEG depths and/or subdural ECoG grids and strips) with simultaneous scalp EEG and EKG in most cases. The dataset is a lossless BIDS redistribution of five Pennsieve Discover datasets from the Michigan High Res EEG database. It includes annotations of seizure-onset zones, resected volumes, sleep stages and clinician comments.",
+  "methods_description": "Persyst .lay/.dat recordings sampled at 4096 Hz (one scalp-only file at 292.571 Hz) were converted losslessly to BrainVision format with the calibration (0.2 uV per bit) preserved. Channels were typed as SEEG, ECOG, EEG, ECG or MISC. Annotations, dates and clinical texts were scrubbed for privacy, and electrode locations are given as text descriptions only, without coordinates.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,11 +17,6 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
@@ -30,13 +25,16 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "electrocorticography"
+    },
+    {
       "term": "intracranial EEG"
     },
     {
       "term": "long-term monitoring"
     },
     {
-      "term": "high-frequency oscillations"
+      "term": "seizure onset zone"
     }
   ],
   "related_identifiers": [
@@ -107,5 +105,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bb244db447b60dafa8cf07054f9d27053cb4e95e63e8da320f401811a7896249"
+  "source_hash": "ef60babbbeb153b9d7debd9984025e4529a36a9e5015f8ad687b2698c4196544"
 }
