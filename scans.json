@@ -1,6 +1,6 @@
 {
   "sleep_score_axis_start_min": {
-    "Description": "Start of this file on the time axis of the source sleep scores (field `time` of UMHS-xxxx-sleep-scores.mat, minutes): monitoring_day x 1440 + time of day of acq_time in minutes. Inferred for NEMAR (Oct 2026), not stated by the source; see README, Sleep scores. n/a for patients without sleep scores.",
+    "Description": "Start of this file on the time axis of the source sleep scores (field `time` of UMHS-xxxx-sleep-scores.mat, minutes): monitoring_day x 1440 + time of day of the file start in minutes, computed in Oct 2026 from the acquisition times before acq_time was coarsened (version 1.0.3; acq_time now holds no time of day). Inferred for NEMAR, not stated by the source; see README, Sleep scores. n/a for patients without sleep scores.",
     "Units": "min"
   }
 }

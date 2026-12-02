@@ -23,27 +23,27 @@
   "SourceDatasets": [
     {
       "URL": "https://discover.pennsieve.io/datasets/255/version/2",
-      "DOI": "doi:10.26275/pmnr-f6br",
+      "DOI": "10.26275/pmnr-f6br",
       "Version": "2"
     },
     {
       "URL": "https://discover.pennsieve.io/datasets/358/version/1",
-      "DOI": "doi:10.26275/ngob-yc3c",
+      "DOI": "10.26275/ngob-yc3c",
       "Version": "1"
     },
     {
       "URL": "https://discover.pennsieve.io/datasets/359/version/1",
-      "DOI": "doi:10.26275/73j6-8nej",
+      "DOI": "10.26275/73j6-8nej",
       "Version": "1"
     },
     {
       "URL": "https://discover.pennsieve.io/datasets/360/version/1",
-      "DOI": "doi:10.26275/s3jn-eo59",
+      "DOI": "10.26275/s3jn-eo59",
       "Version": "1"
     },
     {
       "URL": "https://discover.pennsieve.io/datasets/361/version/1",
-      "DOI": "doi:10.26275/jkbj-f3bn",
+      "DOI": "10.26275/jkbj-f3bn",
       "Version": "1"
     }
   ],
@@ -56,5 +56,5 @@
   "EthicsApprovals": [
     "All data were acquired with approval of local IRB and all patients consented/assented to share their deidentified data."
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.5"
 }

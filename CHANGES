@@ -1,3 +1,16 @@
+1.0.5 2026-12-02
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
+1.0.4 2026-11-30
+  - README.md: the instruction to derive or cross-check the sleep-score axis from the time of day in acq_time was replaced: acq_time holds no time of day since 1.0.3; use scans.tsv sleep_score_axis_start_min for the sleep scores and the upstream MinutesFromStart offsets between files. The axis values were rechecked against scans.tsv. No acquisition time was restored.
+  - scans.json: sleep_score_axis_start_min description updated the same way. README.md title set to the dataset Name.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-26
   - Coarsened 45 acq_time clock timestamps across 19 scans.tsv file(s) to YYYY-MM-01T00:00:00.
 

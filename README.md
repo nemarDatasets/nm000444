@@ -1,4 +1,4 @@
-# Michigan High Res EEG (UMHS0018, UMHS0019, UMHS0022, UMHS0023, UMHS0028)
+# Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates
 
 Multi-day clinical long-term video-EEG monitoring of five patients with drug-resistant epilepsy evaluated for surgery at the
 University of Michigan, with intracranial electrodes (stereo-EEG depths and/or subdural ECoG grids and strips) and, in most
@@ -45,8 +45,8 @@ NonCommercial-ShareAlike").
 
 - The .lay [Patient] sections hold no name, patient or record identifier, birth date, physician or technician (blank in the source); the
   recording dates were already shifted by the source to January 2013 (day = monitoring day). Following the NEMAR batch
-  rule, every date keeps year and month and has the day set to 01 (acq_time, .lay TestDate, report text); times of day
-  are kept.
+  rule, every date keeps year and month and has the day set to 01 (acq_time, .lay TestDate, report text). Times of day
+  were kept at first; since version 1.0.3 every acq_time is YYYY-MM-01T00:00:00 and holds no time of day (CHANGES 1.0.3).
 - Persyst comments: staff names -> `[staff]`, reviewer/technician initials -> `[initials]`, room numbers -> `[room]`.
 - Clinical documents (LTM report, electrode placement, pathology, surgical report) are included only as scrubbed plain
   text (`sourcedata/.../*.scrubbed.txt`): clinician names and dates removed, Word document metadata dropped.
@@ -89,17 +89,22 @@ Some Persyst comment lists run past the end of the signal file. For sub-UMHS0023
 
 ## Sleep scores and file times (Oct 2026)
 The source sleep scores (`sourcedata/sub-*/pennsieve-*/files/UMHS-xxxx-sleep-scores.mat`, fields `time`, `stage`,
-`stageCode`) do not state the origin of `time`. On NEMAR the recording dates keep year and month and have the day set to 01;
-the monitoring day is in `scans.tsv` (`monitoring_day`) and the time of day in `acq_time`. With minutes counted as
-monitoring_day x 1440 + time of day, the first sleep score of every patient falls on a file start to the second:
+`stageCode`) do not state the origin of `time`. To place a score in a recording, use the `scans.tsv` column
+`sleep_score_axis_start_min`: it gives the start of each file on the time axis of the sleep scores (minutes), so a score at
+`time` t lies t - sleep_score_axis_start_min minutes into that file (if within its duration). Do not derive or cross-check
+this from `acq_time`: since version 1.0.3 every acq_time is YYYY-MM-01T00:00:00, without a time of day, and the private
+acquisition times are not restored here.
+How the column was made (Oct 2026, from the acquisition times before they were coarsened): with minutes counted as
+monitoring_day x 1440 + time of day of the file start, the first sleep score of every patient falls on a file start to the second:
 - UMHS0018: 424 scores, time 1970.42-6380.97; first score at the start of `UMHS-0018-0001.day-01.dat` (axis 1970.42, difference 0 s)
 - UMHS0019: 1187 scores, time 3300.43-12505.21; first score at the start of `UMHS-0019-0002.day-02.dat` (axis 3300.43, difference 0 s)
 - UMHS0022: 733 scores, time 1911.08-12489.72; first score at the start of `UMHS-0022-0001.day-01.dat` (axis 1911.08, difference 0 s)
 - UMHS0023: 2002 scores, time 2068.73-12487.20; first score at the start of `UMHS-0023-0001.day-01.dat` (axis 2068.73, difference 0 s)
-So `time` is consistent with minutes from 00:00 of the day before monitoring day 1. The new `scans.tsv` column
-`sleep_score_axis_start_min` gives every file's start on this axis; a score at `time` t lies at t - sleep_score_axis_start_min
-minutes into that file (if within its duration). This mapping is inferred from the matches above, not stated by the source.
-UMHS0028 has no sleep-score file.
+So `time` is consistent with minutes from 00:00 of the day before monitoring day 1. This mapping is inferred from the matches
+above, not stated by the source; the four values above were rechecked against the current `scans.tsv` (version 1.0.4) and agree.
+UMHS0028 has no sleep-score file, so its files have `sleep_score_axis_start_min` = n/a.
+When to use which: `sleep_score_axis_start_min` for the sleep scores (UMHS0018, UMHS0019, UMHS0022, UMHS0023); the upstream
+`MinutesFromStart*.mat` offsets below for the time between the files of one patient, including UMHS0028, which has no sleep scores.
 
 The source also gives `MinutesFromStart*.mat` (readme: "the duration (minutes) from the first EEG sample of the patient to the
 first EEG sample taken in each session"), one value per file in file order, from the first file of the list:
@@ -107,7 +112,7 @@ first EEG sample taken in each session"), one value per file in file order, from
 - UMHS0022 `MinutesFromStartDays4-6.mat`: 0, 1440, 1656.17, 2879.98
 - UMHS0023 `MinutesFromStartFiles2b-8.mat`: 0, 786.68, 2226.63, 3666.62, 4435.4, 5106.63, 6522.63, 6546.82, 7986.68
 - UMHS0028 `MinutesFromStart.mat`: 0, 545.11, 1985.21, 2276.08, 3425.22, 4865.17
-They agree with the `acq_time` differences between the files to within about 20 min (UMHS0019 is offset by 19.2 min
+They agree with the differences between the file starts used for `sleep_score_axis_start_min` to within about 20 min (UMHS0019 is offset by 19.2 min
 throughout; UMHS0022 covers days 4-6 and UMHS0023 files 2b-8 only, as their names say). UMHS-0023-0003.day-07.dat (no `.lay`,
 see sourcedata above) is the 7th entry of MinutesFromStartFiles2b-8.mat: it starts 6522.63 min after UMHS-0023-0002.day-02,
 24 min before UMHS-0023-0004.day-07.
@@ -122,3 +127,16 @@ channels (median |r| 0.95): no physiological signal, as from a disconnected ampl
 "Breakout box disconnected." and "Breakout box reconnected." at 1498.7 s, next to a 424.8-s recording discontinuity. `events.tsv` now marks the rest as `no_physiological_signal`, and the
 ieeg.json `RecordingNotes` says so. An external review found that C1..C90 follow the input order of the ses-0004 day08
 montage; this is not stated by the source, so no names were changed.
+
+## Citation and contact
+
+William Stacey, Stephen Gliske. "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates". https://discover.pennsieve.io/datasets/255/version/2. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-NC-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All data were acquired with approval of local IRB and all patients consented/assented to share their deidentified data..
+
+## At a glance
+
+- 5 participant(s); task(s): ltm (conversion is signal-identical; details in Conversion below).
