@@ -130,13 +130,18 @@ montage; this is not stated by the source, so no names were changed.
 
 ## Citation and contact
 
-William Stacey, Stephen Gliske. "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates". https://discover.pennsieve.io/datasets/255/version/2. This deposit is a signal-identical BIDS conversion of that release.
+William Stacey, Stephen Gliske (Stacey Lab, University of Michigan). "Michigan High Res EEG database" — five Pennsieve Discover source datasets: https://doi.org/10.26275/pmnr-f6br (255 v2), https://doi.org/10.26275/ngob-yc3c (358 v1), https://doi.org/10.26275/73j6-8nej (359 v1), https://doi.org/10.26275/s3jn-eo59 (360 v1), and https://doi.org/10.26275/jkbj-f3bn (361 v1). This deposit is a signal-identical BIDS conversion of those five releases.
 
-## Licence and ethics status (2026-12-01)
+## Conversion
 
-- Licence recorded for this deposit: CC-BY-NC-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: All data were acquired with approval of local IRB and all patients consented/assented to share their deidentified data..
+- Converted from the five Pennsieve Discover Persyst `.lay`/`.dat` releases using `code/b3w9_umich_convert.py`: each BrainVision `.eeg` binary is byte-identical to its Persyst `.dat` file, with `.vhdr` calibration taken from `.lay` (`0.2 uV/bit`).
+- De-identification and timing: all 45 `acq_time` values across 19 `scans.tsv` tables are coarsened to `YYYY-MM-01T00:00:00` (private acquisition times are not restored); sleep-score alignment uses `sleep_score_axis_start_min` in `scans.tsv` and inter-file timing uses `MinutesFromStart*.mat` (see Sleep scores and file times above).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-NC-SA-4.0, matching all five Pennsieve Discover source datasets (Creative Commons Attribution-NonCommercial-ShareAlike 4.0).
+- Ethics approvals recorded in dataset_description.json: All data were acquired with approval of local IRB and all patients consented/assented to share their deidentified data.
 
 ## At a glance
 
-- 5 participant(s); task(s): ltm (conversion is signal-identical; details in Conversion below).
+- 5 participant(s); 19 session(s); 45 BrainVision recording(s) (44 iEEG, 1 scalp EEG); task(s): ltm (conversion is signal-identical; details in Conversion above).

@@ -1,3 +1,7 @@
+1.0.6 2026-12-02
+  - README.md: added Conversion section, updated Citation and contact to list all five Pennsieve Discover DOIs, removed false no-licence boilerplate for this CC-BY-NC-SA-4.0 release, and confirmed relative-time sleep-score alignment instructions without restoring private acquisition times.
+  - No recording or data file changed; Version set to 1.0.6 (was 1.0.5).
+
 1.0.5 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
