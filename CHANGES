@@ -1,3 +1,10 @@
+1.0.7 2026-12-05
+  - removed 53 redundant original source file(s) (52 x .lay, 1 x .tsv) from the release tree.
+  - omitted 52 native Persyst .lay and 46 .dat copies from sourcedata (git rm after quarantine); sourcedata README, SOURCE_FILES.tsv and root README updated.
+  - removed 1 redundant original source file(s) (1 x .csv) from the release tree.
+  - generated factual overview section from dataset metadata.
+  - Version in dataset_description.json set to 1.0.7 (was 1.0.6).
+
 1.0.6 2026-12-02
   - README.md: added Conversion section, updated Citation and contact to list all five Pennsieve Discover DOIs, removed false no-licence boilerplate for this CC-BY-NC-SA-4.0 release, and confirmed relative-time sleep-score alignment instructions without restoring private acquisition times.
   - No recording or data file changed; Version set to 1.0.6 (was 1.0.5).

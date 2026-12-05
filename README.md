@@ -1,5 +1,8 @@
 # Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates
 
+## What this dataset is
+
+BIDS (raw) iEEG, EEG dataset: Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates. This deposit contains 5 participant(s); 7 session label(s); 44 iEEG recording(s), 1 EEG recording(s); task(s): ltm. Source record: https://discover.pennsieve.io/datasets/255/version/2.
 Multi-day clinical long-term video-EEG monitoring of five patients with drug-resistant epilepsy evaluated for surgery at the
 University of Michigan, with intracranial electrodes (stereo-EEG depths and/or subdural ECoG grids and strips) and, in most
 recordings, simultaneous scalp EEG (10-20) and EKG. Redistribution in BIDS of five Pennsieve Discover datasets of the
@@ -43,9 +46,9 @@ NonCommercial-ShareAlike").
 
 ## De-identification (privacy review 2026-10-08)
 
-- The .lay [Patient] sections hold no name, patient or record identifier, birth date, physician or technician (blank in the source); the
+- The source .lay [Patient] sections (the .lay files themselves are not part of this release) held no name, patient or record identifier, birth date, physician or technician (blank in the source); the
   recording dates were already shifted by the source to January 2013 (day = monitoring day). Following the NEMAR batch
-  rule, every date keeps year and month and has the day set to 01 (acq_time, .lay TestDate, report text). Times of day
+  rule, every date keeps year and month and has the day set to 01 (acq_time, the .lay TestDate of the source, report text). Times of day
   were kept at first; since version 1.0.3 every acq_time is YYYY-MM-01T00:00:00 and holds no time of day (CHANGES 1.0.3).
 - Persyst comments: staff names -> `[staff]`, reviewer/technician initials -> `[initials]`, room numbers -> `[room]`.
 - Clinical documents (LTM report, electrode placement, pathology, surgical report) are included only as scrubbed plain
@@ -56,14 +59,7 @@ NonCommercial-ShareAlike").
 
 ## sourcedata
 
-`sourcedata/sub-<id>/pennsieve-<id>/` mirrors the Pennsieve release: scrubbed `.lay` headers (including the
-`Original_Lay_Files` of UMHS0028 and the `hfoMarkedLayFiles` of UMHS0023), chanHdr/clinHdr.txt, sleep scores
-(`*-sleep-scores.mat`: time, stage, stageCode, nonREMsleep), MinutesFromStart*.mat, the source MATLAB readers
-(lay_hdr_read.m, lay_data_read.m, inifile.m), readme.md, manifest.json and metadata/. The converted `.dat` files are not
-duplicated there: each is byte-identical to its BIDS `.eeg` (rename it back and pair it with the `.lay` to recover the
-Persyst pair); `sourcedata/SOURCE_FILES.tsv` maps every source file to its handling. UMHS-0023-0003.day-07.dat has no
-`.lay` in the source and is kept as published, not converted. `enrichment_regions_by_subject.tsv` is the electrode-group
-table used for `electrodes.tsv`.
+`sourcedata/sub-<id>/pennsieve-<id>/` holds the scrubbed clinical documents, chanHdr/clinHdr.txt, sleep scores (`*-sleep-scores.mat`: time, stage, stageCode, nonREMsleep), MinutesFromStart*.mat, the source MATLAB readers (lay_hdr_read.m, lay_data_read.m, inifile.m), readme.md, manifest.json and metadata/ of the five Pennsieve releases. The native Persyst `.lay` headers and `.dat` signal files are not included in this release (each converted `.dat` is byte-identical to its BIDS `.eeg`); see sourcedata/README.md. `sourcedata/SOURCE_FILES.tsv` lists the included source files. `enrichment_regions_by_subject.tsv` is the electrode-group table used for `electrodes.tsv`.
 
 ## Details from the source documents
 
@@ -83,7 +79,7 @@ Human intracranial + scalp EEG (epilepsy surgery monitoring, University of Michi
 
 ## Events after the end of the data (fixed 17 Oct 2026)
 
-Some Persyst comment lists run past the end of the signal file. For sub-UMHS0023 ses-0001 day02 the source `.dat` on Pennsieve holds 22,662.0 s of data (17,079,533,568 B = 92 channels x 2 B x 4096 Hz x 22,662 s) while its `.lay` comments run to 39,158.956 s ('Stop Recording'), so the rest of that day's recording is not in the source. Events that start after the end of the data were removed from events.tsv (they cannot be placed in the signal); the complete comment lists stay in `sourcedata/` (`.lay`).
+Some Persyst comment lists run past the end of the signal file. For sub-UMHS0023 ses-0001 day02 the source `.dat` on Pennsieve holds 22,662.0 s of data (17,079,533,568 B = 92 channels x 2 B x 4096 Hz x 22,662 s) while its `.lay` comments run to 39,158.956 s ('Stop Recording'), so the rest of that day's recording is not in the source. Events that start after the end of the data were removed from events.tsv (they cannot be placed in the signal); the complete comment lists were in the source `.lay` file, which is not part of this release.
 
 - `sub-UMHS0023_ses-0001_task-ltm_acq-day02_events.tsv`: 452 events removed (onsets up to 39158.956 s; data end 22662.0 s), 0 durations trimmed
 
@@ -114,7 +110,7 @@ first EEG sample taken in each session"), one value per file in file order, from
 - UMHS0028 `MinutesFromStart.mat`: 0, 545.11, 1985.21, 2276.08, 3425.22, 4865.17
 They agree with the differences between the file starts used for `sleep_score_axis_start_min` to within about 20 min (UMHS0019 is offset by 19.2 min
 throughout; UMHS0022 covers days 4-6 and UMHS0023 files 2b-8 only, as their names say). UMHS-0023-0003.day-07.dat (no `.lay`,
-see sourcedata above) is the 7th entry of MinutesFromStartFiles2b-8.mat: it starts 6522.63 min after UMHS-0023-0002.day-02,
+not converted and not included, see sourcedata above) is the 7th entry of MinutesFromStartFiles2b-8.mat: it starts 6522.63 min after UMHS-0023-0002.day-02,
 24 min before UMHS-0023-0004.day-07.
 
 ## sub-UMHS0023 ses-0005 day08 (Oct 2026)
@@ -145,3 +141,7 @@ William Stacey, Stephen Gliske (Stacey Lab, University of Michigan). "Michigan H
 ## At a glance
 
 - 5 participant(s); 19 session(s); 45 BrainVision recording(s) (44 iEEG, 1 scalp EEG); task(s): ltm (conversion is signal-identical; details in Conversion above).
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (1 x .csv) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.

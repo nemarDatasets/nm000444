@@ -4,13 +4,8 @@ pennsieve_id	path	size	handling
 255	files/lay_hdr_read.m	5671	copied unchanged
 255	files/UMHS-0018-0001.chanHdr.txt	143	copied unchanged
 255	files/UMHS-0018-0001.clinHdr.txt	217	copied unchanged
-255	files/UMHS-0018-0001.day-01.lay	133618	scrubbed .lay (TestDate day -> 01; 13 comments scrubbed)
-255	files/UMHS-0018-0001.day-02.lay	274329	scrubbed .lay (TestDate day -> 01; 17 comments scrubbed)
-255	files/UMHS-0018-0001.day-03.lay	94080	scrubbed .lay (TestDate day -> 01; 4 comments scrubbed)
-255	files/UMHS-0018-0001.day-04.lay	67670	scrubbed .lay (TestDate day -> 01; 2 comments scrubbed)
 255	files/UMHS-0018-0002.chanHdr.txt	143	copied unchanged
 255	files/UMHS-0018-0002.clinHdr.txt	217	copied unchanged
-255	files/UMHS-0018-0002.day-04.lay	18800	scrubbed .lay (TestDate day -> 01; 2 comments scrubbed)
 255	files/UMHS-0018.electrode-placement.docx	11406	docx -> scrubbed plain text UMHS-0018.electrode-placement.scrubbed.txt (names, dates; docx metadata dropped)
 255	files/UMHS-0018.LTM.docx	18338	docx -> scrubbed plain text UMHS-0018.LTM.scrubbed.txt (names, dates; docx metadata dropped)
 255	files/UMHS-0018.pathology.docx	13228	docx -> scrubbed plain text UMHS-0018.pathology.scrubbed.txt (names, dates; docx metadata dropped)
@@ -28,19 +23,10 @@ pennsieve_id	path	size	handling
 358	files/MinutesFromStart.mat	249	copied unchanged
 358	files/UMHS-0019-0001.chanHdr.txt	131	copied unchanged
 358	files/UMHS-0019-0001.clinHdr.txt	243	copied unchanged
-358	files/UMHS-0019-0001.day-01.lay	269645	scrubbed .lay (TestDate day -> 01; 8 comments scrubbed)
 358	files/UMHS-0019-0002.chanHdr.txt	141	copied unchanged
 358	files/UMHS-0019-0002.clinHdr.txt	243	copied unchanged
-358	files/UMHS-0019-0002.day-02.lay	98453	scrubbed .lay (TestDate day -> 01; 7 comments scrubbed)
-358	files/UMHS-0019-0002.day-03.lay	63481	scrubbed .lay (TestDate day -> 01; 2 comments scrubbed)
-358	files/UMHS-0019-0002.day-04.lay	63018	scrubbed .lay (TestDate day -> 01; 4 comments scrubbed)
-358	files/UMHS-0019-0002.day-05.lay	28094	scrubbed .lay (TestDate day -> 01; 12 comments scrubbed)
 358	files/UMHS-0019-0003.chanHdr.txt	141	copied unchanged
 358	files/UMHS-0019-0003.clinHdr.txt	243	copied unchanged
-358	files/UMHS-0019-0003.day-05.lay	50769	scrubbed .lay (TestDate day -> 01; 1 comments scrubbed)
-358	files/UMHS-0019-0003.day-06.lay	90794	scrubbed .lay (TestDate day -> 01; 11 comments scrubbed)
-358	files/UMHS-0019-0003.day-07.lay	86914	scrubbed .lay (TestDate day -> 01; 4 comments scrubbed)
-358	files/UMHS-0019-0003.day-08.lay	20249	scrubbed .lay (TestDate day -> 01; 3 comments scrubbed)
 358	files/UMHS-0019.electrode-placement.docx	11447	docx -> scrubbed plain text UMHS-0019.electrode-placement.scrubbed.txt (names, dates; docx metadata dropped)
 358	files/UMHS-0019.LTM.docx	21143	docx -> scrubbed plain text UMHS-0019.LTM.scrubbed.txt (names, dates; docx metadata dropped)
 358	files/UMHS-0019.pathology.docx	11890	docx -> scrubbed plain text UMHS-0019.pathology.scrubbed.txt (names, dates; docx metadata dropped)
@@ -54,18 +40,6 @@ pennsieve_id	path	size	handling
 359	files/lay_data_read.m	1196	copied unchanged
 359	files/lay_hdr_read.m	5671	copied unchanged
 359	files/MinutesFromStartDays4-6.mat	210	copied unchanged
-359	files/UMHS-0022-0001.day-01.lay	3451	scrubbed .lay (TestDate day -> 01; 0 comments scrubbed)
-359	files/UMHS-0022-0002.day-01.lay	9274	scrubbed .lay (TestDate day -> 01; 3 comments scrubbed)
-359	files/UMHS-0022-0002.day-02.lay	6257	scrubbed .lay (TestDate day -> 01; 4 comments scrubbed)
-359	files/UMHS-0022-0003.day-03.lay	8092	scrubbed .lay (TestDate day -> 01; 3 comments scrubbed)
-359	files/UMHS-0022-0003.day-04.lay	9410	scrubbed .lay (TestDate day -> 01; 7 comments scrubbed)
-359	files/UMHS-0022-0003.day-05.lay	2016	scrubbed .lay (TestDate day -> 01; 1 comments scrubbed)
-359	files/UMHS-0022-0004.day-05.lay	5780	scrubbed .lay (TestDate day -> 01; 0 comments scrubbed)
-359	files/UMHS-0022-0004.day-06.1-3am.lay	2080	scrubbed .lay (TestDate day -> 01; 0 comments scrubbed)
-359	files/UMHS-0022-0004.day-06.lay	7203	scrubbed .lay (TestDate day -> 01; 1 comments scrubbed)
-359	files/UMHS-0022-0005.day-07.lay	5036	scrubbed .lay (TestDate day -> 01; 10 comments scrubbed)
-359	files/UMHS-0022-0006.day-07.lay	9411	scrubbed .lay (TestDate day -> 01; 3 comments scrubbed)
-359	files/UMHS-0022-0007.day-08.lay	3552	scrubbed .lay (TestDate day -> 01; 4 comments scrubbed)
 359	files/UMHS-0022.electrode-placement.docx	11458	docx -> scrubbed plain text UMHS-0022.electrode-placement.scrubbed.txt (names, dates; docx metadata dropped)
 359	files/UMHS-0022.LTM.docx	19996	docx -> scrubbed plain text UMHS-0022.LTM.scrubbed.txt (names, dates; docx metadata dropped)
 359	files/UMHS-0022.pathology.docx	13087	docx -> scrubbed plain text UMHS-0022.pathology.scrubbed.txt (names, dates; docx metadata dropped)
@@ -75,24 +49,10 @@ pennsieve_id	path	size	handling
 359	changelog.md	24	copied unchanged
 359	manifest.json	11828	copied unchanged
 359	readme.md	2737	copied unchanged
-360	files/hfoMarkedLayFiles/UMHS-0023-0001.day-01.hfoMarked.lay	11078	scrubbed .lay (TestDate day -> 01; 0 comments scrubbed)
 360	files/inifile.m	32026	copied unchanged
 360	files/lay_data_read.m	1196	copied unchanged
 360	files/lay_hdr_read.m	5671	copied unchanged
 360	files/MinutesFromStartFiles2b-8.mat	246	copied unchanged
-360	files/UMHS-0023-0001.day-01.lay	25311	scrubbed .lay (TestDate day -> 01; 8 comments scrubbed)
-360	files/UMHS-0023-0001.day-02.lay	28809	scrubbed .lay (TestDate day -> 01; 5 comments scrubbed)
-360	files/UMHS-0023-0002.day-02.lay	14265	scrubbed .lay (TestDate day -> 01; 1 comments scrubbed)
-360	files/UMHS-0023-0002.day-03.lay	36521	scrubbed .lay (TestDate day -> 01; 6 comments scrubbed)
-360	files/UMHS-0023-0002.day-04.lay	8224	scrubbed .lay (TestDate day -> 01; 0 comments scrubbed)
-360	files/UMHS-0023-0002.day-05.lay	5769	scrubbed .lay (TestDate day -> 01; 2 comments scrubbed)
-360	files/UMHS-0023-0003.day-05.lay	10026	scrubbed .lay (TestDate day -> 01; 3 comments scrubbed)
-360	files/UMHS-0023-0003.day-06.lay	11982	scrubbed .lay (TestDate day -> 01; 6 comments scrubbed)
-360	files/UMHS-0023-0003.day-06-scalp.lay	11388	scrubbed .lay (TestDate day -> 01; 6 comments scrubbed)
-360	files/UMHS-0023-0003.day-07.dat	1067502680	orphan .dat without .lay in the source: not converted, kept as published (hardlink)
-360	files/UMHS-0023-0004.day-07.lay	15880	scrubbed .lay (TestDate day -> 01; 8 comments scrubbed)
-360	files/UMHS-0023-0004.day-08.lay	5594	scrubbed .lay (TestDate day -> 01; 5 comments scrubbed)
-360	files/UMHS-0023-0005.day-08.lay	3341	scrubbed .lay (TestDate day -> 01; 0 comments scrubbed)
 360	files/UMHS-0023.electrode-placement.docx	11414	docx -> scrubbed plain text UMHS-0023.electrode-placement.scrubbed.txt (names, dates; docx metadata dropped)
 360	files/UMHS-0023.LTM.docx	22390	docx -> scrubbed plain text UMHS-0023.LTM.scrubbed.txt (names, dates; docx metadata dropped)
 360	files/UMHS-0023-sleep-scores.mat	15746	copied unchanged
@@ -101,23 +61,10 @@ pennsieve_id	path	size	handling
 360	changelog.md	24	copied unchanged
 360	manifest.json	12476	copied unchanged
 360	readme.md	2793	copied unchanged
-361	files/Original_Lay_Files/UMHS-0028-0002.day-05.lay	80628	scrubbed .lay (TestDate day -> 01; 5 comments scrubbed)
-361	files/Original_Lay_Files/UMHS-0028-0002.day-06.lay	157329	scrubbed .lay (TestDate day -> 01; 9 comments scrubbed)
-361	files/Original_Lay_Files/UMHS-0028-0002.day-07.lay	43376	scrubbed .lay (TestDate day -> 01; 3 comments scrubbed)
-361	files/Original_Lay_Files/UMHS-0028-0003.day-07.lay	133329	scrubbed .lay (TestDate day -> 01; 5 comments scrubbed)
-361	files/Original_Lay_Files/UMHS-0028-0003.day-08.lay	127694	scrubbed .lay (TestDate day -> 01; 9 comments scrubbed)
-361	files/Original_Lay_Files/UMHS-0028-0003.day-09.lay	66438	scrubbed .lay (TestDate day -> 01; 4 comments scrubbed)
 361	files/inifile.m	32026	copied unchanged
 361	files/lay_data_read.m	1196	copied unchanged
 361	files/lay_hdr_read.m	5671	copied unchanged
 361	files/MinutesFromStart.mat	229	copied unchanged
-361	files/UMHS-0028-0002.day-05.lay	98636	scrubbed .lay (TestDate day -> 01; 5 comments scrubbed)
-361	files/UMHS-0028-0002.day-06.1-3am.lay	18108	scrubbed .lay (TestDate day -> 01; 0 comments scrubbed)
-361	files/UMHS-0028-0002.day-06.lay	190163	scrubbed .lay (TestDate day -> 01; 9 comments scrubbed)
-361	files/UMHS-0028-0002.day-07.lay	50630	scrubbed .lay (TestDate day -> 01; 3 comments scrubbed)
-361	files/UMHS-0028-0003.day-07.lay	162030	scrubbed .lay (TestDate day -> 01; 5 comments scrubbed)
-361	files/UMHS-0028-0003.day-08.lay	155693	scrubbed .lay (TestDate day -> 01; 9 comments scrubbed)
-361	files/UMHS-0028-0003.day-09.lay	80011	scrubbed .lay (TestDate day -> 01; 4 comments scrubbed)
 361	files/UMHS-0028.electrode-placement.docx	11441	docx -> scrubbed plain text UMHS-0028.electrode-placement.scrubbed.txt (names, dates; docx metadata dropped)
 361	files/UMHS-0028.LTM.docx	147902	docx -> scrubbed plain text UMHS-0028.LTM.scrubbed.txt (names, dates; docx metadata dropped)
 361	files/UMHS-0028.pathology.docx	13443	docx -> scrubbed plain text UMHS-0028.pathology.scrubbed.txt (names, dates; docx metadata dropped)
@@ -137,48 +84,3 @@ pennsieve_id	path	size	handling
 360	banner.jpg		excluded: not data
 361	files/UMHS-0028.discussion.ppt		excluded: presentation (person name in metadata / real dates / images not text-scannable)
 361	banner.jpg		excluded: not data
-255	255/files/UMHS-0018-0001.day-01.dat	25112021572	converted: bytes unchanged in sub-UMHS0018/ses-0001/ieeg/sub-UMHS0018_ses-0001_task-ltm_acq-day01_ieeg.eeg
-255	255/files/UMHS-0018-0001.day-02.dat	59479900384	converted: bytes unchanged in sub-UMHS0018/ses-0001/ieeg/sub-UMHS0018_ses-0001_task-ltm_acq-day02_ieeg.eeg
-255	255/files/UMHS-0018-0001.day-03.dat	20298079188	converted: bytes unchanged in sub-UMHS0018/ses-0001/ieeg/sub-UMHS0018_ses-0001_task-ltm_acq-day03_ieeg.eeg
-255	255/files/UMHS-0018-0001.day-04.dat	13097827732	converted: bytes unchanged in sub-UMHS0018/ses-0001/ieeg/sub-UMHS0018_ses-0001_task-ltm_acq-day04_ieeg.eeg
-255	255/files/UMHS-0018-0002.day-04.dat	4597997252	converted: bytes unchanged in sub-UMHS0018/ses-0002/ieeg/sub-UMHS0018_ses-0002_task-ltm_acq-day04_ieeg.eeg
-358	358/files/UMHS-0019-0001.day-01.dat	72033649312	converted: bytes unchanged in sub-UMHS0019/ses-0001/ieeg/sub-UMHS0019_ses-0001_task-ltm_acq-day01_ieeg.eeg
-358	358/files/UMHS-0019-0002.day-02.dat	89273876480	converted: bytes unchanged in sub-UMHS0019/ses-0002/ieeg/sub-UMHS0019_ses-0002_task-ltm_acq-day02_ieeg.eeg
-358	358/files/UMHS-0019-0002.day-03.dat	90577338880	converted: bytes unchanged in sub-UMHS0019/ses-0002/ieeg/sub-UMHS0019_ses-0002_task-ltm_acq-day03_ieeg.eeg
-358	358/files/UMHS-0019-0002.day-04.dat	90573980928	converted: bytes unchanged in sub-UMHS0019/ses-0002/ieeg/sub-UMHS0019_ses-0002_task-ltm_acq-day04_ieeg.eeg
-358	358/files/UMHS-0019-0002.day-05.dat	64166235904	converted: bytes unchanged in sub-UMHS0019/ses-0002/ieeg/sub-UMHS0019_ses-0002_task-ltm_acq-day05_ieeg.eeg
-358	358/files/UMHS-0019-0003.day-05.dat	26239808000	converted: bytes unchanged in sub-UMHS0019/ses-0003/ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day05_ieeg.eeg
-358	358/files/UMHS-0019-0003.day-06.dat	90527659776	converted: bytes unchanged in sub-UMHS0019/ses-0003/ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day06_ieeg.eeg
-358	358/files/UMHS-0019-0003.day-07.dat	90541726464	converted: bytes unchanged in sub-UMHS0019/ses-0003/ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day07_ieeg.eeg
-358	358/files/UMHS-0019-0003.day-08.dat	35536850176	converted: bytes unchanged in sub-UMHS0019/ses-0003/ieeg/sub-UMHS0019_ses-0003_task-ltm_acq-day08_ieeg.eeg
-359	359/files/UMHS-0022-0001.day-01.dat	8287554924	converted: bytes unchanged in sub-UMHS0022/ses-0001/ieeg/sub-UMHS0022_ses-0001_task-ltm_acq-day01_ieeg.eeg
-359	359/files/UMHS-0022-0002.day-01.dat	34557649940	converted: bytes unchanged in sub-UMHS0022/ses-0002/ieeg/sub-UMHS0022_ses-0002_task-ltm_acq-day01_ieeg.eeg
-359	359/files/UMHS-0022-0002.day-02.dat	47412789458	converted: bytes unchanged in sub-UMHS0022/ses-0002/ieeg/sub-UMHS0022_ses-0002_task-ltm_acq-day02_ieeg.eeg
-359	359/files/UMHS-0022-0003.day-03.dat	45952234510	converted: bytes unchanged in sub-UMHS0022/ses-0003/ieeg/sub-UMHS0022_ses-0003_task-ltm_acq-day03_ieeg.eeg
-359	359/files/UMHS-0022-0003.day-04.dat	45927390990	converted: bytes unchanged in sub-UMHS0022/ses-0003/ieeg/sub-UMHS0022_ses-0003_task-ltm_acq-day04_ieeg.eeg
-359	359/files/UMHS-0022-0003.day-05.dat	4889346410	converted: bytes unchanged in sub-UMHS0022/ses-0003/ieeg/sub-UMHS0022_ses-0003_task-ltm_acq-day05_ieeg.eeg
-359	359/files/UMHS-0022-0004.day-05.dat	39088580180	converted: bytes unchanged in sub-UMHS0022/ses-0004/ieeg/sub-UMHS0022_ses-0004_task-ltm_acq-day05_ieeg.eeg
-359	359/files/UMHS-0022-0004.day-06.dat	45995535170	converted: bytes unchanged in sub-UMHS0022/ses-0004/ieeg/sub-UMHS0022_ses-0004_task-ltm_acq-day06_ieeg.eeg
-359	359/files/UMHS-0022-0004.day-06.1-3am.dat	3834444120	converted: bytes unchanged in sub-UMHS0022/ses-0004/ieeg/sub-UMHS0022_ses-0004_task-ltm_acq-day06clip1to3am_ieeg.eeg
-359	359/files/UMHS-0022-0005.day-07.dat	18582291000	converted: bytes unchanged in sub-UMHS0022/ses-0005/ieeg/sub-UMHS0022_ses-0005_task-ltm_acq-day07_ieeg.eeg
-359	359/files/UMHS-0022-0006.day-07.dat	21429571800	converted: bytes unchanged in sub-UMHS0022/ses-0006/ieeg/sub-UMHS0022_ses-0006_task-ltm_acq-day07_ieeg.eeg
-359	359/files/UMHS-0022-0007.day-08.dat	11324274000	converted: bytes unchanged in sub-UMHS0022/ses-0007/ieeg/sub-UMHS0022_ses-0007_task-ltm_acq-day08_ieeg.eeg
-360	360/files/UMHS-0023-0001.day-01.dat	109097707616	converted: bytes unchanged in sub-UMHS0023/ses-0001/ieeg/sub-UMHS0023_ses-0001_task-ltm_acq-day01_ieeg.eeg
-360	360/files/UMHS-0023-0001.day-02.dat	17079533568	converted: bytes unchanged in sub-UMHS0023/ses-0001/ieeg/sub-UMHS0023_ses-0001_task-ltm_acq-day02_ieeg.eeg
-360	360/files/UMHS-0023-0002.day-02.dat	35556778056	converted: bytes unchanged in sub-UMHS0023/ses-0002/ieeg/sub-UMHS0023_ses-0002_task-ltm_acq-day02_ieeg.eeg
-360	360/files/UMHS-0023-0002.day-03.dat	65068506592	converted: bytes unchanged in sub-UMHS0023/ses-0002/ieeg/sub-UMHS0023_ses-0002_task-ltm_acq-day03_ieeg.eeg
-360	360/files/UMHS-0023-0002.day-04.dat	65099714832	converted: bytes unchanged in sub-UMHS0023/ses-0002/ieeg/sub-UMHS0023_ses-0002_task-ltm_acq-day04_ieeg.eeg
-360	360/files/UMHS-0023-0002.day-05.dat	32967709824	converted: bytes unchanged in sub-UMHS0023/ses-0002/ieeg/sub-UMHS0023_ses-0002_task-ltm_acq-day05_ieeg.eeg
-360	360/files/UMHS-0023-0003.day-05.dat	30337448776	converted: bytes unchanged in sub-UMHS0023/ses-0003/ieeg/sub-UMHS0023_ses-0003_task-ltm_acq-day05_ieeg.eeg
-360	360/files/UMHS-0023-0003.day-06.dat	62919342248	converted: bytes unchanged in sub-UMHS0023/ses-0003/ieeg/sub-UMHS0023_ses-0003_task-ltm_acq-day06_ieeg.eeg
-360	360/files/UMHS-0023-0003.day-06-scalp.dat	2149417776	converted: bytes unchanged in sub-UMHS0023/ses-0003/eeg/sub-UMHS0023_ses-0003_task-ltm_acq-day06scalp_eeg.eeg
-360	360/files/UMHS-0023-0004.day-07.dat	65085829640	converted: bytes unchanged in sub-UMHS0023/ses-0004/ieeg/sub-UMHS0023_ses-0004_task-ltm_acq-day07_ieeg.eeg
-360	360/files/UMHS-0023-0004.day-08.dat	24724356000	converted: bytes unchanged in sub-UMHS0023/ses-0004/ieeg/sub-UMHS0023_ses-0004_task-ltm_acq-day08_ieeg.eeg
-360	360/files/UMHS-0023-0005.day-08.dat	64712376846	converted: bytes unchanged in sub-UMHS0023/ses-0005/ieeg/sub-UMHS0023_ses-0005_task-ltm_acq-day08_ieeg.eeg
-361	361/files/UMHS-0028-0002.day-05.dat	46040281288	converted: bytes unchanged in sub-UMHS0028/ses-0002/ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day05_ieeg.eeg
-361	361/files/UMHS-0028-0002.day-06.dat	121713003280	converted: bytes unchanged in sub-UMHS0028/ses-0002/ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day06_ieeg.eeg
-361	361/files/UMHS-0028-0002.day-06.1-3am.dat	5074814936	converted: bytes unchanged in sub-UMHS0028/ses-0002/ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day06clip1to3am_ieeg.eeg
-361	361/files/UMHS-0028-0002.day-07.dat	24235728800	converted: bytes unchanged in sub-UMHS0028/ses-0002/ieeg/sub-UMHS0028_ses-0002_task-ltm_acq-day07_ieeg.eeg
-361	361/files/UMHS-0028-0003.day-07.dat	97071004632	converted: bytes unchanged in sub-UMHS0028/ses-0003/ieeg/sub-UMHS0028_ses-0003_task-ltm_acq-day07_ieeg.eeg
-361	361/files/UMHS-0028-0003.day-08.dat	121704149408	converted: bytes unchanged in sub-UMHS0028/ses-0003/ieeg/sub-UMHS0028_ses-0003_task-ltm_acq-day08_ieeg.eeg
-361	361/files/UMHS-0028-0003.day-09.dat	39443852528	converted: bytes unchanged in sub-UMHS0028/ses-0003/ieeg/sub-UMHS0028_ses-0003_task-ltm_acq-day09_ieeg.eeg
