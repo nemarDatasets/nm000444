@@ -1,1 +1,39 @@
-/annex/objects/SHA256E-s939--6c798b9468fa00e5334719df0417dc508068f1b5f2f44e17b331607c77e3e985.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by b3w9_umich_convert.py: binary = Persyst .dat bytes unchanged; resolution = .lay Calibration
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-UMHS0023_ses-0003_task-ltm_acq-day06scalp_eeg.eeg
+MarkerFile=sub-UMHS0023_ses-0003_task-ltm_acq-day06scalp_eeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=22
+SamplingInterval=3417.973756797495
+
+[Binary Infos]
+BinaryFormat=INT_32
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,<Resolution in "Unit">,<Unit>
+Ch1=Fp1,,0.2,µV
+Ch2=F7,,0.2,µV
+Ch3=T3,,0.2,µV
+Ch4=T5,,0.2,µV
+Ch5=O1,,0.2,µV
+Ch6=F3,,0.2,µV
+Ch7=C3,,0.2,µV
+Ch8=P3,,0.2,µV
+Ch9=Fz,,0.2,µV
+Ch10=Cz,,0.2,µV
+Ch11=Pz,,0.2,µV
+Ch12=Fp2,,0.2,µV
+Ch13=F8,,0.2,µV
+Ch14=T4,,0.2,µV
+Ch15=T6,,0.2,µV
+Ch16=O2,,0.2,µV
+Ch17=F4,,0.2,µV
+Ch18=C4,,0.2,µV
+Ch19=P4,,0.2,µV
+Ch20=EKG1,,0.2,µV
+Ch21=EKG2,,0.2,µV
+Ch22=Event,,0.2,µV
