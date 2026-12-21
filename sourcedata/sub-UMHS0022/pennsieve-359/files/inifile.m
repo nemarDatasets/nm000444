@@ -111,7 +111,6 @@ function varargout = inifile(varargin)
 %
 %   First release on 29.01.2003
 %   (c) Primoz Cermelj, Slovenia
-%   Contact: primoz.cermelj@gmail.com
 %   Download location: http://www.mathworks.com/matlabcentral/fileexchange/loadFile.do?objectId=2976&objectType=file
 %
 %   Version: 1.4.2
