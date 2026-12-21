@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates",
-  "description": "This dataset provides multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. It combines intracranial recordings (stereo-EEG depths and subdural ECoG grids/strips) with simultaneous scalp EEG and EKG in most recordings. The data are a lossless BIDS/BrainVision redistribution of five Pennsieve Michigan High Res EEG database datasets, with de-identified annotations, seizure-onset-zone and resection labels, and sleep scores.",
-  "methods_description": "Recordings were acquired with Persyst systems at 4096 Hz during clinical long-term monitoring, using intracranial sEEG/ECoG electrodes plus 10-20 scalp EEG and EKG. Persyst .lay/.dat files were converted losslessly to BrainVision format, with the .lay calibration (0.2 uV per bit) as resolution, and annotations, dates and clinical texts were scrubbed for privacy.",
+  "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. The dataset combines intracranial recordings (stereo-EEG depths and subdural ECoG grids/strips) with simultaneous scalp EEG and EKG, converted losslessly to BIDS BrainVision format. It is a BIDS redistribution of five Pennsieve datasets from the Michigan High Res EEG database. It includes annotated events, seizure-onset-zone and resection labels, and sleep scores.",
+  "methods_description": "Recordings were acquired with Persyst systems at 4096 Hz during clinical long-term monitoring with depth (sEEG) and subdural (ECoG) electrodes plus 10-20 scalp EEG and EKG. Persyst .lay/.dat files were converted byte-for-byte to BrainVision format, and annotations, dates and clinical texts were scrubbed for de-identification.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,10 +18,9 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "electrocorticography"
-    },
-    {
-      "term": "scalp EEG"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Epilepsy",
@@ -29,7 +28,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "long-term video-EEG monitoring"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "long-term monitoring"
     },
     {
       "term": "drug-resistant epilepsy"
@@ -101,5 +105,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "65c60893690ae43a613ca061fc9f8899c4df609f873c4f3ebf71bbfab95d9c38"
+  "source_hash": "64ade3e8cafb60d0f98857d4b03d5ad89ad28bf0f1156f71948ad5a7b66920c6"
 }
