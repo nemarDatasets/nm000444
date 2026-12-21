@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates",
-  "description": "Multi-day clinical long-term video-EEG monitoring recordings from five patients with drug-resistant epilepsy who were evaluated for surgery at the University of Michigan. The dataset combines intracranial recordings (stereo-EEG depths and subdural ECoG grids/strips) with simultaneous scalp EEG and EKG, converted losslessly to BIDS BrainVision format. It is a BIDS redistribution of five Pennsieve datasets from the Michigan High Res EEG database. It includes annotated events, seizure-onset-zone and resection labels, and sleep scores.",
-  "methods_description": "Recordings were acquired with Persyst systems at 4096 Hz during clinical long-term monitoring with depth (sEEG) and subdural (ECoG) electrodes plus 10-20 scalp EEG and EKG. Persyst .lay/.dat files were converted byte-for-byte to BrainVision format, and annotations, dates and clinical texts were scrubbed for de-identification.",
+  "description": "Multi-day clinical long-term video-EEG monitoring of five patients with drug-resistant epilepsy who were evaluated for epilepsy surgery at the University of Michigan. The recordings combine intracranial electrodes (stereo-EEG depths and subdural ECoG grids/strips) with simultaneous scalp EEG and EKG, sampled at 4096 Hz. The dataset is a lossless BIDS redistribution of five Pennsieve datasets from the Michigan High Res EEG database. It includes annotated events, sleep scores, and seizure-onset-zone and resection information.",
+  "methods_description": "Data were recorded with Persyst systems during clinical long-term monitoring at 4096 Hz, using sEEG depth and ECoG grid/strip electrodes plus 10-20 scalp EEG and EKG. Persyst .lay/.dat files were converted losslessly to BrainVision format, with the binary unchanged and the .lay calibration (0.2 µV per bit) used as resolution. Annotations, dates and clinical texts were scrubbed for privacy.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,20 +23,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
+      "term": "scalp EEG"
+    },
+    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
       "term": "long-term monitoring"
     },
     {
-      "term": "drug-resistant epilepsy"
+      "term": "high-frequency oscillations"
     }
   ],
   "related_identifiers": [
@@ -105,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "64ade3e8cafb60d0f98857d4b03d5ad89ad28bf0f1156f71948ad5a7b66920c6"
+  "source_hash": "ad8e3e760df248eebb6823f2e56649429162bcfb014bb0173bf5c4662205b5d9"
 }
