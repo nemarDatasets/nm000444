@@ -115,7 +115,7 @@ not converted and not included, see sourcedata above) is the 7th entry of Minute
 
 ## sub-UMHS0023 ses-0005 day08 (Oct 2026)
 This file names its 148 signal channels C1..C148 (plus `Event`); the source gives no mapping to electrodes, so they stay MISC.
-Measured in 10-s windows over the whole file (14.7 h, Voyager Job, `code/jfb1030_day08_nm000444.py`): the
+Measured in 10-s windows over the whole file (14.7 h, Voyager Job, `code/day08_nm000444.py`): the
 channels carry physiological signal only in 0-420 s (10-s windows in which the
 channels are not dominated by one common signal, median |r| over C1..C90 below 0.8, and the 90th-percentile channel SD is below
 2000). After that come large transients up to about 1700 s and then, for the rest of the file, one common-mode signal on all

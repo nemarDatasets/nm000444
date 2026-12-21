@@ -2,13 +2,13 @@
 """Julien-feedback fixes for NEMAR nm000444 (Oct 2026, external review by J. Gadonneix). Text files only; idempotent.
 
   item 1  sub-UMHS0023 ses-0005 acq-day08 (C1..C148 + Event, 14.4 h): signal state measured in a Voyager Job
-          (code/jfb1030_day08_nm000444.py on the annexed .eeg, results <day08.json>); README section, ieeg.json RecordingNotes,
+          (code/day08_nm000444.py on the annexed .eeg, results <day08.json>); README section, ieeg.json RecordingNotes,
           and one events.tsv row per contiguous stretch without physiological signal.
   item 2  sleep scores: scans.tsv column sleep_score_axis_start_min (file start on the time axis of the source
           *-sleep-scores.mat), README section with the evidence and the source MinutesFromStart*.mat lists mapped to files.
-          Inputs from code/jfb1030_mats_nm000444.py (<mats.json>).
+          Inputs from code/mats_nm000444.py (<mats.json>).
   item 3  orphan UMHS-0023-0003.day-07.dat: README note extended (start time from MinutesFromStartFiles2b-8.mat).
-Usage: python code/jfb1030_fix_nm000444.py <nm000444 root> <mats.json> [<day08.json>]
+Usage: python code/fix_nm000444.py <nm000444 root> <mats.json> [<day08.json>]
 """
 import glob, json, os, re, sys
 
@@ -154,7 +154,7 @@ if d8txt and MARK2 not in r:
         add = f"""
 {MARK2}
 This file names its 148 signal channels C1..C148 (plus `Event`); the source gives no mapping to electrodes, so they stay MISC.
-Measured in 10-s windows over the whole file ({dd['dur_s'] / 3600:.1f} h, Voyager Job, `code/jfb1030_day08_nm000444.py`): the
+Measured in 10-s windows over the whole file ({dd['dur_s'] / 3600:.1f} h, Voyager Job, `code/day08_nm000444.py`): the
 channels carry physiological signal only in {", ".join(f"{a:.0f}-{b:.0f} s" for a, b in dd['phys'])} (10-s windows in which the
 channels are not dominated by one common signal, median |r| over C1..C90 below 0.8, and the 90th-percentile channel SD is below
 2000). After that come large transients up to about 1700 s and then, for the rest of the file, one common-mode signal on all

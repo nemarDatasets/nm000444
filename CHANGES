@@ -26,7 +26,7 @@
   - Coarsened 45 acq_time clock timestamps across 19 scans.tsv file(s) to YYYY-MM-01T00:00:00.
 
 1.0.2 2026-11-26
-  - Privacy hygiene: replaced the personal Voyager home path of the tool directory with `$HOME/bin` in `code/jfb1030_day08_nm000444.sh` (PATH line) and `code/PATHS.md`; no data changed.
+  - Privacy hygiene: replaced the personal Voyager home path of the tool directory with `$HOME/bin` in `code/day08_nm000444.sh` (PATH line) and `code/PATHS.md`; no data changed.
 
 1.0.1 2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Michigan high-resolution EEG: multi-day intracranial (sEEG/ECoG) and scalp EEG of five epilepsy surgery candidates'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
