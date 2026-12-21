@@ -4,6 +4,7 @@
   - removed 1 redundant original source file(s) (1 x .csv) from the release tree.
   - generated factual overview section from dataset metadata.
   - Version in dataset_description.json set to 1.0.7 (was 1.0.6).
+  - 2026-12-21 NEMAR admin edits (no data file changed): removed a third-party contact e-mail line from the five sourcedata inifile.m copies; restored the README Citation and At a glance text emptied on 2026-12-11; replaced machine-specific paths in code/ with placeholders and removed a login-like prefix from the code/ file names (references in README, CHANGES and code/PATHS.md updated).
 
 1.0.6 2026-12-02
   - README.md: added Conversion section, updated Citation and contact to list all five Pennsieve Discover DOIs, removed false no-licence boilerplate for this CC-BY-NC-SA-4.0 release, and confirmed relative-time sleep-score alignment instructions without restoring private acquisition times.
