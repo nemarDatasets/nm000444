@@ -126,6 +126,7 @@ montage; this is not stated by the source, so no names were changed.
 
 ## Citation and contact
 
+William Stacey, Stephen Gliske (Stacey Lab, University of Michigan). "Michigan High Res EEG database" — five Pennsieve Discover source datasets: https://doi.org/10.26275/pmnr-f6br (255 v2), https://doi.org/10.26275/ngob-yc3c (358 v1), https://doi.org/10.26275/73j6-8nej (359 v1), https://doi.org/10.26275/s3jn-eo59 (360 v1), and https://doi.org/10.26275/jkbj-f3bn (361 v1). This deposit is a signal-identical BIDS conversion of those five releases.
 
 ## Conversion
 
@@ -139,6 +140,7 @@ montage; this is not stated by the source, so no names were changed.
 
 ## At a glance
 
+- 5 participant(s); 19 session(s); 45 BrainVision recording(s) (44 iEEG, 1 scalp EEG); task(s): ltm (conversion is signal-identical; details in Conversion above).
 
 ## Source files not included in this release
 
